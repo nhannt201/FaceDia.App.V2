@@ -1,0 +1,16 @@
+<resources>
+    <!-- Base application theme. -->
+    <style name="Theme.FaceDia" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/green_logo</item>
+        <item name="colorPrimaryVariant">@color/green_logo</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/green_logo</item>
+        <item name="colorSecondaryVariant">@color/green_logo</item>
+        <item name="colorOnSecondary">@color/green_logo</item>
+        <item name="titleTextColor">@color/ActionBarTitleColor</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor" >?attr/colorPrimaryVariant</item>
+           </style>
+</resources>

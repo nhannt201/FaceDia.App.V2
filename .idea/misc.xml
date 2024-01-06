@@ -1,0 +1,35 @@
+<project version="4">
+  <component name="DesignSurface">
+    <option name="filePathToZoomLevelMap">
+      <map>
+        <entry key="..\:/APJ/FaceDia/app/src/main/res/drawable-v24/ic_launcher_foreground.xml" value="0.2203125" />
+        <entry key="..\:/APJ/FaceDia/app/src/main/res/drawable-xxhdpi/ic_launcher_background.xml" value="0.16666666666666666" />
+        <entry key="..\:/APJ/FaceDia/app/src/main/res/drawable-xxhdpi/rounded_corner.xml" value="0.2203125" />
+        <entry key="..\:/APJ/FaceDia/app/src/main/res/drawable/ic_launcher_background.xml" value="0.25234375" />
+        <entry key="..\:/APJ/FaceDia/app/src/main/res/drawable/rounded_corner.xml" value="0.31125" />
+        <entry key="..\:/APJ/FaceDia/app/src/main/res/layout/activity_capquyen.xml" value="0.1" />
+        <entry key="..\:/APJ/FaceDia/app/src/main/res/layout/activity_main.xml" value="0.18840579710144928" />
+        <entry key="..\:/APJ/FaceDia/app/src/main/res/layout/activity_screen_intro.xml" value="0.1" />
+        <entry key="..\:/APJ/FaceDia/app/src/main/res/layout/activity_view_result.xml" value="0.146875" />
+      </map>
+    </option>
+  </component>
+  <component name="EntryPointsManager">
+    <list size="1">
+      <item index="0" class="java.lang.String" itemvalue="android.webkit.JavascriptInterface" />
+    </list>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_17" default="true" project-jdk-name="jbr-17" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/build/classes" />
+  </component>
+  <component name="ProjectType">
+    <option name="id" value="Android" />
+  </component>
+  <component name="VisualizationToolProject">
+    <option name="state">
+      <ProjectState>
+        <option name="scale" value="0.11665387567152724" />
+      </ProjectState>
+    </option>
+  </component>
+</project>

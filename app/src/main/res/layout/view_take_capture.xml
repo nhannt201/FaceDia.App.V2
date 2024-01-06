@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".AppTakeCapture">
+
+    <FrameLayout
+        android:id="@+id/frameLayout"
+        android:layout_width="match_parent"
+        android:background="@color/white"
+        android:layout_centerInParent="true"
+        android:layout_height="match_parent">
+    </FrameLayout>
+    <ImageView
+        android:id="@+id/phantrennen"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_alignParentTop="true"
+        android:layout_centerInParent="true"
+        android:contentDescription="@string/select_image_from_library" />
+
+
+    <ImageView
+        android:id="@+id/face_front"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_centerInParent="true"
+        android:layout_gravity="center"
+        android:background="@android:color/transparent"
+        android:contentDescription="@string/this_is_your_face"
+        android:tintMode="screen"
+        app:srcCompat="@raw/yourface" />
+
+    <TextView
+        android:id="@+id/guide_taken"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="0dp"
+        android:background="@color/green_logo"
+        android:fontFamily="sans-serif"
+        android:gravity="center_horizontal"
+        android:text="@string/guide_take"
+        android:textAlignment="center"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:id="@+id/frameLayout_bottom"
+        android:layout_width="match_parent"
+        android:background="@color/white"
+        android:gravity="center"
+        android:layout_alignParentBottom="true"
+        android:layout_height="90dp">
+        <LinearLayout
+            android:layout_width="80dp"
+            android:background="@color/white"
+            android:gravity="center"
+            android:layout_height="wrap_content">
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="180dp"
+            android:background="@color/white"
+            android:gravity="center"
+            android:layout_height="90dp">
+            <Button
+                android:id="@+id/takepicture"
+                android:layout_width="150dp"
+                android:layout_height="50dp"
+                android:background="@drawable/rounded_corner"
+                android:text="@string/diagnose"
+                tools:ignore="UsingOnClickInXml" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="80dp"
+            android:background="@color/white"
+            android:gravity="center"
+            android:layout_height="wrap_content">
+            <Button
+                android:id="@+id/btnRotate"
+                android:layout_width="52dp"
+                android:layout_height="48dp"
+                android:background="@drawable/xoay"
+                android:contentDescription="@string/click_to_change_camera"
+               />
+        </LinearLayout>
+
+
+    </LinearLayout>
+</RelativeLayout>

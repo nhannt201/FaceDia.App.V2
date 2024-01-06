@@ -1,0 +1,5 @@
+Ghi chú phát triển FaceDia: Phản hồi bản thử nghiệm
+- Nhận diện còn nhầm lẩn giữa mụn cám
+- Da không có mụn vẫn cho là có
+- Không có khuôn mặt vẫn nhận diện ra mụn
+- Lỗi API 21 về vẫn đề khởi tạo camera (Google Play cảnh báo)

@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: androidx.core:core-role:1.0.0@aar" external-system-id="GRADLE">
+    <CLASSES>
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-3/4388cc1d7cdd8ec97b26f4d8c5e75348/transformed/jetified-core-role-1.0.0/AndroidManifest.xml" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-3/4388cc1d7cdd8ec97b26f4d8c5e75348/transformed/jetified-core-role-1.0.0/jars/classes.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/androidx.core/core-role/1.0.0/55b3e7453fddcf75ff3cb05e55674e08c6c71065/core-role-1.0.0-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

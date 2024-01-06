@@ -1,0 +1,13 @@
+<component name="libraryTable">
+  <library name="Gradle: androidx.appcompat:appcompat-resources:1.7.0-alpha03@aar" external-system-id="GRADLE">
+    <CLASSES>
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-3/90934abe769acf0a53a39fa92bcca4ed/transformed/jetified-appcompat-resources-1.7.0-alpha03/AndroidManifest.xml" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-3/90934abe769acf0a53a39fa92bcca4ed/transformed/jetified-appcompat-resources-1.7.0-alpha03/res" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-3/90934abe769acf0a53a39fa92bcca4ed/transformed/jetified-appcompat-resources-1.7.0-alpha03/jars/classes.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/androidx.appcompat/appcompat-resources/1.7.0-alpha03/568c8ff719ba196d3eadbf16d577c3c25e15b85f/appcompat-resources-1.7.0-alpha03-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

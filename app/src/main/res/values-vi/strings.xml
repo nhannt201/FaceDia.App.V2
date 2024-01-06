@@ -1,0 +1,499 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FaceDia</string>
+    <string name="detail_name">Quét chẩn đoán mụn</string>
+    <string name="toolbar_title">FaceDia - Quét chẩn đoán mụn</string>
+    <string name="btn_capquyen">Cho phép</string>
+    <string name="lb_need_Intenet">Không có Internet, FaceDia cần Internet để hoạt động!</string>
+    <string name="txt_chitiet">FaceDia cần các quyền sau để hoạt động: Kết nối Internet, truy cập bộ nhớ và truy cập Camera.\nBấm vào <b>"Cho phép"</b> bên dưới để cấp quyền cho FaceDia!
+        \n<b>Cách thức FaceDia hoạt động:</b>\n- <b>Bước 1:</b> Lấy hình ảnh khuôn mặt của bạn.\n- <b>Bước 2:</b> Phân tích hình ảnh trên máy chủ.\n- <b>Bước 3:</b> Xử lý và trả kết quả chẩn đoán.
+        \nKết quả chính xác nhất với làn da bị mụn, chụp ở môi trường có ánh sáng tốt, và chụp rõ khuôn mặt. Hơn nữa phải đảm bảo Camera của bạn có chất lượng tốt. Nhược điểm, đôi khi tóc có thể bị nhầm lẫn thành mụn đầu đen.
+        \n<b>Chính sách bảo mật và quyền riêng tư:</b>\nChúng tôi đặt quyền riêng tư của người dùng lên hàng đầu. Ảnh của bạn sẽ được mã hóa và gửi ẩn danh đến máy chủ để phân tích, các dữ liệu được giữ lại để cải thiện chất lượng sản phẩm. Nếu bạn muốn giúp chúng tôi cải thiện kết quả phân tích hãy gửi dữ liệu ảnh về làn da của bạn về địa chỉ email: sunstudio.dev@gmail.com\nThông tin của bạn được bảo mật và chỉ dùng cho mục đích cải thiện dữ liệu chẩn đoán. \nCuối cùng, SUN Studio trân trọng cảm ơn bạn đã cài đặt và sử dụng ứng dụng FaceDia!
+    </string>
+    <string name="guide_take">Điều chỉnh khuôn mặt của bạn vào trong khuôn hình</string>
+    <string name="copyright">Copyright ©2023 SUN Studio</string>
+    <string name="devby">Develop by Team DevGo\nBTEC FPT HCM</string>
+    <string name="no_face">Không nhận diện được khuôn mặt!\nVui lòng thử lại!</string>
+    <string name="wait_dia">Đang chẩn đoán…Xin chờ!</string>
+    <string name="wait_res">Đang tải kết quả…Xin chờ!</string>
+    <string name="diagnose">Chẩn đoán</string>
+    <!--cac loai mun-->
+    <string name="muncam_banhon">Mụn Cám, Mụn Bã Nhờn</string>
+    <string name="mundauden">Mụn Đầu Đen</string>
+    <string name="mundautrang">Mụn Đầu Trắng</string>
+    <string name="mundinhrau">Mụn Đinh Râu, Đầu Đinh</string>
+    <string name="munmu">Mụn Mủ</string>
+    <string name="munnotnang">Mụn Nốt Nang, Mụn Bọc</string>
+    <string name="munthit">Mụn Thịt</string>
+    <string name="muntrungca">Mụn Trứng Cá</string>
+    <string name="khongxacdinh">Không xác định</string>
+
+    <string name="newchandoan">Đang tạo chẩn đoán mới…</string>
+    <string name="nocamera">Thiết bị của bạn không có Camera, một số tính năng sẽ không hoạt động!</string>
+    <string name="failloadcamera">Không thể mở Camera trên thiết bị của bạn!</string>
+
+    <string name="empty_cs_img">Bạn chưa chọn ảnh nào!</string>
+    <string name="loithuvien">Có lỗi xảy ra chọn ảnh từ thư viện!</string>
+    <string name="lb_err_rq">Máy chủ có thể đang bận hoặc đang bảo trì. Vui lòng thử lại sau!</string>
+    <string name="lb_err_xoaycamera">Có lỗi xảy ra, không thể thực hiện yêu cầu xoay camera của bạn!</string>
+    <!--New feature -  Check Acne-->
+    <string name="lb_wait_checkacne">Đang chẩn đoán mụn…</string>
+    <string name="lb_back_exit">Bấm "back" lần nữa để thoát ứng dụng</string>
+    <!--New tring-->
+    <string name="lb_rate_app">Đánh giá ứng dụng</string>
+    <!--Check value-->
+    <string name="cannotcheckface">Tiếp tục chẩn đoán, bỏ qua nhận dạng khuôn mặt</string>
+    <string name="minversiontopaht">Bạn cần sử dụng Android 8.0 Oreo trở lên để sử dụng tính năng này!</string>
+    <string name="lb_image_not_brightness">Ảnh chụp không đủ sáng!</string>
+    <string name="lb_image_brightness">Ảnh chụp quá sáng!</string>
+    <string name="msg_image_not_brightness">Ảnh chụp không đủ sáng. Vui lòng chọn nơi đủ sáng và thử lại!</string>
+    <string name="msg_image_brightness">Ảnh chụp quá sáng. Vui lòng chọn nơi có ánh sáng vừa đủ và thử lại!</string>
+    <string name="msg_deny_permission">Quyền truy cập bị từ chối.</string>
+    <string name="msg_must_have_camera">Thiết bị của bạn phải có Camera trước để sử dụng ứng dụng này!</string>
+    <string name="title_get_permission_app">Vui lòng cấp quyền ứng dụng</string>
+    <string name="title_get_permission_msg_app">Máy ảnh, Truy cập thư viện là các quyền cần thiết để ứng dụng hoạt động đầy đủ chức năng.</string>
+    <string name="select_image_from_library">Chọn ảnh từ thư viện</string>
+    <string name="this_is_your_face">Đây là khuôn mặt của bạn</string>
+    <string name="click_to_change_camera">Nhấn để thay đổi camera</string>
+    <string name="click_to_select_image_from_library">Nhấn để chọn ảnh từ thư viện</string>
+    <string name="cannot_open_img">Không thể mở ảnh được chọn. Vui lòng thử lại sao!</string>
+    <string name="upload_backup_server">Đang chuyển sang máy chủ dự phòng. Vui lòng đợi!</string>
+    <string name="logo">LOGO</string>
+
+    <!-- New Ance Area -->
+    <string name="cause_muncam_banhon" ><b><i>MỤN CÁM</i></b>\n\n
+<b>1. Tăng sản xuất dầu:</b> Sự tăng sản xuất dầu từ tuyến dầu là một trong những nguyên nhân chính gây mụn cám. Dầu thừa này có thể kết hợp với tế bào chết da và tạo thành mụn cám.\n\n
+<b>2. Chế độ dinh dưỡng không cân đối:</b> Dinh dưỡng có ảnh hưởng lớn đến tình trạng da. Thiếu hụt vitamin A, E, và khoáng chất như kẽm có thể góp phần vào sự hình thành mụn cám.\n\n
+<b>3. Sự thay đổi nội tiết tố:</b> Sự biến động trong hormone, đặc biệt là trong giai đoạn dậy thì và thai kỳ, có thể làm tăng sản xuất dầu, dẫn đến mụn cám.\n\n
+<b>4. Không làm sạch da đúng cách:</b> Sự không đều đặn trong việc làm sạch da có thể làm tăng cơ hội cho mụn cám hình thành. Da cần được làm sạch để loại bỏ dầu, bã nhờn, và tế bào chết.\n\n
+<b><i>MỤN BÃ NHỜN</i></b>\n\n
+<b>1. Yếu tố gen:</b> Yếu tố gen có thể ảnh hưởng đến loại da mà bạn có. Nếu người trong gia đình có vấn đề về mụn bã nhờn, khả năng bạn cũng sẽ có xu hướng tương tự.\n\n
+<b>2. Sự thay đổi hormone:</b> Các biến động hormone, như trong giai đoạn dậy thì, thai kỳ, hay thậm chí là căng thẳng, có thể gây tăng sản xuất dầu và làm tăng nguy cơ mụn bã nhờn.\n\n
+<b>3. Sử dụng sản phẩm chăm sóc da không phù hợp:</b> Sử dụng các sản phẩm làm sạch da không đúng hoặc chứa các thành phần có thể kích thích tăng sản xuất dầu cũng là một nguyên nhân gây mụn bã nhờn.</string>
+    <string name="solution_muncam_banhon" ><b>1. Chăm sóc da đúng cách:</b>\n\n
+- Sử dụng sữa rửa mặt phù hợp với loại da của bạn.\n\n
+- Dùng kem chống nắng hàng ngày để bảo vệ da khỏi tác động của tia UV.\n\n
+<b>2. Dinh dưỡng cân đối:</b>\n\n
+- Bổ sung chế độ ăn uống giàu vitamin và khoáng chất.\n\n
+- Uống đủ nước hàng ngày để duy trì độ ẩm cho da.\n\n
+<b>3. Sử dụng sản phẩm chăm sóc da phù hợp:</b>\n\n
+- Chọn sản phẩm chăm sóc da không chứa dầu và không gây kích ứng.\n\n
+- Tránh sử dụng các sản phẩm có thể làm khô da quá mức.\n\n
+<b>4. Làm sạch da định kỳ:</b>\n\n
+- Rửa mặt hàng ngày để loại bỏ dầu thừa và tế bào chết.\n\n
+- Sử dụng toner để cân bằng dầu trên da.\n\n
+<b>5. Tránh chạm vào da nhiều:</b>\n\n
+- Hạn chế việc chạm tay lên mặt để tránh lây nhiễm vi khuẩn.\n\n
+- Tránh việc nặn mụn, vì có thể làm tổn thương da và gây nhiễm trùng.\n\n
+<b>6. Luyện tập thể dục:</b>\n\n
+- Hoạt động thể dục đều đặn giúp cải thiện sự tuần hoàn máu và kích thích sự đào thải độc tố từ cơ thể.\n\n
+<b>7. Giảm căng thẳng:</b>\n\n
+- Căng thẳng có thể gây tăng sản xuất dầu. Thực hành các phương pháp giảm căng thẳng như thiền, yoga, hoặc hoạt động giải trí có thể giúp.\n\n
+<b>8. Thăm bác sĩ hoặc chuyên gia da liễu:</b>\n\n
+- Nếu tình trạng mụn cám hoặc mụn bã nhờn không cải thiện, hãy tham khảo ý kiến của bác sĩ hoặc chuyên gia da liễu để được tư vấn và điều trị chuyên sâu.</string>
+    <string name="cause_mundauden" ><b>1. Tăng sản xuất dầu:</b> Khi tuyến dầu tăng cường sản xuất dầu, có khả năng tạo điều kiện thuận lợi cho mụn đen hình thành. Sự tăng trưởng của tuyến dầu thường gia tăng trong thời kỳ dậy thì, nhưng cũng có thể được ảnh hưởng bởi các yếu tố gen và hormonal.\n\n
+<b>2. Tăng cường tế bào da chết:</b> Tế bào da chết thường bong tróc và rơi xuống, đặc biệt là trên khu vực khuôn mặt. Khi tế bào da chết này kết hợp với dầu, chúng có thể tạo thành một chất bã nhờn dày đặc, tắc nghẽn lỗ chân lông và tạo nên mụn đen.\n\n
+<b>3. Chất bã nhờn và tế bào da chết tắc nghẽn lỗ chân lông:</b> Khi lỗ chân lông bị tắc, dầu và tế bào da chết không thể thoát ra khỏi da. Điều này tạo điều kiện lý tưởng cho sự phát triển của vi khuẩn và sự hình thành của mụn đen.\n\n
+<b>4. Môi trường ô nhiễm:</b> Tiếp xúc với môi trường ô nhiễm, bụi bẩn, và tác động của các hạt vi khuẩn có thể kích thích tăng sản xuất dầu và tăng cường sự hình thành của mụn đen.\n\n
+<b>5. Sử dụng mỹ phẩm không phù hợp:</b> Một số loại mỹ phẩm, đặc biệt là những sản phẩm chứa dầu hoặc chứa các chất phụ gia có thể làm tăng cường sản xuất dầu và góp phần vào việc tắc nghẽn lỗ chân lông.\n\n</string>
+    <string name="solution_mundauden" ><b>1. Rửa mặt đúng cách:</b>\n\n
+Sử dụng sữa rửa mặt chứa axit salicylic hoặc glycolic để giúp loại bỏ dầu và tế bào da chết.\n\n
+Rửa mặt hàng ngày để loại bỏ bã nhờn và tế bào da chết tích tụ trên da.\n\n
+<b>2. Sử dụng sản phẩm chăm sóc da hợp lý:</b>\n\n
+Sử dụng kem chống nắng hàng ngày để bảo vệ da khỏi tác động của tia UV, nguyên nhân gây tổn thương da và tăng sản xuất dầu.\n\n
+Chọn các sản phẩm không chứa dầu và không gây kích ứng da.\n\n
+<b>3. Tẩy tế bào chết đều đặn:</b> Sử dụng kem tẩy tế bào da chết để loại bỏ tế bào da chết và tránh tắc nghẽn lỗ chân lông. Tuy nhiên, không nên sử dụng quá mức để tránh làm tổn thương da.\n\n
+<b>4. Giữ ẩm da:</b>\n\n
+Sử dụng kem dưỡng ẩm nhẹ để giữ cho da không bị khô, đặc biệt là sau khi đã làm sạch da.\n\n
+<b>5. Tránh chạm tay vào mặt:</b> Tránh chạm tay vào mặt mà không rửa tay trước đó để ngăn chặn vi khuẩn từ tay lọt vào lỗ chân lông.\n\n
+<b>6. Chăm sóc da từ bên trong:</b>\n\n
+Duy trì chế độ ăn uống cân đối và uống đủ nước để hỗ trợ sức khỏe da.\n\n
+Tránh stress, vì stress có thể ảnh hưởng đến hormone và tăng sản xuất dầu.\n\n
+<b>7. Điều trị chuyên sâu:</b>\n\n
+Sử dụng các sản phẩm hoặc liệu pháp do chuyên gia da liễu đề xuất, như tretinoin hoặc các liệu pháp làm đẹp chuyên sâu để giúp kiểm soát dầu và làm sáng da.\n\n
+<b>8. Không nên tự nặn mụn:</b> Tự nặn mụn có thể gây tổn thương da và tăng khả năng viêm nhiễm.</string>
+    <string name="cause_mundautrang" ><b>1. Tăng sản xuất dầu:</b>\n
+Khi tăng sản xuất dầu, các tuyến dầu trên da tăng cường tạo dầu, dẫn đến sự tích tụ dầu và tế bào chết trong lỗ chân lông, tạo điều kiện thuận lợi cho sự phát triển của vi khuẩn.\n\n
+
+<b>2. Vi khuẩn:</b>\n
+Vi khuẩn Propionibacterium acnes thường sống trên da và có thể gây kích thích lớn cho sự hình thành mụn trắng.\n\n
+
+<b>3. Tắc nghẽn lỗ chân lông:</b>\n
+Sự tích tụ tế bào chết, dầu và bã nhờn có thể tắc nghẽn lỗ chân lông, tạo điều kiện cho sự phát triển của mụn đầu trắng.\n\n
+
+<b>4. Thay đổi hormone:</b>\n
+Sự thay đổi hormone trong cơ thể, đặc biệt là trong giai đoạn dậy thì, mang lại sự gia tăng sản xuất dầu và có thể góp phần vào sự hình thành mụn đầu trắng.\n\n
+
+<b>5. Chế độ dinh dưỡng:</b>\n
+Chế độ ăn uống cũng có thể ảnh hưởng đến sức khỏe của làn da. Thức ăn có thể gây kích thích dầu và sự xuất hiện của mụn.\n\n
+
+<b>6. Áp lực và căng thẳng:</b>\n
+Stress và áp lực tâm lý có thể ảnh hưởng đến sự cân bằng hormone, góp phần vào sự xuất hiện của mụn.\n\n
+
+<b>7. Dùng sản phẩm chăm sóc da không đúng cách:</b>\n
+Sử dụng sản phẩm chăm sóc da không phù hợp hoặc không lành tính có thể kích thích da và gây tắc nghẽn lỗ chân lông.\n\n
+
+<b>8. Yếu tố di truyền:</b>\n
+Yếu tố di truyền cũng đóng một vai trò quan trọng trong tình trạng da, và nếu có người trong gia đình có vấn đề về mụn, khả năng cao người khác trong gia đình cũng sẽ gặp phải.\n\n
+</string>
+    <string name="solution_mundautrang" ><b>1. Chăm sóc da hàng ngày:</b>\n\n
+Sử dụng sữa rửa mặt nhẹ để làm sạch da hàng ngày, đặc biệt sau khi tiếp xúc với môi trường bẩn bụi.\n\n
+Sử dụng kem chống nắng để bảo vệ da khỏi tác động của tia UV.\n\n
+
+<b>2. Dùng sản phẩm chăm sóc da phù hợp:</b>\n\n
+Chọn sản phẩm chăm sóc da không chứa chất làm kích thích hoặc gây kích ứng da.\n\n
+Sử dụng kem dưỡng ẩm để giữ cho da đủ độ ẩm, nhưng tránh sản phẩm có chứa dầu gây tắc nghẽn lỗ chân lông.\n\n
+
+<b>3. Tránh chạm tay vào mặt:</b>\n\n
+Tránh chạm tay vào mặt nếu không cần thiết, vì vi khuẩn có thể lây lan từ tay lên da.\n\n
+
+<b>4. Dinh dưỡng cân đối:</b>\n\n
+Ăn uống cân đối với nhiều rau củ, trái cây và nước giúp cải thiện sức khỏe của da từ bên trong.\n\n
+
+<b>5. Giảm stress:</b>\n\n
+Thực hiện các hoạt động giảm stress như thiền, yoga, hoặc hoạt động vận động để giảm áp lực và cải thiện tâm trạng.\n\n
+
+<b>6. Sử dụng các sản phẩm chăm sóc da chứa acid salicylic hoặc benzoyl peroxide:</b>\n\n
+Các thành phần này có thể giúp làm sạch lỗ chân lông và giảm vi khuẩn gây mụn. Tuy nhiên, hãy thử nghiệm sản phẩm trên một phần nhỏ da trước khi sử dụng toàn bộ để đảm bảo không gây kích ứng.\n\n
+
+<b>7. Không nên tự nặn mụn:</b>\n\n
+Tự nặn mụn có thể làm tổn thương da và tăng khả năng để vi khuẩn xâm nhập, gây nhiễm trùng và tình trạng sưng đau.\n\n
+
+<b>8. Thăm bác sĩ hoặc chuyên gia da liễu:</b>\n\n
+Nếu tình trạng mụn trắng không cải thiện hoặc trở nên nặng nề, nên tham khảo ý kiến của bác sĩ hoặc chuyên gia da liễu để có đánh giá chính xác và điều trị phù hợp.\n\n
+</string>
+    <string name="cause_mundaudinh" ><b>1. Tắc nghẽn nang tóc:</b>\n\n
+Khi nang tóc bị tắc nghẽn, dầu tạo ra từ tuyến dầu tóc không thể được đào thải ra ngoài mặt da, tạo điều kiện cho vi khuẩn phát triển và gây nên mụn đinh râu.\n\n
+
+<b>2. Dầu thừa:</b>\n\n
+Sự sản xuất dầu tăng lên có thể tạo điều kiện cho sự phát triển của mụn đinh râu. Điều này thường xảy ra trong giai đoạn dậy thì hoặc do sự thay đổi hormonal khác.\n\n
+
+<b>3. Vi khuẩn:</b>\n\n
+Vi khuẩn thường sống tự nhiên trên da, nhưng khi có điều kiện thuận lợi, chúng có thể gây kích thích tăng trưởng của tuyến dầu và tạo mụn đinh râu.\n\n
+
+<b>4. Việc cạo râu không đúng cách:</b>\n\n
+Cạo râu một cách không đúng cách, sử dụng dao cạo không sắc có thể làm tổn thương da và tăng khả năng nang tóc bị nghẽn.\n\n
+
+<b>5. Sử dụng sản phẩm chăm sóc da không phù hợp:</b>\n\n
+Sử dụng các sản phẩm chăm sóc da có chứa hóa chất có thể gây kích ứng và làm tăng nguy cơ mụn đinh râu.\n\n
+
+<b>6. Gen di truyền:</b>\n\n
+Một số người có xu hướng phát triển mụn đinh râu do gen di truyền.\n\n
+</string>
+    <string name="solution_mundaudinh" ><b>1. Duy trì vệ sinh da:</b>\n\n
+Rửa mặt hàng ngày để loại bỏ dầu thừa, bã nhờn và tế bào chết trên da. Sử dụng sữa rửa mặt nhẹ, không chứa hóa chất gây kích ứng.\n\n
+
+<b>2. Sử dụng sản phẩm chăm sóc da phù hợp:</b>\n\n
+Chọn các sản phẩm chăm sóc da không chứa dầu và không gây kích ứng, giúp kiểm soát dầu và ngăn chặn sự phát triển của mụn đinh râu.\n\n
+
+<b>3. Sử dụng kem cạo râu chất lượng:</b>\n\n
+Sử dụng kem cạo râu hoặc gel cạo râu chất lượng để giảm kích thích và tổn thương da. Hãy cạo râu theo hướng tóc mọc để tránh làm tổn thương nang tóc.\n\n
+
+<b>4. Chế độ ăn uống và lối sống lành mạnh:</b>\n\n
+Ăn uống cân đối, uống đủ nước và duy trì lối sống lành mạnh có thể giúp cải thiện sức khỏe da.\n\n
+
+<b>5. Không nên nặn mụn đinh râu:</b>\n\n
+Nặn mụn đinh râu có thể làm tổn thương da và tăng nguy cơ nhiễm trùng. Hãy để mụn tự tỏa và sưng tự nhiên.\n\n
+
+<b>6. Sử dụng kem chống nhiễm trùng:</b>\n\n
+Nếu bạn có mụn đinh râu sưng và đau, sử dụng kem chống nhiễm trùng nhẹ để giảm nguy cơ nhiễm trùng.\n\n
+
+<b>7. Chăm sóc da thường xuyên:</b>\n\n
+Thực hiện các liệu pháp chăm sóc da như tẩy tế bào chết, mặt nạ làm sạch và dưỡng ẩm để duy trì sự cân bằng da.\n\n
+</string>
+    <string name="cause_munmu" ><b>1. Tăng sản xuất dầu:</b>\n\n
+Khi tuyến dầu tăng cường sản xuất dầu, nó có thể dẫn đến tắc nghẽn của nang tóc. Sự tắc nghẽn này tạo điều kiện thuận lợi cho vi khuẩn Propionibacterium acnes (P. acnes) phát triển, gây viêm nhiễm và mụn mủ.\n\n
+
+<b>2. Chất bã nhờn và tế bào da chết:</b>\n\n
+Sự tích tụ của chất bã nhờn và tế bào da chết có thể làm tắc nghẽn lỗ chân lông, tạo điều kiện cho vi khuẩn phát triển.\n\n
+
+<b>3. Thay đổi hormone:</b>\n\n
+Sự biến động hormone, đặc biệt là trong giai đoạn dậy thì, mang thai, và thậm chí là trong chu kỳ kinh nguyệt hàng tháng ở phụ nữ, có thể ảnh hưởng đến tình trạng da và tăng nguy cơ mụn mủ.\n\n
+
+<b>4. Stress:</b>\n\n
+Stress có thể tăng sản xuất hormone cortisol, có thể gây kích thích tăng sản xuất dầu trên da, đồng thời ảnh hưởng đến hệ thống miễn dịch của cơ thể.\n\n
+
+<b>5. Dùng sản phẩm chăm sóc da không đúng cách:</b>\n\n
+Sử dụng các sản phẩm chăm sóc da có thể gây kích ứng hoặc làm tăng mỡ trên da, tạo điều kiện cho sự phát triển của mụn mủ.\n\n
+
+<b>6. Di truyền:</b>\n\n
+Yếu tố di truyền cũng có thể đóng vai trò trong việc xác định liệu bạn có khả năng phát ban mụn mủ hay không.\n\n
+</string>
+    <string name="solution_munmu" ><b>1. Rửa mặt đúng cách:</b>\n\n
+- Sử dụng sữa rửa mặt dành cho da mụn.\n\n
+- Rửa mặt hàng ngày để loại bỏ chất bã nhờn, tế bào da chết và bụi bẩn.\n\n
+- Tránh rửa mặt quá mạnh, vì điều này có thể kích thích tăng sản xuất dầu.\n\n
+
+<b>2. Sử dụng sản phẩm chăm sóc da đúng loại:</b>\n\n
+- Chọn sản phẩm chăm sóc da không chứa dầu (non-comedogenic) để tránh tắc nghẽn lỗ chân lông.\n\n
+- Sử dụng kem chống nắng hàng ngày để bảo vệ da khỏi tác động của tia UV.\n\n
+- Tránh chạm vào da:\n\n
+  - Không nên chạm vào mặt bằng tay bẩn.\n\n
+  - Tránh việc nặn mụn mủ, vì điều này có thể gây viêm nhiễm và để lại sẹo.\n\n
+
+<b>3. Dụng cụ trang điểm sạch sẽ:</b>\n\n
+- Sử dụng bọt biển, cọ trang điểm và các sản phẩm khác làm sạch thường xuyên.\n\n
+
+<b>4. Duy trì chế độ dinh dưỡng lành mạnh:</b>\n\n
+- Ăn uống cân đối, giàu vitamin và khoáng chất.\n\n
+- Giữ cân nặng ổn định để tránh tăng hormone gây mụn.\n\n
+
+<b>5. Kiểm soát stress:</b>\n\n
+- Thực hành các phương pháp giảm stress như thiền, yoga hoặc hoạt động thể dục.\n\n
+
+<b>6. Sử dụng sản phẩm chứa acid salicylic hoặc benzoyl peroxide:</b>\n\n
+- Sản phẩm này có thể giúp làm giảm viêm và giết khuẩn trên da.\n\n
+
+<b>7. Tham khảo ý kiến của chuyên gia da liễu:</b>\n\n
+- Nếu tình trạng mụn mủ kéo dài hoặc trở nên nghiêm trọng, hãy tham khảo ý kiến của bác sĩ hoặc chuyên gia da liễu.\n\n
+</string>
+    <string name="cause_munnotnang_munboc" ><b><i>MỤN NỐT NANG</i></b>\n\n
+<b>1. Tăng sản xuất dầu:</b>\n\n
+Sự tăng sản xuất dầu trên da có thể làm tắc nghẽn nang lông, tạo điều kiện thuận lợi cho sự phát triển của mụn nốt nang.\n\n
+
+<b>2. Chế độ ăn uống:</b>\n\n
+Thức ăn có thể ảnh hưởng đến tình trạng da. Thức ăn có chỉ số đường huyết cao hoặc thức ăn chứa nhiều đường và dầu có thể gây kích thích sản xuất dầu và tăng nguy cơ mụn nốt nang.\n\n
+
+<b>3. Thay đổi hormone:</b>\n\n
+Sự biến động về hormone, đặc biệt là trong giai đoạn dậy thì, thai kỳ, hay trong thời kỳ kinh nguyệt, có thể gây tăng sản xuất dầu và tăng kích thước của nang lông.\n\n
+
+<b>4. Sự căng thẳng:</b>\n\n
+Căng thẳng có thể kích thích tăng sản xuất cortisol, một hormone có thể gây kích thích tăng sản xuất dầu.\n\n
+<b><i>MỤN BỌC</i></b>\n\n
+
+<b>1. Nang lông bị nhiễm trùng:</b>\n\n
+Mụn bọc thường xuất hiện khi nang lông bị nhiễm trùng. Bã nhờn và tế bào chết có thể tạo môi trường thuận lợi cho sự phát triển của vi khuẩn, gây viêm nhiễm.\n\n
+
+<b>2. Tắc nghẽn lỗ chân lông:</b>\n\n
+Sự tắc nghẽn lỗ chân lông bởi bã nhờn và tế bào da chết có thể tạo điều kiện cho mụn bọc phát triển.\n\n
+
+<b>3. Áp lực và ma sát:</b>\n\n
+Áp lực và ma sát từ quần áo, tay chải, hoặc cảm giác đeo mặt nạ có thể kích thích da và gây ra mụn bọc.\n\n
+
+<b>4. Chăm sóc da không đúng cách:</b>\n\n
+Sử dụng sản phẩm chăm sóc da không phù hợp hoặc quá nhiều có thể làm khô da, kích thích tăng sản xuất dầu và gây ra mụn bọc.\n\n
+</string>
+    <string name="solution_munnotnang_munboc" ><b><i>Chăm sóc da hàng ngày</i></b>\n\n
+
+<b>1. Rửa mặt đúng cách:</b>\n\n
+- Sử dụng sữa rửa mặt nhẹ và không chứa chất làm khô da.\n\n
+- Rửa mặt hàng ngày và sau khi tập thể dục để loại bỏ dầu và bã nhờn.\n\n
+<b>2. Sử dụng kem chống nắng:</b>\n\n
+- Kem chống nắng giúp bảo vệ da khỏi tác động của tia UV, ngăn chặn tình trạng da nổi mụn trở nên tồi tệ hơn.\n\n
+
+<b><i>Chăm sóc da đặc biệt</i></b>\n\n
+
+<b>1. Sử dụng sản phẩm chăm sóc da chứa acid salicylic hoặc glycolic:</b>\n\n
+Acid salicylic và glycolic có thể giúp làm sạch lỗ chân lông, loại bỏ tế bào chết, và kiểm soát dầu.\n\n
+<b>2. Kem chống mụn:</b>\n\n
+Sử dụng kem chống mụn chứa các thành phần như benzoyl peroxide hoặc retinoid để kiểm soát viêm nhiễm và ngăn chặn sự hình thành mụn.\n\n
+
+<b><i>Lối sống lành mạnh</i></b>\n\n
+
+<b>1. Chế độ ăn uống lành mạnh:</b>\n\n
+- Giảm ăn thức ăn có thể gây kích thích sự sản xuất dầu và chọn thức ăn giàu chất chống ô nhiễm.\n\n
+<b>2. Duy trì lịch trình ngủ đều đặn:</b>\n\n
+- Thiếu ngủ có thể làm tăng cường tình trạng căng thẳng và kích thích sự sản xuất dầu.\n\n
+<b>3. Giữ cơ thể luôn được hydrat hóa:</b>\n\n
+- Uống đủ nước hàng ngày để giữ cho da được hydrat hóa từ bên trong.\n\n
+
+<b><i>Tránh những yếu tố kích thích</i></b>\n\n
+
+<b>1. Tránh chạm vào khuôn mặt:</b>\n\n
+- Không nên chạm vào mặt bằng tay bẩn, vì nó có thể gây nhiễm trùng và kích thích sự hình thành mụn.\n\n
+
+<b>2. Tránh stress:</b>\n\n
+- Thực hiện các hoạt động giảm stress như thiền, yoga, hoặc hoạt động vận động nhẹ.\n\n
+
+<b><i>Thăm bác sĩ hoặc chuyên gia da liễu:</i></b>\n\n
+Nếu tình trạng da của bạn không cải thiện hoặc trở nên tồi tệ, hãy thăm bác sĩ hoặc chuyên gia da liễu để được tư vấn và điều trị chuyên sâu hơn. Bác sĩ có thể kê đơn thuốc hoặc đề xuất liệu pháp chăm sóc da chuyên sâu phù hợp với tình trạng da của bạn.
+
+
+
+
+
+</string>
+    <string name="cause_munthit" ><b>1. Tăng sản xuất dầu da:</b>\n\n
+Sự tăng sản xuất dầu từ tuyến dầu sebaceous là một trong những nguyên nhân chính gây mụn thịt. Dầu da thừa có thể tạo điều kiện thuận lợi cho vi khuẩn phát triển và gây nổi mụn.\n\n
+
+<b>2. Chế độ ăn uống không lành mạnh:</b>\n\n
+Chế độ ăn uống có thể ảnh hưởng đến sự xuất hiện của mụn thịt. Thức ăn có thể kích thích tăng sản xuất dầu hoặc gây kích ứng cho da.\n\n
+
+<b>3. Thay đổi hormone:</b>\n\n
+Sự thay đổi hormone, đặc biệt là trong giai đoạn dậy thì, mang lại nhiều biến động cho tình trạng da. Sự thay đổi hormone cũng có thể làm tăng sản xuất dầu da.\n\n
+
+<b>4. Stress:</b>\n\n
+Stress có thể gây ra nhiều vấn đề cho da, bao gồm cả mụn thịt. Stress có thể kích thích tuyến dầu sebaceous làm tăng sản xuất dầu.\n\n
+
+<b>5. Sử dụng mỹ phẩm không phù hợp:</b>\n\n
+Một số sản phẩm mỹ phẩm chứa các chất gây kích ứng hoặc có thể làm tăng sản xuất dầu, đặc biệt là nếu sử dụng quá mức.\n\n
+
+<b>6. Di truyền:</b>\n\n
+Yếu tố di truyền cũng có thể đóng vai trò trong việc gây mụn thịt. Nếu trong gia đình có người có vấn đề về mụn thịt, nguy cơ mắc bệnh này có thể tăng.\n\n
+
+<b>7. Môi trường ô nhiễm:</b>\n\n
+Môi trường ô nhiễm có thể tạo điều kiện cho sự phát triển của vi khuẩn và chất cặn trên da, cũng như tăng cường sản xuất dầu.\n\n
+
+<b>8. Vi khuẩn Propionibacterium acnes:</b>\n\n
+Đây là một loại vi khuẩn thường sống trên da, và khi tăng nhanh chóng có thể gây kích thích tuyến dầu và dẫn đến mụn thịt.\n\n
+</string>
+    <string name="solution_munthit" ><b>1. Chăm sóc da hàng ngày:</b>\n\n
+Sử dụng sữa rửa mặt chứa axit salicylic hoặc glycolic để giúp làm sạch chất cặn và dầu dư thừa.\n\n
+Sử dụng kem chống nắng hàng ngày để bảo vệ da khỏi tác động có hại của tia UV.\n\n
+Tránh sử dụng các sản phẩm chăm sóc da chứa dầu và chất làm bóng.\n\n
+
+<b>2. Chế độ ăn uống và lối sống:</b>\n\n
+Duy trì một chế độ ăn uống cân đối với nhiều rau củ, trái cây và nước.\n\n
+Hạn chế tiêu thụ thức ăn chứa đường và chất béo.\n\n
+Tăng cường hoạt động thể chất để cải thiện sức khỏe tổng thể và giảm stress.\n\n
+
+<b>3. Quản lý stress:</b>\n\n
+Học kỹ thuật giảm stress như thiền, yoga, hoặc thể dục nhẹ để giúp giảm căng thẳng.\n\n
+Đảm bảo giấc ngủ đủ và chất lượng để hỗ trợ quá trình tái tạo da.\n\n
+
+<b>4. Sử dụng sản phẩm chăm sóc da:</b>\n\n
+Chọn sản phẩm chăm sóc da không chứa dầu (oil-free) và không gây kích ứng cho da.\n\n
+Sử dụng kem chống mụn chứa các thành phần như benzoyl peroxide hoặc salicylic acid.\n\n
+
+<b>5. Không nên tự nặn mụn:</b>\n\n
+Việc tự nặn mụn có thể làm tổn thương da và tăng nguy cơ nhiễm trùng.\n\n
+
+<b>6. Thăm bác sĩ hoặc chuyên gia da liễu:</b>\n\n
+Nếu tình trạng mụn thịt không cải thiện hoặc trở nên nặng, hãy thảo luận với bác sĩ hoặc chuyên gia da liễu. Họ có thể đề xuất các phương pháp điều trị chuyên sâu như thuốc kem, thuốc uống hoặc liệu pháp laser.\n\n
+</string>
+    <string name="cause_muntrungca" ><b>1. Sự tăng sản xuất dầu:</b>\n\n
+Khi tuyến dầu sebum sản xuất dầu nhiều hơn cần thiết, dầu có thể tắc nghẽn lỗ chân lông. Khi lỗ chân lông bị tắc, nó tạo điều kiện thuận lợi cho sự phát triển của vi khuẩn Propionibacterium acnes, gây viêm nhiễm và mụn trứng cá.\n\n
+
+<b>2. Thay đổi hormonal:</b>\n\n
+Sự biến động hoocmon, đặc biệt là trong giai đoạn dậy thì, là một nguyên nhân quan trọng. Sự thay đổi này có thể kích thích tăng sản xuất dầu và làm tăng kích thước của tuyến dầu.\n\n
+
+<b>3. Sự tăng cường tế bào da chết:</b>\n\n
+Tế bào da chết có thể tích tụ trên bề mặt da, kết hợp với dầu và tạo ra chất nhầy. Khi chất nhầy này tắc nghẽn lỗ chân lông, nó tạo điều kiện thuận lợi cho vi khuẩn gây mụn.\n\n
+
+<b>4. Yếu tố di truyền:</b>\n\n
+Nếu có người trong gia đình của bạn có vấn đề về mụn trứng cá, bạn có thể có nguy cơ cao hơn.\n\n
+
+<b>5. Sử dụng mỹ phẩm không phù hợp:</b>\n\n
+Một số loại mỹ phẩm có thể chứa các thành phần có thể kích thích tăng sản xuất dầu hoặc gây tắc nghẽn lỗ chân lông, góp phần vào sự hình thành mụn trứng cá.\n\n
+
+<b>6. Áp lực và căng thẳng:</b>\n\n
+Các nghiên cứu đã chỉ ra rằng áp lực và căng thẳng có thể tăng cường sản xuất dầu, tăng cơ hội xuất hiện mụn trứng cá.\n\n
+</string>
+    <string name="solution_muntrungca" ><b>1. Rửa mặt đúng cách:</b>\n\n
+Rửa mặt hàng ngày để loại bỏ dầu, bã nhờn và tế bào chết.\n\n
+Sử dụng sữa rửa mặt chứa acid salicylic hoặc benzoyl peroxide, các thành phần giúp kiểm soát dầu và làm giảm viêm nhiễm.\n\n
+
+<b>2. Sử dụng sản phẩm chăm sóc da phù hợp:</b>\n\n
+Chọn kem chống nắng không chứa dầu để tránh tăng sản xuất dầu.\n\n
+Sử dụng kem chống nắng hàng ngày để bảo vệ da khỏi tác động của tia UV, và tránh tình trạng da bị tổn thương.\n\n
+
+<b>3. Giữ da sạch sẽ:</b>\n\n
+Tránh chạm vào mặt bằng tay bẩn.\n\n
+Không nên nặn mụn, vì điều này có thể làm tổn thương da và gây sẹo.\n\n
+
+<b>4. Thay đổi chế độ ăn uống:</b>\n\n
+Ăn một chế độ ăn giàu vitamin và khoáng chất.\n\n
+Hạn chế ăn đồ chứa đường và các thực phẩm có thể làm tăng cường sự phát triển của mụn.\n\n
+
+<b>5. Duy trì lối sống lành mạnh:</b>\n\n
+Đảm bảo ngủ đủ giấc và giảm căng thẳng.\n\n
+Tập thể dục đều đặn để cải thiện sức khỏe tổng thể của bạn.\n\n
+
+<b>6. Sử dụng sản phẩm chăm sóc da chứa retinoids:</b>\n\n
+Retinoids có thể giúp kiểm soát sự sản xuất dầu và kích thích tái tạo tế bào da.\n\n
+
+<b>7. Thăm bác sĩ hoặc chuyên gia da liễu:</b>\n\n
+Nếu tình trạng mụn trứng cá của bạn không cải thiện hoặc trở nên nặng, hãy thảo luận với bác sĩ hoặc chuyên gia da liễu.\n\n
+Bác sĩ có thể kê đơn thuốc hoặc đề xuất các phương pháp điều trị chuyên sâu như laser hoặc liệu pháp hóa học.\n\n
+</string>
+
+    <!--Layout - view_common_ance -->
+    <string name="noteTitle">LƯU Ý</string>
+    <string name="noteContent">Kết quả chẩn đoán chỉ là tham khảo, không thay thế cho chuyên gia y tế. Hãy đến phòng khám da liễu để đảm bảo chẩn đoán chính xác.</string>
+    <string name="imageTitle">HÌNH ẢNH CHẨN ĐOÁN</string>
+    <string name="diaTitleCard">KẾT QUẢ CHẨN ĐOÁN</string>
+    <string name="commonTitle">TÓM TẮT</string>
+    <string name="extendTitle">CHI TIẾT</string>
+    <string name="anceButtonListTitle">THÔNG TIN CÁC LOẠI MỤN</string>
+    <string name="title_view_common">Kết quả chẩn đoán</string>
+
+    <!--Layout - view_details_ance -->
+    <string name="anceTitle">THÔNG TIN LOẠI MỤN</string>
+    <string name="causeTitle">NGUYÊN NHÂN</string>
+    <string name="solutionTitle">KHẮC PHỤC</string>
+
+
+    <!--Layout - view_home -->
+    <string name="areaFirstTitle">KHU VỰC CHẨN ĐOÁN</string>
+    <string name="captureButton">Chụp ảnh mới</string>
+    <string name="galleryButton">Chọn ảnh từ thư viện</string>
+    <string name="areaSecondTitle">THÔNG TIN KHÁC</string>
+    <string name="findNearSpaButton">Tìm spa gần đây</string>
+    <string name="rateAppButton">Đánh giá ứng dụng</string>
+    <string name="infoAppButton">Thông tin ứng dụng</string>
+
+    <!--Layout - view_information -->
+    <string name="toolbarTextView">Thông tin ứng dụng</string>
+    <string name="txtIntro">Giới thiệu</string>
+    <string name="txtDescIntro">FaceDia là ứng dụng giúp chẩn đoán, phân tích và nhận dạng các loại mụn có trên da mặt và đề xuất các giải pháp cho người dùng.</string>
+    <string name="txtAuthor">Tác giả</string>
+    <string name="txtDescAuthor">Nguyễn Trung Nhẫn</string>
+    <string name="txtPrivate">Bảo mật - Quyền riêng tư</string>
+    <string name="txtDescPrivate">Chúng tôi đặt quyền riêng tư của người dùng lên hàng đầu. Ảnh của bạn sẽ được mã hóa và gửi ẩn danh đến máy chủ để phân tích, các dữ liệu được giữ lại để cải thiện chất lượng sản phẩm.\n\nThông tin của bạn được bảo mật và chỉ dùng cho mục đích cải thiện dữ liệu chẩn đoán. \n\nCuối cùng, SUN Studio trân trọng cảm ơn bạn đã cài đặt và sử dụng ứng dụng FaceDia!</string>
+
+    <!--Layout - view_permission -->
+    <string name="btn_allow">Cho phép và tiếp tục</string>
+
+    <!--AppHome-->
+    <string name="selectImageNotAllow">Ứng dụng có thể chưa được cấp quyền để truy cập ảnh này. Vui lòng cấp quyền và thử lại sau!</string>
+    <string name="shareLinkText">Chia sẻ link qua</string>
+
+    <!--AppViewCommon -->
+    <string name="firstCommon">Kết quả cho thấy làn da khớp với</string>
+    <string name="lastCommon">các khuôn mặt đang có mụn.</string>
+    <string name="noAnce">Xin chúc mừng, bạn không có mụn để chẩn đoán!</string>
+    <string name="more70">Khả năng cao bạn đang bị</string>
+    <string name="range">khoảng</string>
+    <string name="rangePercent">với tỉ lệ khoảng</string>
+    <string name="less40">Bạn không có nhiều mụn, chỉ có ít</string>
+    <string name="both50">Bạn đang có ít mụn</string>
+    <string name="scrollMore">Kéo xuống để xem kết quả chi tiết.</string>
+    <string name="moreCanCommon">Rất có khả năng bạn đang bị</string>
+    <string name="and">và</string>
+    <string name="moreCan">Khả năng cao mắc phải</string>
+    <string name="moreCanExtra">Khả năng có thêm</string>
+    <string name="lessCan">Và có rất ít</string>
+
+    <string name="nav_open">Mở</string>
+    <string name="nav_close">Đóng</string>
+    <string name="clearAll"><u>Xóa lịch sử</u></string>
+    <string name="titleRecentHistory">CHẨN ĐOÁN GẦN ĐÂY</string>
+    <string name="noRecentHistory">Chưa có chẩn đoán gần đây!\nHãy bắt đầu chẩn đoán mới!</string>
+    <string name="confirmDeleteContent">Bạn có chắc chắn muốn xóa hết không?</string>
+    <string name="confirmDeleteTitle">Xác nhận xóa</string>
+    <string name="confirmButton">Xác nhận</string>
+    <string name="cancelButton">Hủy</string>
+    <string name="newDiagnoseButton">Chẩn đoán mới</string>
+    <string name="titleGuideDiagnose">Hướng dẫn chẩn đoán</string>
+    <string name="noAncePreview"><b>Không có mụn!</b></string>
+
+    <string name="text_guilde_diagnose"><b>1. Chuẩn bị:</b>\n
+- Đảm bảo môi trường xung quanh đủ sáng để ảnh không mờ.\n
+- Sử dụng điện thoại hoặc máy ảnh chất lượng để có hình ảnh rõ nét.\n
+        <b>2. Góc Chụp:</b>\n
+- Giữ thiết bị ở góc thẳng, không nghiêng.\n
+- Chụp từ khoảng cách vừa đủ để mặt nằm trong khung hình.\n
+        <b>3. Khuôn Mặt:</b>\n
+- Đảm bảo khuôn mặt nằm giữa khung hình.
+- Tránh che khuôn mặt bằng tóc, kính, hoặc vật dụng khác.\n
+        <b>4. Ánh Sáng:</b>\n
+- Tránh ánh sáng mạnh trực tiếp để tránh bóng đậm.\n
+- Ưu tiên sử dụng ánh sáng tự nhiên khi có thể.\n
+        <b>5. Tiến hành chẩn đoán</b></string>
+
+    <string name="connect_service">Đang kết nối dịch vụ…</string>
+    <string name="shorting_result">Đang tóm tắt kết quả…</string>
+    <string name="diagnosing_ance">Đang chẩn đoán các loại mụn…</string>
+    <string name="scanning_position_ance">"Đang tìm vị trí mụn…"</string>
+
+</resources>

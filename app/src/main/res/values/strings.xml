@@ -1,0 +1,503 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">FaceDia</string>
+    <string name="detail_name">Acne Diagnostic Scan</string>
+    <string name="toolbar_title">FaceDia - Acne Diagnostic Scan</string>
+    <string name="btn_capquyen">Allow</string>
+    <string name="lb_need_Intenet">No Internet, FaceDia requires Internet to function!</string>
+    <string name="txt_chitiet">FaceDia needs the following permissions to operate: Internet connection, access to storage, and access to the camera.\nTap <b>"Allow"</b> below to grant permissions to FaceDia!
+        \n<b>How FaceDia works:</b>\n- <b>Step 1:</b> Capture an image of your face.\n- <b>Step 2:</b> Analyze the image on the server.\n- <b>Step 3:</b> Process and return the diagnostic result.
+        \nThe most accurate results are obtained with acne-prone skin, in well-lit environments, and clear face captures. Additionally, ensure that your camera has good quality. A drawback is that sometimes hair may be mistaken for blackheads.
+        \n<b>Privacy and data policy:</b>\nWe prioritize user privacy. Your photos will be encrypted and sent anonymously to the server for analysis. The data is retained to improve product quality. If you want to help us improve analysis results, send skin photo data to the email address: sunstudio.dev@gmail.com\nYour information is secure and used only for diagnostic data improvement purposes. \nFinally, SUN Studio sincerely thanks you for installing and using the FaceDia app!
+    </string>
+    <string name="guide_take">Adjust your face within the frame</string>
+    <string name="copyright">Copyright ©2023 SUN Studio</string>
+    <string name="devby">Developed by Team DevGo\nBTEC FPT HCM</string>
+    <string name="no_face">Unable to detect a face!\nPlease try again!</string>
+    <string name="wait_dia">Diagnosing… Please wait!</string>
+    <string name="wait_res">Loading results… Please wait!</string>
+    <string name="diagnose">Diagnose</string>
+    <!--cac loai mun-->
+    <string name="muncam_banhon">Comedones, Oil Acne</string>
+    <string name="mundauden">Blackheads</string>
+    <string name="mundautrang">Whiteheads</string>
+    <string name="mundinhrau">Ingrown Hairs, Folliculitis</string>
+    <string name="munmu">Pustules</string>
+    <string name="munnotnang">Cystic Acne, Nodules</string>
+    <string name="munthit">Papules</string>
+    <string name="muntrungca">Milium</string>
+    <string name="khongxacdinh">Uncertain</string>
+
+    <string name="newchandoan">Creating a new diagnosis…</string>
+    <string name="nocamera">Your device does not have a camera; some features will not work!</string>
+    <string name="failloadcamera">Unable to open the camera on your device!</string>
+
+    <string name="empty_cs_img">You have not selected any images!</string>
+    <string name="loithuvien">An error occurred when selecting images from the library!</string>
+    <string name="lb_err_rq">The server may be busy or undergoing maintenance. Please try again later!</string>
+    <string name="lb_err_xoaycamera">An error occurred; unable to rotate your camera!</string>
+    <!--New feature - Check Acne-->
+    <string name="lb_wait_checkacne">Diagnosing acne…</string>
+    <string name="lb_back_exit">Press "back" again to exit the application</string>
+    <!--New string-->
+    <string name="lb_rate_app">Rate the app</string>
+    <!--Check value-->
+    <string name="cannotcheckface">Continue diagnosis, skip face recognition</string>
+    <string name="minversiontopaht">You need to use Android 8.0 Oreo or higher to use this feature!</string>
+    <string name="lb_image_not_brightness">The captured image is not bright enough!</string>
+    <string name="lb_image_brightness">The captured image is too bright!</string>
+    <string name="msg_image_not_brightness">The captured image is not bright enough. Please choose a well-lit location and try again!</string>
+    <string name="msg_image_brightness">The captured image is too bright. Please choose a location with just enough light and try again!</string>
+    <string name="msg_deny_permission">Permission denied.</string>
+    <string name="msg_must_have_camera">Your device must have a camera to use this application!</string>
+    <string name="title_get_permission_app">Please grant app permissions</string>
+    <string name="title_get_permission_msg_app">Camera and Library Access are necessary permissions for the app to function properly.</string>
+    <string name="select_image_from_library">Select image from library</string>
+    <string name="this_is_your_face">This is your face</string>
+    <string name="click_to_change_camera">Tap to change the camera</string>
+    <string name="click_to_select_image_from_library">Tap to select an image from the library</string>
+    <string name="cannot_open_img">Unable to open the selected image. Please try again!</string>
+    <string name="upload_backup_server">Transferring to the backup server. Please wait!</string>
+    <string name="logo">LOGO</string>
+
+    <!-- New Ance Area -->
+    <string name="cause_muncam_banhon" ><b><i>COMEDONES</i></b>\n\n
+<b>1. Increased Sebum Production:</b> Excessive sebum production from the oil glands is a major cause of comedones. This excess oil can combine with dead skin cells to form comedones.\n\n
+<b>2. Imbalanced Nutrition:</b> Nutrition significantly affects the skin condition. Deficiencies in vitamins A, E, and minerals like zinc can contribute to the formation of comedones.\n\n
+<b>3. Hormonal Changes:</b> Fluctuations in hormones, especially during puberty and menstrual cycles, can increase sebum production, leading to comedones.\n\n
+<b>4. Improper Skin Cleansing:</b> Irregularities in skin cleansing can increase the likelihood of comedone formation. Proper cleansing is essential to remove oil, sebum, and dead skin cells.\n\n
+<b><i>OIL ACNE</i></b>\n\n
+<b>1. Genetic Factors:</b> Genetic factors can influence the type of skin you have. If there is a family history of oil acne issues, you may be more prone to it as well.\n\n
+<b>2. Hormonal Changes:</b> Hormonal fluctuations, such as during puberty, menstrual cycles, or even stress, can increase sebum production and elevate the risk of oil acne.\n\n
+<b>3. Use of Inappropriate Skincare Products:</b> Using incorrect or products containing ingredients that can stimulate increased sebum production is also a cause of oil acne.</string>
+    <string name="solution_muncam_banhon" ><b>1. Proper Skincare:</b>\n\n
+- Use a facial cleanser suitable for your skin type.\n\n
+- Apply sunscreen daily to protect your skin from the harmful effects of UV rays.\n\n
+<b>2. Balanced Nutrition:</b>\n\n
+- Incorporate a diet rich in vitamins and minerals.\n\n
+- Drink an adequate amount of water daily to maintain skin moisture.\n\n
+<b>3. Use Appropriate Skincare Products:</b>\n\n
+- Choose skincare products that are oil-free and non-irritating.\n\n
+- Avoid using products that can excessively dry out the skin.\n\n
+<b>4. Regularly Cleanse the Skin:</b>\n\n
+- Wash your face daily to remove excess oil and dead skin cells.\n\n
+- Use toner to balance the oil on the skin.\n\n
+<b>5. Avoid Touching the Skin Too Much:</b>\n\n
+- Limit touching your face to prevent bacterial contamination.\n\n
+- Avoid squeezing pimples, as it can damage the skin and cause infection.\n\n
+<b>6. Exercise Regularly:</b>\n\n
+- Regular physical activity helps improve blood circulation and stimulate the detoxification of toxins from the body.\n\n
+<b>7. Reduce Stress:</b>\n\n
+- Stress can increase sebum production. Practice stress-reducing methods such as meditation, yoga, or engaging in recreational activities.\n\n
+<b>8. Consult a Doctor or Dermatologist:</b>\n\n
+- If comedones or oil acne conditions do not improve, seek the advice of a doctor or dermatologist for specialized consultation and treatment.</string>
+    <string name="cause_mundauden" ><b>1. Increased Sebum Production:</b> When the oil glands intensify sebum production, it can create favorable conditions for the formation of blackheads. The growth of oil glands often increases during puberty but can also be influenced by genetic and hormonal factors.\n\n
+<b>2. Increased Dead Skin Cells:</b> Dead skin cells often peel and fall off, especially on the facial area. When these dead skin cells combine with oil, they can form a thick, sticky substance, clogging pores and creating blackheads.\n\n
+<b>3. Sebum and Dead Skin Cells Clogging Pores:</b> When pores are clogged, oil and dead skin cells cannot escape from the skin. This creates an ideal environment for bacterial growth and the formation of blackheads.\n\n
+<b>4. Environmental Pollution:</b> Exposure to environmental pollution, dirt, and the impact of bacterial particles can stimulate increased sebum production and enhance the formation of blackheads.\n\n
+<b>5. Use of Inappropriate Cosmetics:</b> Some types of cosmetics, especially those containing oil or additives, can enhance sebum production and contribute to pore blockage.</string>
+    <string name="solution_mundauden" ><b>1. Proper Face Cleansing:</b>\n\n
+Use a facial cleanser containing salicylic acid or glycolic acid to help remove oil and dead skin cells.\n\n
+Cleanse your face daily to eliminate accumulated sebum and dead skin cells on the skin.\n\n
+<b>2. Use Suitable Skincare Products:</b>\n\n
+Apply sunscreen daily to protect the skin from the effects of UV rays, a common cause of skin damage and increased sebum production.\n\n
+Choose products that are oil-free and non-irritating to the skin.\n\n
+<b>3. Regular Exfoliation:</b> Use an exfoliating cream to remove dead skin cells and prevent pore blockage. However, avoid excessive use to prevent skin damage.\n\n
+<b>4. Keep the Skin Hydrated:</b>\n\n
+Use a lightweight moisturizer to prevent the skin from drying, especially after cleansing.\n\n
+<b>5. Avoid Touching the Face:</b> Avoid touching your face without washing your hands first to prevent bacteria from hands entering the pores.\n\n
+<b>6. Internal Skincare:</b>\n\n
+Maintain a balanced diet and drink enough water to support skin health.\n\n
+Avoid stress, as it can affect hormones and increase sebum production.\n\n
+<b>7. Specialized Treatment:</b>\n\n
+Use products or treatments recommended by a dermatologist, such as tretinoin or specialized beauty therapies, to help control oil and brighten the skin.\n\n
+<b>8. Avoid Squeezing Blackheads:</b> Squeezing blackheads can cause skin damage and increase the risk of inflammation.</string>
+    <string name="cause_mundautrang" ><b>1. Increased Sebum Production:</b>\n
+When sebum production increases, the oil glands on the skin intensify oil production, leading to the accumulation of oil and dead skin cells in the pores, creating favorable conditions for bacterial growth.\n\n
+
+<b>2. Bacteria:</b>\n
+Propionibacterium acnes bacteria commonly inhabit the skin and can significantly contribute to the formation of whiteheads.\n\n
+
+<b>3. Pore Blockage:</b>\n
+The accumulation of dead skin cells, oil, and sebum can block pores, creating conditions for the development of whiteheads.\n\n
+
+<b>4. Hormonal Changes:</b>\n
+Hormonal changes in the body, especially during puberty, lead to an increase in sebum production and may contribute to the formation of whiteheads.\n\n
+
+<b>5. Dietary Habits:</b>\n
+Diet can also impact the health of the skin. Certain foods can stimulate oil production and the appearance of whiteheads.\n\n
+
+<b>6. Pressure and Stress:</b>\n
+Stress and psychological pressure can affect hormonal balance, contributing to the occurrence of whiteheads.\n\n
+
+<b>7. Improper Use of Skincare Products:</b>\n
+Using inappropriate or harsh skincare products can irritate the skin and lead to pore blockage.\n\n
+
+<b>8. Genetic Factors:</b>\n
+Genetic factors play a significant role in skin conditions, and if someone in the family has issues with whiteheads, there is a high likelihood that others in the family may experience the same.</string>
+
+    <string name="solution_mundautrang" ><b>1. Daily Skincare:</b>\n\n
+Use a gentle facial cleanser to clean your face daily, especially after exposure to a dusty environment.\n\n
+Apply sunscreen to protect the skin from the effects of UV rays.\n\n
+
+<b>2. Use Suitable Skincare Products:</b>\n\n
+Choose skincare products that do not contain irritating ingredients. Use a moisturizer to keep the skin adequately hydrated, but avoid products with oils that can clog pores.\n\n
+
+<b>3. Avoid Touching the Face:</b>\n\n
+Avoid unnecessary touching of the face, as bacteria can spread from the hands to the skin.\n\n
+
+<b>4. Balanced Nutrition:</b>\n\n
+Maintain a balanced diet with plenty of vegetables, fruits, and water to improve skin health from within.\n\n
+
+<b>5. Reduce Stress:</b>\n\n
+Engage in stress-reducing activities such as meditation, yoga, or physical exercise to reduce pressure and improve mood.\n\n
+
+<b>6. Use Skincare Products with Salicylic Acid or Benzoyl Peroxide:</b>\n\n
+These ingredients can help clean pores and reduce acne-causing bacteria. However, test the product on a small patch of skin before using it entirely to ensure it doesn\'t cause irritation.\n\n
+
+<b>7. Avoid Squeezing Pimples:</b>\n\n
+Squeezing pimples can damage the skin and increase the risk of bacterial infection, causing inflammation and pain.\n\n
+
+<b>8. Consult a Doctor or Dermatologist:</b>\n\n
+If whiteheads do not improve or become severe, consult a doctor or dermatologist for an accurate assessment and appropriate treatment.</string>
+
+    <string name="cause_mundaudinh" ><b>1. Hair Follicle Blockage:</b>\n\n
+When hair follicles are blocked, oil produced by the hair follicle glands cannot be expelled onto the skin surface, creating conditions for bacteria to grow and causing ingrown hairs.\n\n
+
+<b>2. Excess Oil:</b>\n\n
+Increased oil production can create conditions for the development of ingrown hairs. This often occurs during puberty or due to other hormonal changes.\n\n
+
+<b>3. Bacteria:</b>\n\n
+Bacteria naturally live on the skin, but under favorable conditions, they can stimulate the growth of oil glands and lead to ingrown hairs.\n\n
+
+<b>4. Improper Shaving:</b>\n\n
+Shaving improperly or using dull razors can damage the skin and increase the likelihood of hair follicles becoming blocked.\n\n
+
+<b>5. Use of Inappropriate Skincare Products:</b>\n\n
+Using skincare products containing chemicals that may cause irritation can increase the risk of ingrown hairs.\n\n
+
+<b>6. Genetic Inheritance:</b>\n\n
+Some individuals may have a genetic predisposition to develop ingrown hairs.</string>
+
+    <string name="solution_mundaudinh" ><b>1. Maintain Skin Hygiene:</b>\n\n
+Cleanse your face daily to remove excess oil, sebum, and dead skin cells. Use a gentle facial cleanser that does not contain irritating chemicals.\n\n
+
+<b>2. Use Appropriate Skincare Products:</b>\n\n
+Choose skincare products that are oil-free and non-irritating to help control oil and prevent the development of ingrown hairs.\n\n
+
+<b>3. Use Quality Shaving Products:</b>\n\n
+Use quality shaving cream or gel to reduce irritation and skin damage. Shave in the direction of hair growth to avoid damaging hair follicles.\n\n
+
+<b>4. Balanced Diet and Healthy Lifestyle:</b>\n\n
+Maintain a balanced diet, stay hydrated, and adopt a healthy lifestyle to improve skin health.\n\n
+
+<b>5. Avoid Picking at Ingrown Hairs:</b>\n\n
+Picking at ingrown hairs can damage the skin and increase the risk of infection. Allow ingrown hairs to resolve naturally.\n\n
+
+<b>6. Use Antiseptic Cream:</b>\n\n
+If you have swollen and painful ingrown hairs, use a mild antiseptic cream to reduce the risk of infection.\n\n
+
+<b>7. Regular Skincare:</b>\n\n
+Incorporate skincare practices such as exfoliation, cleansing masks, and moisturizing to maintain skin balance.</string>
+
+    <string name="cause_munmu" ><b>1. Increased Oil Production:</b>\n\n
+When the sebaceous glands enhance oil production, it can lead to the blockage of hair follicles. This blockage creates favorable conditions for the growth of Propionibacterium acnes (P. acnes) bacteria, causing inflammation and pus-filled pimples.\n\n
+
+<b>2. Sebum and Dead Skin Cells:</b>\n\n
+The accumulation of sebum and dead skin cells can clog pores, creating conditions for bacterial growth.\n\n
+
+<b>3. Hormonal Changes:</b>\n\n
+Hormonal fluctuations, especially during puberty, pregnancy, and even during the monthly menstrual cycle in women, can affect the skin condition and increase the risk of pus-filled pimples.\n\n
+
+<b>4. Stress:</b>\n\n
+Stress can increase the production of the hormone cortisol, which may stimulate increased oil production on the skin and impact the body\'s immune system.\n\n
+
+<b>5. Improper Use of Skincare Products:</b>\n\n
+Using skincare products that may cause irritation or increase oil on the skin can create conditions for the development of pus-filled pimples.\n\n
+
+<b>6. Genetic Factors:</b>\n\n
+Genetic factors can also play a role in determining whether you are prone to developing pus-filled pimples or not.\n\n
+</string>
+
+    <string name="solution_munmu" ><b>1. Cleanse Your Face Properly:</b>\n\n
+- Use a facial cleanser designed for acne-prone skin.\n\n
+- Wash your face daily to remove excess oil, dead skin cells, and dirt.\n\n
+- Avoid overwashing your face, as this can stimulate increased oil production.\n\n
+
+<b>2. Use Appropriate Skincare Products:</b>\n\n
+- Choose non-comedogenic skincare products to avoid clogging pores.\n\n
+- Use sunscreen daily to protect your skin from UV radiation.\n\n
+- Avoid touching your face:\n\n
+  - Do not touch your face with dirty hands.\n\n
+  - Avoid squeezing pus-filled pimples, as this can cause inflammation and leave scars.\n\n
+
+<b>3. Keep Makeup Tools Clean:</b>\n\n
+- Regularly clean makeup sponges, brushes, and other tools.\n\n
+
+<b>4. Maintain a Healthy Diet:</b>\n\n
+- Eat a balanced diet rich in vitamins and minerals.\n\n
+- Maintain stable body weight to avoid hormonal fluctuations that can cause acne.\n\n
+
+<b>5. Manage Stress:</b>\n\n
+- Practice stress reduction techniques such as meditation, yoga, or physical exercise.\n\n
+
+<b>6. Use Products Containing Salicylic Acid or Benzoyl Peroxide:</b>\n\n
+- These products can help reduce inflammation and kill bacteria on the skin.\n\n
+
+<b>7. Consult a Dermatologist:</b>\n\n
+- If pus-filled pimples persist or become severe, seek the advice of a dermatologist or healthcare professional.\n\n
+</string>
+
+    <string name="cause_munnotnang_munboc" ><b><i>FOLLICULAR ACNE</i></b>\n\n
+<b>1. Increased Oil Production:</b>\n\n
+The increased oil production on the skin can clog hair follicles, creating favorable conditions for the development of follicular acne.\n\n
+
+<b>2. Diet:</b>\n\n
+Diet can impact the skin\'s condition. Foods with a high glycemic index or those containing excessive sugar and oil can stimulate oil production and increase the risk of follicular acne.\n\n
+
+<b>3. Hormonal Changes:</b>\n\n
+Hormonal fluctuations, especially during puberty, pregnancy, or menstrual cycles, can lead to increased oil production and enlarged hair follicles.\n\n
+
+<b>4. Stress:</b>\n\n
+Stress can stimulate the production of cortisol, a hormone that can stimulate increased oil production.\n\n
+<b><i>BOIL ACNE</i></b>\n\n
+
+<b>1. Infected Hair Follicles:</b>\n\n
+Boil acne often occurs when hair follicles become infected. Excess oil and dead skin cells can create an environment conducive to bacterial growth, leading to inflammation.\n\n
+
+<b>2. Clogged Pores:</b>\n\n
+Clogged pores due to excess oil and dead skin cells can create conditions for boil acne to develop.\n\n
+
+<b>3. Pressure and Friction:</b>\n\n
+Pressure and friction from clothing, brushes, or mask wearing can stimulate the skin and cause boil acne.\n\n
+
+<b>4. Improper Skincare:</b>\n\n
+Using inappropriate or excessive skincare products can dry out the skin, stimulate increased oil production, and cause boil acne.\n\n
+</string>
+
+    <string name="solution_munnotnang_munboc" ><b><i>Daily Skincare</i></b>\n\n
+
+<b>1. Proper Face Cleansing:</b>\n\n
+- Use a gentle and non-drying facial cleanser.\n\n
+- Cleanse your face daily and after exercising to remove oil and sebum.\n\n
+<b>2. Use Sunscreen:</b>\n\n
+- Sunscreen helps protect the skin from the effects of UV rays, preventing acne-prone skin from getting worse.\n\n
+
+<b><i>Specialized Skincare</i></b>\n\n
+
+<b>1. Use Skincare Products with Salicylic Acid or Glycolic Acid:</b>\n\n
+Salicylic acid and glycolic acid can help clean pores, remove dead skin cells, and control oil.\n\n
+<b>2. Acne Cream:</b>\n\n
+Use acne cream containing ingredients like benzoyl peroxide or retinoids to control inflammation and prevent acne formation.\n\n
+
+<b><i>Healthy Lifestyle</i></b>\n\n
+
+<b>1. Healthy Diet:</b>\n\n
+- Reduce consumption of foods that can stimulate oil production and choose pollution-fighting foods.\n\n
+<b>2. Maintain a Regular Sleep Schedule:</b>\n\n
+- Lack of sleep can enhance stress and stimulate oil production.\n\n
+<b>3. Keep the Body Hydrated:</b>\n\n
+- Drink enough water daily to keep the skin hydrated from within.\n\n
+
+<b><i>Avoid Stimulating Factors</i></b>\n\n
+
+<b>1. Avoid Touching the Face:</b>\n\n
+- Avoid touching the face with dirty hands, as it can cause infection and stimulate acne formation.\n\n
+
+<b>2. Avoid Stress:</b>\n\n
+- Engage in stress-reducing activities such as meditation, yoga, or light physical activity.\n\n
+
+<b><i>Consult a Doctor or Dermatologist:</i></b>\n\n
+If your skin condition does not improve or worsens, consult a doctor or dermatologist for advice and more specialized treatment. A doctor may prescribe medication or recommend appropriate deep skincare therapies based on your skin condition.
+</string>
+    <string name="cause_munthit" ><b>1. Increased Sebum Production:</b>\n\n
+The increased production of oil from the sebaceous glands is one of the main causes of whiteheads. Excess oil can create favorable conditions for bacterial growth, leading to the formation of whiteheads.\n\n
+
+<b>2. Unhealthy Diet:</b>\n\n
+Diet can influence the appearance of whiteheads. Certain foods may stimulate increased oil production or cause irritation to the skin.\n\n
+
+<b>3. Hormonal Changes:</b>\n\n
+Hormonal changes, especially during puberty, bring various fluctuations to the skin. Hormonal changes can also contribute to increased oil production on the skin.\n\n
+
+<b>4. Stress:</b>\n\n
+Stress can lead to various skin issues, including whiteheads. Stress can stimulate the sebaceous glands to produce more oil.\n\n
+
+<b>5. Use of Inappropriate Cosmetics:</b>\n\n
+Some cosmetic products contain irritants or can increase oil production, especially when used excessively.\n\n
+
+<b>6. Genetic Factors:</b>\n\n
+Genetic factors can play a role in the development of whiteheads. If there are family members with whitehead issues, the risk of developing this condition may increase.\n\n
+
+<b>7. Environmental Pollution:</b>\n\n
+Environmental pollution can create conditions for the growth of bacteria and debris on the skin, enhancing oil production.\n\n
+
+<b>8. Propionibacterium acnes Bacteria:</b>\n\n
+This is a type of bacteria that naturally resides on the skin and can stimulate sebaceous glands when it proliferates rapidly, leading to the formation of whiteheads.\n\n
+</string>
+
+    <string name="solution_munthit" ><b>1. Daily Skin Care:</b>\n\n
+Use a facial cleanser containing salicylic acid or glycolic acid to clean away excess residue and oil.\n\n
+Apply sunscreen daily to protect the skin from harmful UV rays.\n\n
+Avoid using skincare products containing oil and shine-enhancing ingredients.\n\n
+
+<b>2. Diet and Lifestyle:</b>\n\n
+Maintain a balanced diet with plenty of fruits, vegetables, and water.\n\n
+Limit the consumption of sugary and fatty foods.\n\n
+Incorporate physical activity to improve overall health and reduce stress.\n\n
+
+<b>3. Stress Management:</b>\n\n
+Learn stress-reducing techniques such as meditation, yoga, or light exercise to help alleviate tension.\n\n
+Ensure an adequate and quality sleep to support skin regeneration.\n\n
+
+<b>4. Use Skin Care Products:</b>\n\n
+Choose oil-free and non-irritating skincare products.\n\n
+Use acne-fighting creams containing ingredients like benzoyl peroxide or salicylic acid.\n\n
+
+<b>5. Avoid Popping Pimples:</b>\n\n
+Popping pimples can damage the skin and increase the risk of infection.\n\n
+
+<b>6. Consult a Doctor or Dermatologist:</b>\n\n
+If the condition of whiteheads does not improve or worsens, consult with a doctor or dermatologist. They may recommend advanced treatments such as topical medications, oral medications, or laser therapy.\n\n
+</string>
+
+    <string name="cause_muntrungca" ><b>1. Excess Sebum Production:</b>\n\n
+When the sebaceous glands produce more oil than necessary, the excess oil can clog pores. When pores are blocked, it creates favorable conditions for the growth of Propionibacterium acnes bacteria, leading to inflammation and acne.\n\n
+
+<b>2. Hormonal Changes:</b>\n\n
+Hormonal fluctuations, especially during puberty, are a significant factor. These changes can stimulate increased oil production and enlarge the sebaceous glands.\n\n
+
+<b>3. Accumulation of Dead Skin Cells:</b>\n\n
+Dead skin cells can build up on the skin\'s surface, combining with oil to create a sticky substance. When this substance clogs pores, it creates favorable conditions for bacteria that cause acne.\n\n
+
+<b>4. Genetic Factors:</b>\n\n
+If someone in your family has issues with acne, you may be at a higher risk.\n\n
+
+<b>5. Use of Inappropriate Cosmetics:</b>\n\n
+Certain cosmetics may contain ingredients that can stimulate increased oil production or clog pores, contributing to the formation of acne.\n\n
+
+<b>6. Pressure and Stress:</b>\n\n
+Studies have indicated that pressure and stress can enhance oil production, increasing the likelihood of acne development.\n\n
+</string>
+
+    <string name="solution_muntrungca" ><b>1. Proper Facial Cleansing:</b>\n\n
+Cleanse your face daily to remove oil, sebum, and dead skin cells.\n\n
+Use a facial cleanser containing salicylic acid or benzoyl peroxide, ingredients that help control oil and reduce inflammation.\n\n
+
+<b>2. Use Suitable Skincare Products:</b>\n\n
+Choose oil-free sunscreen to avoid increasing oil production.\n\n
+Apply sunscreen daily to protect your skin from the harmful effects of UV rays and prevent skin damage.\n\n
+
+<b>3. Keep the Skin Clean:</b>\n\n
+Avoid touching your face with dirty hands.\n\n
+Avoid squeezing pimples, as this can damage the skin and cause scars.\n\n
+
+<b>4. Adjust Your Diet:</b>\n\n
+Maintain a diet rich in vitamins and minerals.\n\n
+Limit consumption of sugary foods and foods that may enhance acne development.\n\n
+
+<b>5. Maintain a Healthy Lifestyle:</b>\n\n
+Ensure an adequate amount of sleep and reduce stress.\n\n
+Exercise regularly to improve your overall health.\n\n
+
+<b>6. Use Skincare Products with Retinoids:</b>\n\n
+Retinoids can help control oil production and stimulate skin cell regeneration.\n\n
+
+<b>7. Consult a Doctor or Dermatologist:</b>\n\n
+If your acne condition does not improve or becomes severe, consult with a doctor or dermatologist.\n\n
+A doctor may prescribe medications or recommend advanced treatments such as laser therapy or chemical peels.\n\n
+</string>
+
+
+    <!--Layout - view_common_ance -->
+    <string name="noteTitle">NOTE</string>
+    <string name="noteContent">The diagnostic result is for reference only and does not replace consultation with a healthcare professional. Visit a dermatologist for an accurate diagnosis.</string>
+    <string name="imageTitle">DIAGNOSTIC IMAGES</string>
+    <string name="diaTitleCard">DIAGNOSTIC RESULTS</string>
+    <string name="commonTitle">SUMMARY</string>
+    <string name="extendTitle">DETAILS</string>
+    <string name="anceButtonListTitle">INFORMATION ABOUT TYPES OF ACNE</string>
+    <string name="title_view_common">Diagnostic results</string>
+
+
+    <!--Layout - view_details_ance -->
+    <string name="anceTitle">TYPES OF ACNE INFORMATION</string>
+    <string name="causeTitle">CAUSES</string>
+    <string name="solutionTitle">SOLUTIONS</string>
+
+
+    <!--Layout - view_home -->
+    <string name="areaFirstTitle">DIAGNOSTIC AREA</string>
+    <string name="captureButton">Capture New Photo</string>
+    <string name="galleryButton">Choose Photo from Gallery</string>
+    <string name="areaSecondTitle">OTHER INFORMATION</string>
+    <string name="findNearSpaButton">Find nearby spa</string>
+    <string name="rateAppButton">Rate the App</string>
+    <string name="infoAppButton">App Information</string>
+
+    <!--Layout - view_information -->
+    <string name="toolbarTextView">App Information</string>
+    <string name="txtIntro">Introduction</string>
+    <string name="txtDescIntro">FaceDia is an application that helps diagnose, analyze, and identify various types of facial acne, providing solutions for users.</string>
+    <string name="txtAuthor">Author</string>
+    <string name="txtDescAuthor">Nguyễn Trung Nhẫn</string>
+    <string name="txtPrivate">Security - Privacy</string>
+    <string name="txtDescPrivate">We prioritize user privacy. Your photos will be encrypted and sent anonymously to the server for analysis, with data retained to enhance product quality.\n\nYour information is secure and only used for diagnostic data improvement purposes.\n\nFinally, SUN Studio sincerely thanks you for installing and using the FaceDia app!</string>
+
+    <!--Layout - view_permission -->
+    <string name="btn_allow">Allow and Continue</string>
+
+    <!--AppHome-->
+    <string name="selectImageNotAllow">The application may not have permission to access this image. Please grant permission and try again later!</string>
+    <string name="shareLinkText">Share link via</string>
+
+    <!--AppViewCommon -->
+    <string name="firstCommon">The results indicate that your skin matches</string>
+    <string name="lastCommon">faces with acne.</string>
+    <string name="noAnce">Congratulations, you don\'t have any acne to diagnose!</string>
+    <string name="more70">There is a high chance that you might have</string>
+    <string name="range">around</string>
+    <string name="rangePercent">with an approximate ratio of</string>
+    <string name="less40">You don\'t have many acne, just a few</string>
+    <string name="both50">You have a moderate amount of acne</string>
+    <string name="scrollMore">Scroll down to see detailed results.</string>
+    <string name="moreCanCommon">There is a high chance you might have</string>
+    <string name="and">and</string>
+    <string name="moreCan">There is a high chance of having</string>
+    <string name="moreCanExtra">There might be additional</string>
+    <string name="lessCan">And there is very little</string>
+
+    <!-- to toggle the open close button of the navigation drawer -->
+    <string name="nav_open">Open</string>
+    <string name="nav_close">Close</string>
+    <string name="clearAll"><u>Clear History</u></string>
+    <string name="titleRecentHistory">RECENT DIAGNOSES</string>
+    <string name="noRecentHistory">No recent diagnoses!\nStart a new diagnosis now!</string>
+    <string name="confirmDeleteContent">Are you sure you want to delete all?</string>
+    <string name="confirmDeleteTitle">Confirm Delete</string>
+    <string name="confirmButton">Confirm</string>
+    <string name="cancelButton">Cancel</string>
+    <string name="newDiagnoseButton">New Diagnosis</string>
+    <string name="titleGuideDiagnose">Diagnosis Guide</string>
+    <string name="noAncePreview"><b>No pimples!</b></string>
+
+    <string name="text_guilde_diagnose"><b>1. Preparation:</b>\n
+- Ensure a well-lit environment for clear images.\n
+- Use a quality phone or camera for sharp images.\n
+<b>2. Shooting Angle:</b>\n
+- Keep the device at a straight angle, not tilted.\n
+- Capture from a distance that fits the face within the frame.\n
+<b>3. Face Position:</b>\n
+- Ensure the face is centered within the frame.
+- Avoid covering the face with hair, glasses, or other objects.\n
+<b>4. Lighting:</b>\n
+- Avoid direct strong light to prevent harsh shadows.\n
+- Prefer natural light when possible.\n
+<b>5. Begin Diagnosis</b></string>
+
+    <string name="connect_service">Connecting to the service…</string>
+    <string name="shorting_result">Summarizing the results…</string>
+    <string name="diagnosing_ance">Diagnosing types of acne…</string>
+    <string name="scanning_position_ance">Scanning acne positions…</string>
+
+
+</resources>
