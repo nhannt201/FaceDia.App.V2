@@ -27,6 +27,7 @@ import com.google.android.gms.ads.LoadAdError;
 import com.google.android.gms.ads.interstitial.InterstitialAd;
 import com.google.android.gms.ads.interstitial.InterstitialAdLoadCallback;
 
+import java.io.File;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -109,6 +110,13 @@ public class AppHome extends AppCompatActivity  {
 
         if(HistoryManager.hasHistoryFiles(this)) {
             List<HistoryObject> cardItemList = generateCardItems();
+
+            if(cardItemList.size() == 0) {
+                arrowLeft.setVisibility(View.INVISIBLE);
+                arrowRight.setVisibility(View.INVISIBLE);
+                txtNoRecentHistory.setVisibility(View.VISIBLE);
+                return;
+            }
 
             adapter = new CardAdapter(this, cardItemList);
             recyclerView.setAdapter(adapter);
@@ -202,12 +210,23 @@ public class AppHome extends AppCompatActivity  {
 
         List<HistoryObject> historyObjects = HistoryManager.readAllJsonFromHistory(this);
 
-        if (!historyObjects.isEmpty()) {
-            cardItems.addAll(historyObjects);
-            txtClearAll.setVisibility(View.VISIBLE);
-        } else {
-            Log.d("FaceDia:Home:", "No History objects found in directory");
+        if(historyObjects.isEmpty()) return cardItems;
+
+        for (int i = 0; i < historyObjects.size(); i++) {
+            HistoryObject object = historyObjects.get(i);
+            String imagePath = object.getImagePath();
+            if (imagePath != null && !imagePath.isEmpty()) {
+                File imgFile = new File(imagePath);
+                if (imgFile.exists()) {
+                    cardItems.add(object);
+                }
+            }
         }
+
+        if(cardItems.size() > 0) {
+            txtClearAll.setVisibility(View.VISIBLE);
+        }
+
         return cardItems;
     }
 

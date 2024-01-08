@@ -11,8 +11,8 @@ android {
         minSdkVersion 22
         targetSdkVersion 34
         multiDexEnabled true
-        versionCode 61
-        versionName "2.2"
+        versionCode 62
+        versionName "2.2.1"
 
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         signingConfig signingConfigs.debug

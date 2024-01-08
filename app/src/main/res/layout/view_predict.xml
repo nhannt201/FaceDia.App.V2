@@ -100,11 +100,19 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:textAlignment="center"
-            android:text="Đang xử lý..."
+            android:text="@string/connect_service"
             android:textColor="#000000"
             android:textSize="18sp"
             android:textStyle="bold"
             android:visibility="visible" />
     </LinearLayout>
+
+    <Button
+        android:id="@+id/cancelButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="@style/ButtonCancelStyle"
+        android:text="@string/cancelButton"
+        android:layout_margin="16dp" />
 
 </LinearLayout>

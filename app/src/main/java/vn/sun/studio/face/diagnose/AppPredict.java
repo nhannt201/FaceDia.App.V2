@@ -8,6 +8,7 @@ import android.graphics.Bitmap;
 import android.graphics.BitmapFactory;
 import android.os.Bundle;
 import android.util.Log;
+import android.widget.Button;
 import android.widget.ImageView;
 import android.widget.TextView;
 import android.widget.Toast;
@@ -44,6 +45,8 @@ public class AppPredict extends AppCompatActivity {
     boolean hasAnce = false;
 
     ImageView imagePredict;
+
+    Button cancelButton;
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -95,6 +98,13 @@ public class AppPredict extends AppCompatActivity {
         ImageView shareButton = findViewById(R.id.shareIcon);
         shareButton.setOnClickListener(v -> ViewHelper.shareLink(this));
 
+        cancelButton = findViewById(R.id.cancelButton);
+        cancelButton.setOnClickListener((v) -> {
+            Intent intent = new Intent(AppPredict.this, AppDiagnose.class);
+            startActivity(intent);
+            finish();
+        });
+
     }
 
     private void moveResultActivity(String json_result, String json_result_acne) {
@@ -112,7 +122,10 @@ public class AppPredict extends AppCompatActivity {
         startActivity(intent);
     }
 
+    boolean calledAd = false;
     private void callAdMob(String json_result, String json_result_acne) {
+        if(calledAd) return;
+
         if (mInterstitialAd != null) {
             mInterstitialAd.show(AppPredict.this);
             mInterstitialAd.setFullScreenContentCallback(new FullScreenContentCallback(){
@@ -152,6 +165,7 @@ public class AppPredict extends AppCompatActivity {
             Log.d("TAG", "The interstitial ad wasn't ready yet.");
             moveResultActivity(json_result, json_result_acne);
         }
+        calledAd = true;
     }
 
     private void showToastOnUIThread(final String message) {
@@ -208,4 +222,11 @@ public class AppPredict extends AppCompatActivity {
             new Thread(() -> uploader.uploadPredictAnce(uploadFilePath, callBackError, callBackSuccess, callStopDialog )).start();
     }
 
+    @Override
+    public void onBackPressed() {
+        super.onBackPressed();
+        Intent intent = new Intent(getApplicationContext(), AppDiagnose.class);
+        startActivity(intent);
+        finish();
+    }
 }

@@ -18,6 +18,7 @@ import androidx.recyclerview.widget.RecyclerView;
 
 import org.json.JSONException;
 
+import java.io.File;
 import java.util.List;
 
 import vn.sun.studio.face.diagnose.R;
@@ -78,6 +79,9 @@ public class CardAdapter extends RecyclerView.Adapter<CardAdapter.ViewHolder> {
     @Override
     public void onBindViewHolder(@NonNull ViewHolder holder, final int position) {
         HistoryObject currentItem = cardItemList.get(position);
+
+        File imgFile = new File(currentItem.getImagePath());
+        if(!imgFile.exists()) return;
 
         Bitmap imgFaceBitmap = BitmapFactory.decodeFile(currentItem.getImagePath());
         if(currentItem.getSource() == 1 && currentItem.getCameraRotated() == -1) {

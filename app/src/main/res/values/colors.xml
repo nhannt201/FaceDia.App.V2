@@ -9,5 +9,9 @@
     <color name="white">#FFFFFFFF</color>
     <color name="green_logo">#056839</color>
     <color name="red">#A52A2A</color>
+
     <color name="ActionBarTitleColor">#FFFFFF</color>
+
+    <color name="button_default">#056839</color>
+    <color name="button_cancel">#A52A2A</color>
 </resources>

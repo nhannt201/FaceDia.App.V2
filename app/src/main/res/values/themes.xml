@@ -12,5 +12,13 @@
         <item name="titleTextColor">@color/ActionBarTitleColor</item>
         <!-- Status bar color. -->
         <item name="android:statusBarColor" >?attr/colorPrimaryVariant</item>
-           </style>
+    </style>
+
+    <style name="ButtonDefaultStyle" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/button_default</item>
+    </style>
+
+    <style name="ButtonCancelStyle" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/button_cancel</item>
+    </style>
 </resources>
