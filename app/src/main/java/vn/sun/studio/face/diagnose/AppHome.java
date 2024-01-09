@@ -214,12 +214,16 @@ public class AppHome extends AppCompatActivity  {
 
         for (int i = 0; i < historyObjects.size(); i++) {
             HistoryObject object = historyObjects.get(i);
+            try {
             String imagePath = object.getImagePath();
             if (imagePath != null && !imagePath.isEmpty()) {
                 File imgFile = new File(imagePath);
                 if (imgFile.exists()) {
                     cardItems.add(object);
                 }
+            }
+            } catch (NullPointerException ignored) {
+
             }
         }
 

@@ -206,7 +206,15 @@ public class AppPredict extends AppCompatActivity {
 
             Runnable callStopDialog = () -> {};
 
-            Runnable callBackError = this::startCheckAnce;
+
+        Runnable callBackError = () -> {
+            startCheckAnce();
+
+            String selectPath = source  == 0 ? staticUploadPath : uploadFilePath;
+            Bitmap originalBitmap = BitmapFactory.decodeFile(selectPath);
+            PredictHelper.saveBitmapToFile(this, originalBitmap);
+        };
+
 
             Uploader uploader = new Uploader();
             Runnable callBackSuccess = () -> {

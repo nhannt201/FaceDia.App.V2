@@ -150,7 +150,7 @@ public class PredictHelper {
         imageView.setRotation(targetAngle);
     }
 
-    private static void saveBitmapToFile(Context context, Bitmap bitmap) {
+    public static void saveBitmapToFile(Context context, Bitmap bitmap) {
         String cacheFolder = context.getExternalFilesDir(null).getAbsolutePath() + "/cache/";
         File directory = new File(cacheFolder);
         if (!directory.exists()) {
