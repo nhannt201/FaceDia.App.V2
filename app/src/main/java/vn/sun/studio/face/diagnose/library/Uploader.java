@@ -18,7 +18,7 @@ public class Uploader  {
     int serverResponseCode = 0;
     public String json_result = "";
     public String json_result_acne = "";
-    String severUrl = "https://facedia-api.azurewebsites.net";
+    String severUrl = "https://api-v2.trungnhan.name.vn";
     String upLoadServerAnalytics =  "/uploadgetresults";
     String upLoadServerCheckAcne = "/getcheckacne";
 

@@ -72,7 +72,7 @@ public class AppPredict extends AppCompatActivity {
         if(camera_now > -1) {
             PredictHelper.rotateImageView(imagePredict, camera_now);
         }
-        startUploadAndPredict(imagePredict);
+        startUploadAndCheck();
 
         // Start Google Admob
         MobileAds.initialize(this, initializationStatus -> {});
@@ -201,34 +201,46 @@ public class AppPredict extends AppCompatActivity {
         new Thread(() -> uploader.uploadFileAzure(selectPath, callBackError, callBackSuccess, callStopDialog, callBackNext)).start();
     }
 
-    private void startUploadAndPredict(ImageView imagePredict) {
-            processingTextView.setText(getString(R.string.connect_service));
+    private void startUploadAndCheck() {
+        processingTextView.setText(getString(R.string.connect_service));
 
-            Runnable callStopDialog = () -> {};
+        hasAnce = true;
 
+        startCheckAnce();
 
-        Runnable callBackError = () -> {
-            startCheckAnce();
-
-            String selectPath = source  == 0 ? staticUploadPath : uploadFilePath;
-            Bitmap originalBitmap = BitmapFactory.decodeFile(selectPath);
-            PredictHelper.saveBitmapToFile(this, originalBitmap);
-        };
-
-
-            Uploader uploader = new Uploader();
-            Runnable callBackSuccess = () -> {
-
-                    Runnable callNextAction = this::startCheckAnce;
-                    runOnUiThread(() -> {
-                        PredictHelper.setImageAndDraw(this, imagePredict, uploader.json_predict, uploadFilePath, processingTextView, callNextAction);
-                        hasAnce = PredictHelper.hasAnce(uploader.json_predict);
-                    });
-
-
-            };
-            new Thread(() -> uploader.uploadPredictAnce(uploadFilePath, callBackError, callBackSuccess, callStopDialog )).start();
+        String selectPath = source  == 0 ? staticUploadPath : uploadFilePath;
+        Bitmap originalBitmap = BitmapFactory.decodeFile(selectPath);
+        PredictHelper.saveBitmapToFile(this, originalBitmap);
     }
+
+//    private void startUploadAndPredict(ImageView imagePredict) {
+//            processingTextView.setText(getString(R.string.connect_service));
+//
+//            Runnable callStopDialog = () -> {};
+//
+//
+//        Runnable callBackError = () -> {
+//            startCheckAnce();
+//
+//            String selectPath = source  == 0 ? staticUploadPath : uploadFilePath;
+//            Bitmap originalBitmap = BitmapFactory.decodeFile(selectPath);
+//            PredictHelper.saveBitmapToFile(this, originalBitmap);
+//        };
+//
+//
+//            Uploader uploader = new Uploader();
+//            Runnable callBackSuccess = () -> {
+//
+//                    Runnable callNextAction = this::startCheckAnce;
+//                    runOnUiThread(() -> {
+//                        PredictHelper.setImageAndDraw(this, imagePredict, uploader.json_predict, uploadFilePath, processingTextView, callNextAction);
+//                        hasAnce = PredictHelper.hasAnce(uploader.json_predict);
+//                    });
+//
+//
+//            };
+//            new Thread(() -> uploader.uploadPredictAnce(uploadFilePath, callBackError, callBackSuccess, callStopDialog )).start();
+//    }
 
     @Override
     public void onBackPressed() {

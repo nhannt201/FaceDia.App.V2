@@ -1,9 +1,9 @@
 <component name="libraryTable">
   <library name="Gradle: androidx.camera:camera-lifecycle:1.3.0@aar" external-system-id="GRADLE">
     <CLASSES>
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-3/c95f2636bd8d2e3304f2d63bceb45e4f/transformed/jetified-camera-lifecycle-1.3.0/jars/classes.jar!/" />
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-3/c95f2636bd8d2e3304f2d63bceb45e4f/transformed/jetified-camera-lifecycle-1.3.0/AndroidManifest.xml" />
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-3/c95f2636bd8d2e3304f2d63bceb45e4f/transformed/jetified-camera-lifecycle-1.3.0/res" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-3/bef091d3dd5125e0f5f7448e325d7d55/transformed/jetified-camera-lifecycle-1.3.0/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-3/bef091d3dd5125e0f5f7448e325d7d55/transformed/jetified-camera-lifecycle-1.3.0/res" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-3/bef091d3dd5125e0f5f7448e325d7d55/transformed/jetified-camera-lifecycle-1.3.0/AndroidManifest.xml" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>

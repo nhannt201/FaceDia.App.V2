@@ -11,8 +11,8 @@ android {
         minSdkVersion 22
         targetSdkVersion 34
         multiDexEnabled true
-        versionCode 63
-        versionName "2.2.2"
+        versionCode 64
+        versionName "2.2.3"
 
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         signingConfig signingConfigs.debug
@@ -47,9 +47,9 @@ android {
 }
 
 dependencies {
-    implementation platform('com.google.firebase:firebase-bom:32.6.0')
-    implementation 'com.google.firebase:firebase-analytics:21.5.0'
-    implementation 'com.google.android.gms:play-services-ads:22.6.0'
+    implementation platform('com.google.firebase:firebase-bom:33.2.0')
+    implementation 'com.google.firebase:firebase-analytics:22.1.0'
+    implementation 'com.google.android.gms:play-services-ads:23.3.0'
     implementation 'com.google.mlkit:face-detection:16.1.5'
     implementation 'com.google.mlkit:vision-common:17.3.0'
     // Use this dependency to use the dynamically downloaded model in Google Play Services
@@ -77,8 +77,8 @@ dependencies {
     implementation "androidx.core:core-role:1.0.0"
 
     testImplementation 'junit:junit:4.13.2'
-    androidTestImplementation 'androidx.test.ext:junit:1.1.5'
-    androidTestImplementation 'androidx.test.espresso:espresso-core:3.5.1'
+    androidTestImplementation 'androidx.test.ext:junit:1.2.1'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.6.1'
     testImplementation 'org.mockito:mockito-core:3.11.2'
 
 
