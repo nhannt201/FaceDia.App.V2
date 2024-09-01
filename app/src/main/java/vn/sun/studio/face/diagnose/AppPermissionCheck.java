@@ -16,7 +16,6 @@ import android.widget.TextView;
 import android.widget.Toast;
 
 import androidx.annotation.NonNull;
-import androidx.annotation.RequiresApi;
 import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.app.ActivityCompat;
@@ -37,68 +36,67 @@ public class AppPermissionCheck extends AppCompatActivity {
         TextView textView = findViewById(R.id.textYeuCau);
         textView.setMovementMethod(new ScrollingMovementMethod());
         Button btn_allow = findViewById(R.id.btn_allow);
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
-            btn_allow.setOnClickListener(v -> checkPermission());
-        }
+        btn_allow.setOnClickListener(v -> checkPermission());
     }
 
     private void showExplanation() {
         AlertDialog.Builder builder = new AlertDialog.Builder(this);
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
-            builder.setTitle(getString(R.string.title_get_permission_app))
-                    .setMessage(getString(R.string.title_get_permission_msg_app))
-                    .setPositiveButton(android.R.string.ok, (dialog, id) -> requestPermission());
-        }
+        builder.setTitle(getString(R.string.title_get_permission_app))
+                .setMessage(getString(R.string.title_get_permission_msg_app))
+                .setPositiveButton(android.R.string.ok, (dialog, id) -> requestPermission());
         builder.create().show();
     }
 
-    @RequiresApi(api = Build.VERSION_CODES.TIRAMISU)
     private void requestPermission() {
         List<String> permissionName = new ArrayList<>();
         permissionName.add(Manifest.permission.CAMERA);
-        permissionName.add(Manifest.permission.READ_EXTERNAL_STORAGE);
-        permissionName.add(Manifest.permission.READ_MEDIA_IMAGES);
-        permissionName.add(Manifest.permission.WRITE_EXTERNAL_STORAGE);
-        String[] permissionArray = permissionName.toArray(new String[permissionName.size()]);
+
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+            permissionName.add(Manifest.permission.READ_EXTERNAL_STORAGE);
+            permissionName.add(Manifest.permission.WRITE_EXTERNAL_STORAGE);
+        }
+
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+            permissionName.add(Manifest.permission.READ_MEDIA_IMAGES);
+        }
+
+        String[] permissionArray = permissionName.toArray(new String[0]);
         ActivityCompat.requestPermissions(this, permissionArray, MY_PERMISSIONS_REQUEST_CODE);
     }
 
-
-    @RequiresApi(api = Build.VERSION_CODES.TIRAMISU)
     protected void checkPermission(){
         int permissionCheck = ContextCompat.checkSelfPermission(this, Manifest.permission.CAMERA)
                 | ContextCompat.checkSelfPermission(this, Manifest.permission.READ_EXTERNAL_STORAGE)
-                | ContextCompat.checkSelfPermission(this, Manifest.permission.READ_MEDIA_IMAGES)
                 | ContextCompat.checkSelfPermission(this, Manifest.permission.WRITE_EXTERNAL_STORAGE);
 
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+            permissionCheck |= ContextCompat.checkSelfPermission(this, Manifest.permission.READ_MEDIA_IMAGES);
+        }
+
         if (permissionCheck != PackageManager.PERMISSION_GRANTED) {
-            // Do something, when permissions not granted
             boolean shouldShowRationale = ActivityCompat.shouldShowRequestPermissionRationale(this, Manifest.permission.CAMERA)
                     || ActivityCompat.shouldShowRequestPermissionRationale(this, Manifest.permission.READ_EXTERNAL_STORAGE)
-                    || ActivityCompat.shouldShowRequestPermissionRationale(this, Manifest.permission.READ_MEDIA_IMAGES)
                     || ActivityCompat.shouldShowRequestPermissionRationale(this, Manifest.permission.WRITE_EXTERNAL_STORAGE);
 
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+                shouldShowRationale |= ActivityCompat.shouldShowRequestPermissionRationale(this, Manifest.permission.READ_MEDIA_IMAGES);
+            }
 
             if (shouldShowRationale) {
-                // If we should give explanation of requested permissions
                 showExplanation();
             } else {
-                // Directly request for required permissions, without explanation
                 requestPermission();
             }
-        }else {
-            // Do something, when permissions are already granted
+        } else {
             if(hasCameraFront()) {
-                Intent intent = new Intent(getApplicationContext(),  AppHome.class);
+                Intent intent = new Intent(getApplicationContext(), AppHome.class);
                 startActivity(intent);
                 finish();
             } else {
-                Toast.makeText(this,getString(R.string.msg_must_have_camera),Toast.LENGTH_SHORT).show();
+                Toast.makeText(this, getString(R.string.msg_must_have_camera), Toast.LENGTH_SHORT).show();
             }
         }
     }
-
-
 
     private boolean hasCameraFront() {
         CameraManager cameraManager = (CameraManager) getSystemService(Context.CAMERA_SERVICE);
@@ -117,23 +115,17 @@ public class AppPermissionCheck extends AppCompatActivity {
         return false;
     }
 
-
     @Override
     public void onRequestPermissionsResult(int requestCode, @NonNull String[] permissions, @NonNull int[] grantResults) {
         super.onRequestPermissionsResult(requestCode, permissions, grantResults);
 
         if (requestCode == MY_PERMISSIONS_REQUEST_CODE) {
             if (grantResults.length > 0 && grantResults[0] == PackageManager.PERMISSION_GRANTED) {
-                // The permission has been granted, so you can continue
-                // to use the features that require the permissions.
                 Intent intent = new Intent(getApplicationContext(), AppHome.class);
                 startActivity(intent);
             } else {
-                // The permission has been denied, so you need to take
-                // appropriate action.
                 Toast.makeText(this, getString(R.string.msg_deny_permission), Toast.LENGTH_SHORT).show();
             }
         }
     }
-
 }

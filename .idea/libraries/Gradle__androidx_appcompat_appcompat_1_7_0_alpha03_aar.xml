@@ -1,12 +1,12 @@
 <component name="libraryTable">
   <library name="Gradle: androidx.appcompat:appcompat:1.7.0-alpha03@aar" external-system-id="GRADLE">
     <ANNOTATIONS>
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-3/2bb0c176cb3f25dcf903bc45d0017bee/transformed/appcompat-1.7.0-alpha03/annotations.zip!/" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-3/8aa01208acf9ebf0f67f168b89457d45/transformed/appcompat-1.7.0-alpha03/annotations.zip!/" />
     </ANNOTATIONS>
     <CLASSES>
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-3/2bb0c176cb3f25dcf903bc45d0017bee/transformed/appcompat-1.7.0-alpha03/AndroidManifest.xml" />
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-3/2bb0c176cb3f25dcf903bc45d0017bee/transformed/appcompat-1.7.0-alpha03/res" />
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-3/2bb0c176cb3f25dcf903bc45d0017bee/transformed/appcompat-1.7.0-alpha03/jars/classes.jar!/" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-3/8aa01208acf9ebf0f67f168b89457d45/transformed/appcompat-1.7.0-alpha03/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-3/8aa01208acf9ebf0f67f168b89457d45/transformed/appcompat-1.7.0-alpha03/res" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-3/8aa01208acf9ebf0f67f168b89457d45/transformed/appcompat-1.7.0-alpha03/AndroidManifest.xml" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>
