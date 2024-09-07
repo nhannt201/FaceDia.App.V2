@@ -18,6 +18,7 @@ import androidx.annotation.NonNull;
 import androidx.appcompat.app.ActionBarDrawerToggle;
 import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
+import androidx.core.app.ActivityOptionsCompat;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
@@ -173,7 +174,12 @@ public class AppHome extends AppCompatActivity  {
         builder.setPositiveButton(R.string.confirmButton, (dialog, id) -> {
             HistoryManager.cleanHistory(this);
             Intent intent = new Intent(this,  AppHome.class);
-            startActivity(intent);
+            ActivityOptionsCompat options = ActivityOptionsCompat.makeCustomAnimation(
+                    this,
+                    R.anim.slide_in_right,
+                    R.anim.slide_out_left
+            );
+            startActivity(intent, options.toBundle());
         });
 
         builder.setNegativeButton(R.string.cancelButton, (dialog, id) -> {
@@ -201,8 +207,12 @@ public class AppHome extends AppCompatActivity  {
         intent.putExtra("camera_now", historyObject.getCameraRotated());
         intent.putExtra("isHistory", true);
         intent.putExtra("hasAnce", historyObject.getHasAnce());
-
-        startActivity(intent);
+        ActivityOptionsCompat options = ActivityOptionsCompat.makeCustomAnimation(
+                this,
+                R.anim.slide_in_right,
+                R.anim.slide_out_left
+        );
+        startActivity(intent, options.toBundle());
     }
 
     private List<HistoryObject> generateCardItems() {

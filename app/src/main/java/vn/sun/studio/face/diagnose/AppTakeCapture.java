@@ -34,6 +34,7 @@ import android.widget.Toast;
 
 import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
+import androidx.core.app.ActivityOptionsCompat;
 
 import com.google.android.gms.ads.AdRequest;
 import com.google.android.gms.ads.LoadAdError;
@@ -252,7 +253,12 @@ public class AppTakeCapture extends AppCompatActivity {
         intent.putExtra("uploadFilePath", uploadFilePath);
         intent.putExtra("camera_now", camera_now);
         intent.putExtra("source", 0);
-        startActivity(intent);
+        ActivityOptionsCompat options = ActivityOptionsCompat.makeCustomAnimation(
+                this,
+                R.anim.slide_in_right,
+                R.anim.slide_out_left
+        );
+        startActivity(intent, options.toBundle());
     }
 
     @Override
@@ -269,7 +275,12 @@ public class AppTakeCapture extends AppCompatActivity {
     public void onBackPressed() {
         super.onBackPressed();
        Intent intent = new Intent(AppTakeCapture.this, AppHome.class);
-       startActivity(intent);
+        ActivityOptionsCompat options = ActivityOptionsCompat.makeCustomAnimation(
+                this,
+                R.anim.slide_in_right,
+                R.anim.slide_out_left
+        );
+       startActivity(intent, options.toBundle());
     }
 
     @Override

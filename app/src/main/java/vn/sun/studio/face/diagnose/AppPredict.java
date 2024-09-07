@@ -15,6 +15,7 @@ import android.widget.Toast;
 
 import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
+import androidx.core.app.ActivityOptionsCompat;
 
 import com.google.android.gms.ads.AdError;
 import com.google.android.gms.ads.AdRequest;
@@ -101,7 +102,12 @@ public class AppPredict extends AppCompatActivity {
         cancelButton = findViewById(R.id.cancelButton);
         cancelButton.setOnClickListener((v) -> {
             Intent intent = new Intent(AppPredict.this, AppDiagnose.class);
-            startActivity(intent);
+            ActivityOptionsCompat options = ActivityOptionsCompat.makeCustomAnimation(
+                    this,
+                    R.anim.slide_in_right,
+                    R.anim.slide_out_left
+            );
+            startActivity(intent, options.toBundle());
             finish();
         });
 
@@ -119,7 +125,13 @@ public class AppPredict extends AppCompatActivity {
         intent.putExtra("hasAnce", hasAnce);
         intent.putExtra("isHistory", false);
 
-        startActivity(intent);
+        ActivityOptionsCompat options = ActivityOptionsCompat.makeCustomAnimation(
+                this,
+                R.anim.slide_in_right,
+                R.anim.slide_out_left
+        );
+
+        startActivity(intent, options.toBundle());
     }
 
     boolean calledAd = false;
@@ -187,7 +199,12 @@ public class AppPredict extends AppCompatActivity {
         Runnable callBackError = () -> {
             showToastOnUIThread(getString(R.string.lb_err_rq));
             Intent intent = new Intent(AppPredict.this, AppDiagnose.class);
-            startActivity(intent);
+            ActivityOptionsCompat options = ActivityOptionsCompat.makeCustomAnimation(
+                    this,
+                    R.anim.slide_in_right,
+                    R.anim.slide_out_left
+            );
+            startActivity(intent, options.toBundle());
         };
 
         Runnable callBackNext = () -> {
@@ -246,7 +263,12 @@ public class AppPredict extends AppCompatActivity {
     public void onBackPressed() {
         super.onBackPressed();
         Intent intent = new Intent(getApplicationContext(), AppDiagnose.class);
-        startActivity(intent);
+        ActivityOptionsCompat options = ActivityOptionsCompat.makeCustomAnimation(
+                this,
+                R.anim.slide_out_left,
+                R.anim.slide_in_right
+        );
+        startActivity(intent, options.toBundle());
         finish();
     }
 }

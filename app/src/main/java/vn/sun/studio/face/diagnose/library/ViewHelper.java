@@ -7,6 +7,8 @@ import android.graphics.Bitmap;
 import android.graphics.Matrix;
 import android.net.Uri;
 
+import androidx.core.app.ActivityOptionsCompat;
+
 import vn.sun.studio.face.diagnose.AppDiagnose;
 import vn.sun.studio.face.diagnose.AppInformation;
 import vn.sun.studio.face.diagnose.AppViewDetails;
@@ -49,12 +51,22 @@ public class ViewHelper {
 
     public static void moveToDiagnose(Context context) {
         Intent intent = new Intent(context.getApplicationContext(),  AppDiagnose.class);
-        context.startActivity(intent);
+        ActivityOptionsCompat options = ActivityOptionsCompat.makeCustomAnimation(
+                context,
+                R.anim.slide_in_right,
+                R.anim.slide_out_left
+        );
+        context.startActivity(intent,  options.toBundle());
     }
 
     public static void moveToAppInfo(Context context) {
         Intent intent = new Intent(context.getApplicationContext(),  AppInformation.class);
-        context.startActivity(intent);
+        ActivityOptionsCompat options = ActivityOptionsCompat.makeCustomAnimation(
+                context,
+                R.anim.slide_in_right,
+                R.anim.slide_out_left
+        );
+        context.startActivity(intent, options.toBundle());
     }
 
     public static void findNearSpa(Context context) {
@@ -85,7 +97,12 @@ public class ViewHelper {
     public static void moveToDetails(Context context, int id) {
         Intent intent = new Intent(context, AppViewDetails.class);
         intent.putExtra("id", id);
-        context.startActivity(intent);
+        ActivityOptionsCompat options = ActivityOptionsCompat.makeCustomAnimation(
+                context,
+                R.anim.slide_in_right,
+                R.anim.slide_out_left
+        );
+        context.startActivity(intent, options.toBundle());
     }
 
     public static Bitmap rotateBitmap(Bitmap source, float angle) {

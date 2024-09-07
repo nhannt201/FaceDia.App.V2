@@ -19,6 +19,7 @@ import androidx.annotation.NonNull;
 import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.app.ActivityCompat;
+import androidx.core.app.ActivityOptionsCompat;
 import androidx.core.content.ContextCompat;
 
 import java.util.ArrayList;
@@ -90,7 +91,12 @@ public class AppPermissionCheck extends AppCompatActivity {
         } else {
             if(hasCameraFront()) {
                 Intent intent = new Intent(getApplicationContext(), AppHome.class);
-                startActivity(intent);
+                ActivityOptionsCompat options = ActivityOptionsCompat.makeCustomAnimation(
+                        this,
+                        R.anim.slide_in_right,
+                        R.anim.slide_out_left
+                );
+                startActivity(intent, options.toBundle());
                 finish();
             } else {
                 Toast.makeText(this, getString(R.string.msg_must_have_camera), Toast.LENGTH_SHORT).show();

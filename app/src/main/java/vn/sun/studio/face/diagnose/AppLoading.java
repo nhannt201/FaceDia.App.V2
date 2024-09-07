@@ -7,6 +7,7 @@ import android.content.pm.PackageManager;
 import android.os.Bundle;
 
 import androidx.appcompat.app.AppCompatActivity;
+import androidx.core.app.ActivityOptionsCompat;
 import androidx.core.content.ContextCompat;
 
 public class AppLoading extends AppCompatActivity {
@@ -20,7 +21,12 @@ public class AppLoading extends AppCompatActivity {
 
     private void goGetPermission() {
         Intent goGetPermission = new Intent(getApplicationContext(), AppPermissionCheck.class);
-        startActivity(goGetPermission);
+        ActivityOptionsCompat options = ActivityOptionsCompat.makeCustomAnimation(
+                this,
+                R.anim.slide_in_right,
+                R.anim.slide_out_left
+        );
+        startActivity(goGetPermission, options.toBundle());
     }
 
     private void checkRedirect() {
@@ -33,7 +39,12 @@ public class AppLoading extends AppCompatActivity {
                 } else {
                     // Do something, when permissions are already granted
                     Intent goHome = new Intent(getApplicationContext(), AppHome.class);
-                    startActivity(goHome);
+                    ActivityOptionsCompat options = ActivityOptionsCompat.makeCustomAnimation(
+                            this,
+                            R.anim.slide_in_right,
+                            R.anim.slide_out_left
+                    );
+                    startActivity(goHome, options.toBundle());
                 }
 
                 finish();

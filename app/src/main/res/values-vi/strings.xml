@@ -451,7 +451,7 @@ Bác sĩ có thể kê đơn thuốc hoặc đề xuất các phương pháp đi
     <!--AppViewCommon -->
     <string name="firstCommon">Kết quả cho thấy làn da khớp với</string>
     <string name="lastCommon">các khuôn mặt đang có mụn.</string>
-    <string name="noAnce">Xin chúc mừng, bạn không có mụn để chẩn đoán!</string>
+    <string name="noAnce">Xin chúc mừng, bạn gần như không có mụn để chẩn đoán!</string>
     <string name="more70">Khả năng cao bạn đang bị</string>
     <string name="range">khoảng</string>
     <string name="rangePercent">với tỉ lệ khoảng</string>
