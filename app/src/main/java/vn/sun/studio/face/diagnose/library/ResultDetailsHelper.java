@@ -4,6 +4,7 @@ import static vn.sun.studio.face.diagnose.library.ViewHelper.changeNumtoName;
 import static vn.sun.studio.face.diagnose.library.ViewHelper.roundNumber;
 
 import android.content.Context;
+import android.util.Log;
 
 import org.json.JSONArray;
 import org.json.JSONException;
@@ -15,134 +16,292 @@ import java.util.List;
 import vn.sun.studio.face.diagnose.R;
 
 public class ResultDetailsHelper {
-        JSONObject resultDetails;
-        List<JSONObject> expResultMore = new ArrayList<>();
-        List<JSONObject> expResultMoreCan = new ArrayList<>();
-        List<JSONObject> expResultMoreCanLittle = new ArrayList<>();
-        Context context;
+    private static final String TAG = "ResultDetailsHelper";
 
-        public ResultDetailsHelper(Context context, String json_result) {
-            this.context = context;
-            try {
-                this.resultDetails = new JSONObject(json_result);
-            } catch (JSONException e) {
-                throw new RuntimeException(e);
-            }
+    private JSONObject resultDetails;
+    private List<JSONObject> expResultMore = new ArrayList<>();
+    private List<JSONObject> expResultMoreCan = new ArrayList<>();
+    private List<JSONObject> expResultMoreCanLittle = new ArrayList<>();
+    private Context context;
+
+    public ResultDetailsHelper(Context context, String json_result) {
+        this.context = context;
+        try {
+            this.resultDetails = new JSONObject(json_result);
+        } catch (JSONException e) {
+            Log.e(TAG, "Invalid JSON provided", e);
+            // Khởi tạo resultDetails thành một JSONObject rỗng để tránh lỗi NullPointerException
+            this.resultDetails = new JSONObject();
         }
+    }
 
-        public String[] getResultByIndex(int index) throws JSONException {
+    /**
+     * Lấy kết quả dựa trên chỉ số.
+     * Nếu không tìm thấy, trả về một mảng rỗng.
+     */
+    public String[] getResultByIndex(int index) {
+        try {
             JSONArray probabilityArray = resultDetails.getJSONArray("probability");
-            return probabilityArray.getString(index).
-                    replace("[", "").
-                    replace("]", "").
-                    replace("\"", "").
-                    split(",");
-        }
-
-        public void filterResult() throws JSONException {
-            JSONArray probabilityArray = resultDetails.getJSONArray("probability");
-            for (int i = 0; i < probabilityArray.length(); i++) {
-                String[] arrProb = probabilityArray.getString(i)
+            if (index >= 0 && index < probabilityArray.length()) {
+                String probString = probabilityArray.getString(index)
                         .replace("[", "")
                         .replace("]", "")
                         .replace("\"", "")
-                        .split(",");
-
-                String anceDiaName = changeNumtoName(context, Integer.parseInt(arrProb[0]));
-                String anceDiaPercent = String.valueOf(roundNumber(arrProb[1]));
-
-                JSONObject objMap = new JSONObject();
-                objMap.put("name", anceDiaName);
-                objMap.put("percent", anceDiaPercent);
-
-                if (roundNumber(arrProb[1]) > 10) {
-                    expResultMore.add(objMap);
-                } else if (roundNumber(arrProb[1]) > 5) {
-                    expResultMoreCan.add(objMap);
-                } else if (roundNumber(arrProb[1]) < 5 ) {
-                    expResultMoreCanLittle.add(objMap);
-                }
-
-            }
-        }
-
-        public  List<JSONObject> getResultMore() {
-            return expResultMore;
-        }
-
-        public  List<JSONObject> getResultMoreCan() {
-            return expResultMoreCan;
-        }
-
-        public  List<JSONObject> getExpResultMoreCanLittle() {
-            return expResultMoreCanLittle;
-        }
-
-        private StringBuilder getCommonTextBuilder() throws JSONException {
-            StringBuilder commonTextBuilder = new StringBuilder();
-            for (JSONObject jsonObject : getResultMore()) {
-                String name = (String) jsonObject.get("name");
-                String percent = (String) jsonObject.get("percent");
-                commonTextBuilder.append("<br/>- ").append(name).append(" <b>(").append(percent).append("%)</b><br/>");
-            }
-            return commonTextBuilder;
-        }
-
-        private StringBuilder getMoreCanTextBuilder() throws JSONException {
-            StringBuilder moreCanTextBuilder = new StringBuilder();
-            for (JSONObject jsonObject : getResultMoreCan()) {
-                String name = (String) jsonObject.get("name");
-                String percent = (String) jsonObject.get("percent");
-                moreCanTextBuilder.append("<br/>- ").append(name).append(" <b>(").append(percent).append("%)</b><br/>");
-            }
-            return moreCanTextBuilder;
-        }
-
-        private StringBuilder getMoreCanLittleTextBuilder() throws JSONException {
-            StringBuilder moreCanLittleTextBuilder = new StringBuilder();
-            for (JSONObject jsonObject : getExpResultMoreCanLittle()) {
-                String name = (String) jsonObject.get("name");
-                String percent = (String) jsonObject.get("percent");
-                moreCanLittleTextBuilder.append("<br/>- ").append(name).append(" <b>(").append(percent).append("%)</b><br/>");
-            }
-            return moreCanLittleTextBuilder;
-        }
-
-        public String getExtraText() throws JSONException {
-            String extraText = "<b>" + context.getString(R.string.moreCan) + ":</b><br/> " + getCommonTextBuilder() + "<br/>";
-            if(getMoreCanTextBuilder().length() > 0) {
-                extraText+= "<b>" + context.getString(R.string.moreCanExtra) + ":</b><br/> " + getMoreCanTextBuilder() + "<br/>";
-            }
-            if(getMoreCanLittleTextBuilder().length() > 0) {
-                extraText += "\n\n<b>" + context.getString(R.string.lessCan) + ":</b><br/> " + getMoreCanLittleTextBuilder() + "<br/>";
-            }
-            return extraText;
-        }
-
-        public String getDiaContent() throws JSONException {
-            String[] headResult =  getResultByIndex(0);
-            double percentHeadResult = roundNumber(headResult[1]);
-            String resultDia = "";
-            if(percentHeadResult > 70) {
-                resultDia += context.getString(R.string.more70) + " <b>" + changeNumtoName(context, Integer.parseInt(headResult[0])) + "</b> " + context.getString(R.string.range) + " <b>" + percentHeadResult + "%</b>. ";
-            } else  if(percentHeadResult < 40) {
-                resultDia += context.getString(R.string.less40) +" <b>" + changeNumtoName(context, Integer.parseInt(headResult[0])) + "</b>, " +  context.getString(R.string.rangePercent) + " <b>" + percentHeadResult + "%</b>. ";
+                        .trim();
+                return probString.isEmpty() ? new String[0] : probString.split(",");
             } else {
-                resultDia += context.getString(R.string.both50) + " <b>" + changeNumtoName(context, Integer.parseInt(headResult[0])) + "</b> " + context.getString(R.string.range) + " <b>" + percentHeadResult + "%</b>. ";
+                Log.w(TAG, "Index " + index + " out of bounds for probability array.");
             }
-            resultDia += context.getString(R.string.scrollMore);
-            return resultDia;
+        } catch (JSONException e) {
+            Log.e(TAG, "Error getting result by index: " + index, e);
         }
+        return new String[0];
+    }
 
-        public String getCommonDia() throws JSONException {
-            String[] headResult =  getResultByIndex(0);
-            String[] secondResult = getResultByIndex(1);
-            return context.getString(R.string.moreCanCommon) + " <b>" + changeNumtoName(context, Integer.parseInt(headResult[0])) + "</b> " + context.getString(R.string.and) + " <b>" + changeNumtoName(context, Integer.parseInt(secondResult[0])) + "</b>.";
-        }
+    /**
+     * Lọc kết quả từ mảng "probability".
+     * Nếu không tồn tại hoặc không đúng định dạng, sẽ không thêm gì vào các danh sách kết quả.
+     */
+    public void filterResult() {
+        try {
+            if (!resultDetails.has("probability")) {
+                Log.w(TAG, "\"probability\" key does not exist in JSON.");
+                return;
+            }
 
-        public String getTopAnce() throws JSONException {
-            String[] headResult =  getResultByIndex(0);
-            String[] secondResult = getResultByIndex(1);
-            return "<b>" + changeNumtoName(context, Integer.parseInt(headResult[0])) + "</b> " + context.getString(R.string.and) + " <b>" + changeNumtoName(context, Integer.parseInt(secondResult[0])) + "</b>.";
+            JSONArray probabilityArray = resultDetails.getJSONArray("probability");
+            Log.d(TAG, "Probability Array Length: " + probabilityArray.length());
+
+            for (int i = 0; i < probabilityArray.length(); i++) {
+                try {
+                    Object element = probabilityArray.get(i);
+                    int num;
+                    double probValue;
+
+                    if (element instanceof JSONArray) {
+                        JSONArray arrProb = (JSONArray) element;
+                        if (arrProb.length() >= 2) {
+                            num = arrProb.getInt(0);
+                            probValue = arrProb.getDouble(1);
+                        } else {
+                            Log.w(TAG, "JSONArray at index " + i + " does not have enough elements.");
+                            continue;
+                        }
+                    } else if (element instanceof String) {
+                        String[] arrProb = ((String) element)
+                                .replace("[", "")
+                                .replace("]", "")
+                                .replace("\"", "")
+                                .split(",");
+                        if (arrProb.length >= 2) {
+                            num = Integer.parseInt(arrProb[0].trim());
+                            probValue = Double.parseDouble(arrProb[1].trim());
+                        } else {
+                            Log.w(TAG, "String at index " + i + " does not have enough elements.");
+                            continue;
+                        }
+                    } else {
+                        Log.w(TAG, "Unsupported element type at index " + i + ": " + element.getClass().getSimpleName());
+                        continue;
+                    }
+
+                    String anceDiaName = changeNumtoName(context, num);
+                    String anceDiaPercent = String.valueOf(roundNumber(String.valueOf(probValue)));
+
+                    JSONObject objMap = new JSONObject();
+                    objMap.put("name", anceDiaName);
+                    objMap.put("percent", anceDiaPercent);
+
+                    if (probValue > 10) {
+                        expResultMore.add(objMap);
+                    } else if (probValue > 5) {
+                        expResultMoreCan.add(objMap);
+                    } else {
+                        expResultMoreCanLittle.add(objMap);
+                    }
+
+                } catch (JSONException | NumberFormatException e) {
+                    Log.e(TAG, "Error processing element at index " + i, e);
+                    // Tiếp tục với phần tử tiếp theo
+                }
+            }
+        } catch (JSONException e) {
+            Log.e(TAG, "Error parsing \"probability\" array.", e);
         }
+    }
+
+    public List<JSONObject> getResultMore() {
+        return expResultMore;
+    }
+
+    public List<JSONObject> getResultMoreCan() {
+        return expResultMoreCan;
+    }
+
+    public List<JSONObject> getExpResultMoreCanLittle() {
+        return expResultMoreCanLittle;
+    }
+
+    private StringBuilder getCommonTextBuilder() {
+        StringBuilder commonTextBuilder = new StringBuilder();
+        for (JSONObject jsonObject : getResultMore()) {
+            try {
+                String name = jsonObject.optString("name", "N/A");
+                String percent = jsonObject.optString("percent", "0");
+                commonTextBuilder.append("<br/>- ").append(name)
+                        .append(" <b>(").append(percent).append("%)</b><br/>");
+            } catch (Exception e) {
+                Log.e(TAG, "Error building common text.", e);
+            }
+        }
+        return commonTextBuilder;
+    }
+
+    private StringBuilder getMoreCanTextBuilder() {
+        StringBuilder moreCanTextBuilder = new StringBuilder();
+        for (JSONObject jsonObject : getResultMoreCan()) {
+            try {
+                String name = jsonObject.optString("name", "N/A");
+                String percent = jsonObject.optString("percent", "0");
+                moreCanTextBuilder.append("<br/>- ").append(name)
+                        .append(" <b>(").append(percent).append("%)</b><br/>");
+            } catch (Exception e) {
+                Log.e(TAG, "Error building more can text.", e);
+            }
+        }
+        return moreCanTextBuilder;
+    }
+
+    private StringBuilder getMoreCanLittleTextBuilder() {
+        StringBuilder moreCanLittleTextBuilder = new StringBuilder();
+        for (JSONObject jsonObject : getExpResultMoreCanLittle()) {
+            try {
+                String name = jsonObject.optString("name", "N/A");
+                String percent = jsonObject.optString("percent", "0");
+                moreCanLittleTextBuilder.append("<br/>- ").append(name)
+                        .append(" <b>(").append(percent).append("%)</b><br/>");
+            } catch (Exception e) {
+                Log.e(TAG, "Error building more can little text.", e);
+            }
+        }
+        return moreCanLittleTextBuilder;
+    }
+
+    public String getExtraText() {
+        StringBuilder extraTextBuilder = new StringBuilder();
+        try {
+            String commonText = getCommonTextBuilder().toString();
+            if (!commonText.isEmpty()) {
+                extraTextBuilder.append("<b>")
+                        .append(context.getString(R.string.moreCan))
+                        .append(":</b><br/> ")
+                        .append(commonText)
+                        .append("<br/>");
+            }
+
+            String moreCanText = getMoreCanTextBuilder().toString();
+            if (!moreCanText.isEmpty()) {
+                extraTextBuilder.append("<b>")
+                        .append(context.getString(R.string.moreCanExtra))
+                        .append(":</b><br/> ")
+                        .append(moreCanText)
+                        .append("<br/>");
+            }
+
+            String moreCanLittleText = getMoreCanLittleTextBuilder().toString();
+            if (!moreCanLittleText.isEmpty()) {
+                extraTextBuilder.append("\n\n<b>")
+                        .append(context.getString(R.string.lessCan))
+                        .append(":</b><br/> ")
+                        .append(moreCanLittleText)
+                        .append("<br/>");
+            }
+        } catch (Exception e) {
+            Log.e(TAG, "Error building extra text.", e);
+        }
+        return extraTextBuilder.toString();
+    }
+
+    public String getDiaContent() {
+        StringBuilder resultDiaBuilder = new StringBuilder();
+        try {
+            String[] headResult = getResultByIndex(0);
+            if (headResult.length < 2) {
+                Log.w(TAG, "Head result does not have enough elements.");
+                return "";
+            }
+
+            double percentHeadResult = roundNumber(String.valueOf(Double.parseDouble(headResult[1])));
+            String anceDiaName = changeNumtoName(context, Integer.parseInt(headResult[0]));
+
+            if (percentHeadResult > 70) {
+                resultDiaBuilder.append(context.getString(R.string.more70))
+                        .append(" <b>").append(anceDiaName).append("</b> ")
+                        .append(context.getString(R.string.range))
+                        .append(" <b>").append(percentHeadResult).append("%</b>. ");
+            } else if (percentHeadResult < 40) {
+                resultDiaBuilder.append(context.getString(R.string.less40))
+                        .append(" <b>").append(anceDiaName).append("</b>, ")
+                        .append(context.getString(R.string.rangePercent))
+                        .append(" <b>").append(percentHeadResult).append("%</b>. ");
+            } else {
+                resultDiaBuilder.append(context.getString(R.string.both50))
+                        .append(" <b>").append(anceDiaName).append("</b> ")
+                        .append(context.getString(R.string.range))
+                        .append(" <b>").append(percentHeadResult).append("%</b>. ");
+            }
+
+            resultDiaBuilder.append(context.getString(R.string.scrollMore));
+        } catch (Exception e) {
+            Log.e(TAG, "Error building dia content.", e);
+        }
+        return resultDiaBuilder.toString();
+    }
+
+    public String getCommonDia() {
+        StringBuilder commonDiaBuilder = new StringBuilder();
+        try {
+            String[] headResult = getResultByIndex(0);
+            String[] secondResult = getResultByIndex(1);
+
+            if (headResult.length < 1 || secondResult.length < 1) {
+                Log.w(TAG, "Head or second result does not have enough elements.");
+                return "";
+            }
+
+            String headName = changeNumtoName(context, Integer.parseInt(headResult[0]));
+            String secondName = changeNumtoName(context, Integer.parseInt(secondResult[0]));
+
+            commonDiaBuilder.append(context.getString(R.string.moreCanCommon))
+                    .append(" <b>").append(headName).append("</b> ")
+                    .append(context.getString(R.string.and))
+                    .append(" <b>").append(secondName).append("</b>.");
+        } catch (Exception e) {
+            Log.e(TAG, "Error building common dia.", e);
+        }
+        return commonDiaBuilder.toString();
+    }
+
+    public String getTopAnce() {
+        StringBuilder topAnceBuilder = new StringBuilder();
+        try {
+            String[] headResult = getResultByIndex(0);
+            String[] secondResult = getResultByIndex(1);
+
+            if (headResult.length < 1 || secondResult.length < 1) {
+                Log.w(TAG, "Head or second result does not have enough elements.");
+                return "";
+            }
+
+            String headName = changeNumtoName(context, Integer.parseInt(headResult[0]));
+            String secondName = changeNumtoName(context, Integer.parseInt(secondResult[0]));
+
+            topAnceBuilder.append("<b>").append(headName).append("</b> ")
+                    .append(context.getString(R.string.and))
+                    .append(" <b>").append(secondName).append("</b>.");
+        } catch (Exception e) {
+            Log.e(TAG, "Error building top ance.", e);
+        }
+        return topAnceBuilder.toString();
+    }
 }
