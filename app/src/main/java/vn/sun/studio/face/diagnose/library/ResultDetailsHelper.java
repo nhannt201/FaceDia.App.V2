@@ -19,10 +19,10 @@ public class ResultDetailsHelper {
     private static final String TAG = "ResultDetailsHelper";
 
     private JSONObject resultDetails;
-    private List<JSONObject> expResultMore = new ArrayList<>();
-    private List<JSONObject> expResultMoreCan = new ArrayList<>();
-    private List<JSONObject> expResultMoreCanLittle = new ArrayList<>();
-    private Context context;
+    private final List<JSONObject> expResultMore = new ArrayList<>();
+    private final List<JSONObject> expResultMoreCan = new ArrayList<>();
+    private final List<JSONObject> expResultMoreCanLittle = new ArrayList<>();
+    private final Context context;
 
     public ResultDetailsHelper(Context context, String json_result) {
         this.context = context;
