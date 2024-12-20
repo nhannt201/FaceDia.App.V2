@@ -93,9 +93,6 @@ public class Uploader {
                 in.close();
 
                 if (isJSONValid(response.toString())) {
-
-
-                    // Nếu JSON hợp lệ, gọi callback success
                     JSONObject jsonObject = new JSONObject(response.toString());
 
                     JSONObject detectLabelObject = jsonObject.getJSONObject("detectLabel");
@@ -112,7 +109,7 @@ public class Uploader {
                     JSONArray predictedBoundingBoxes = detectBoxObject.optJSONArray("predictedBoundingBoxes");
                     JSONArray probability = detectLabelObject
                             .getJSONArray("probability");
-                    String firstScore = probability.getJSONArray(0).getString(1);
+                    String firstScore = probability.getJSONObject(0).getString("value");
 
                     if (predictedBoundingBoxes == null) {
                         checkAnce.put("acneLabel", detectLabelObject.getString("predictedLabel"));

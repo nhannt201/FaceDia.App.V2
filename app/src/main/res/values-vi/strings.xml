@@ -11,7 +11,7 @@
         \n<b>Chính sách bảo mật và quyền riêng tư:</b>\nChúng tôi đặt quyền riêng tư của người dùng lên hàng đầu. Ảnh của bạn sẽ được mã hóa và gửi ẩn danh đến máy chủ để phân tích, các dữ liệu được giữ lại để cải thiện chất lượng sản phẩm. Nếu bạn muốn giúp chúng tôi cải thiện kết quả phân tích hãy gửi dữ liệu ảnh về làn da của bạn về địa chỉ email: sunstudio.dev@gmail.com\nThông tin của bạn được bảo mật và chỉ dùng cho mục đích cải thiện dữ liệu chẩn đoán. \nCuối cùng, SUN Studio trân trọng cảm ơn bạn đã cài đặt và sử dụng ứng dụng FaceDia!
     </string>
     <string name="guide_take">Điều chỉnh khuôn mặt của bạn vào trong khuôn hình</string>
-    <string name="copyright">Copyright ©2024 SUN Studio</string>
+    <string name="copyright">Copyright ©2025 SUN Studio</string>
     <string name="devby">Develop by Team DevGo\nBTEC FPT HCM</string>
     <string name="no_face">Không nhận diện được khuôn mặt!\nVui lòng thử lại!</string>
     <string name="wait_dia">Đang chẩn đoán…Xin chờ!</string>
@@ -494,6 +494,7 @@ Bác sĩ có thể kê đơn thuốc hoặc đề xuất các phương pháp đi
     <string name="connect_service">Đang kết nối dịch vụ…</string>
     <string name="shorting_result">Đang tóm tắt kết quả…</string>
     <string name="diagnosing_ance">Đang chẩn đoán các loại mụn…</string>
-    <string name="scanning_position_ance">"Đang tìm vị trí mụn…"</string>
+    <string name="scanning_position_ance">Đang tìm vị trí mụn…</string>
 
+    <string name="no_face_near_camera">Khuôn mặt không rõ ràng hoặc không đủ gần máy ảnh.</string>
 </resources>

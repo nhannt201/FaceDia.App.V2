@@ -1,0 +1,503 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FaceDia</string>
+    <string name="detail_name">Pemindaian Diagnostik Jerawat</string>
+    <string name="toolbar_title">FaceDia - Pemindaian Diagnostik Jerawat</string>
+    <string name="btn_capquyen">Izinkan</string>
+    <string name="lb_need_Intenet">Tidak ada Internet, FaceDia memerlukan Internet untuk berfungsi!</string>
+    <string name="txt_chitiet">FaceDia memerlukan izin berikut untuk beroperasi: Koneksi Internet, akses ke penyimpanan, dan akses ke kamera.\nKetuk <b>"Izinkan"</b> di bawah untuk memberikan izin kepada FaceDia!
+        \n<b>Cara kerja FaceDia:</b>\n- <b>Langkah 1:</b> Ambil gambar wajah Anda.\n- <b>Langkah 2:</b> Analisis gambar di server.\n- <b>Langkah 3:</b> Proses dan kembalikan hasil diagnostik.
+        \nHasil yang paling akurat diperoleh dengan kulit yang rentan terhadap jerawat, di lingkungan yang terang, dan pengambilan wajah yang jelas. Selain itu, pastikan kamera Anda memiliki kualitas yang baik. Kekurangannya adalah terkadang rambut dapat disalahartikan sebagai komedo.
+        \n<b>Kebijakan Privasi dan Data:</b>\nKami memprioritaskan privasi pengguna. Foto Anda akan dienkripsi dan dikirim secara anonim ke server untuk dianalisis. Data disimpan untuk meningkatkan kualitas produk. Jika Anda ingin membantu kami meningkatkan hasil analisis, kirim data foto kulit ke alamat email: sunstudio.dev@gmail.com\nInformasi Anda aman dan hanya digunakan untuk tujuan peningkatan data diagnostik.\nAkhirnya, SUN Studio mengucapkan terima kasih dengan tulus karena telah menginstal dan menggunakan aplikasi FaceDia!
+    </string>
+    <string name="guide_take">Sesuaikan wajah Anda dalam bingkai</string>
+    <string name="copyright">Hak Cipta ©2025 SUN Studio</string>
+    <string name="devby">Dikembangkan oleh Team DevGo\nBTEC FPT HCM</string>
+    <string name="no_face">Tidak dapat mendeteksi wajah!\nSilakan coba lagi!</string>
+    <string name="wait_dia">Mendiagnosis… Harap tunggu!</string>
+    <string name="wait_res">Memuat hasil… Harap tunggu!</string>
+    <string name="diagnose">Diagnosa</string>
+    <!--cac loai mun-->
+    <string name="muncam_banhon">Komedon, Jerawat Minyak</string>
+    <string name="mundauden">Komedo Hitam</string>
+    <string name="mundautrang">Komedo Putih</string>
+    <string name="mundinhrau">Rambut Tumbuh ke Dalam, Folikulitis</string>
+    <string name="munmu">Pustula</string>
+    <string name="munnotnang">Jerawat Kistik, Nodul</string>
+    <string name="munthit">Papula</string>
+    <string name="muntrungca">Milium</string>
+    <string name="khongxacdinh">Tidak Pasti</string>
+
+    <string name="newchandoan">Membuat diagnosis baru…</string>
+    <string name="nocamera">Perangkat Anda tidak memiliki kamera; beberapa fitur tidak akan berfungsi!</string>
+    <string name="failloadcamera">Tidak dapat membuka kamera pada perangkat Anda!</string>
+
+    <string name="empty_cs_img">Anda belum memilih gambar apa pun!</string>
+    <string name="loithuvien">Terjadi kesalahan saat memilih gambar dari perpustakaan!</string>
+    <string name="lb_err_rq">Server mungkin sibuk atau sedang dalam pemeliharaan. Silakan coba lagi nanti!</string>
+    <string name="lb_err_xoaycamera">Terjadi kesalahan; tidak dapat memutar kamera Anda!</string>
+    <!--New feature - Check Acne-->
+    <string name="lb_wait_checkacne">Mendiagnosis jerawat…</string>
+    <string name="lb_back_exit">Tekan "kembali" lagi untuk keluar dari aplikasi</string>
+    <!--New string-->
+    <string name="lb_rate_app">Nilai aplikasi</string>
+    <!--Check value-->
+    <string name="cannotcheckface">Lanjutkan diagnosis, lewati pengenalan wajah</string>
+    <string name="minversiontopaht">Anda perlu menggunakan Android 8.0 Oreo atau lebih tinggi untuk menggunakan fitur ini!</string>
+    <string name="lb_image_not_brightness">Gambar yang diambil tidak cukup terang!</string>
+    <string name="lb_image_brightness">Gambar yang diambil terlalu terang!</string>
+    <string name="msg_image_not_brightness">Gambar yang diambil tidak cukup terang. Silakan pilih lokasi yang terang dan coba lagi!</string>
+    <string name="msg_image_brightness">Gambar yang diambil terlalu terang. Silakan pilih lokasi dengan cahaya yang cukup dan coba lagi!</string>
+    <string name="msg_deny_permission">Izin ditolak.</string>
+    <string name="msg_must_have_camera">Perangkat Anda harus memiliki kamera untuk menggunakan aplikasi ini!</string>
+    <string name="title_get_permission_app">Harap berikan izin aplikasi</string>
+    <string name="title_get_permission_msg_app">Akses Kamera dan Perpustakaan adalah izin yang diperlukan agar aplikasi berfungsi dengan baik.</string>
+    <string name="select_image_from_library">Pilih gambar dari perpustakaan</string>
+    <string name="this_is_your_face">Ini adalah wajah Anda</string>
+    <string name="click_to_change_camera">Ketuk untuk mengganti kamera</string>
+    <string name="click_to_select_image_from_library">Ketuk untuk memilih gambar dari perpustakaan</string>
+    <string name="cannot_open_img">Tidak dapat membuka gambar yang dipilih. Silakan coba lagi!</string>
+    <string name="upload_backup_server">Mentransfer ke server cadangan. Harap tunggu!</string>
+    <string name="logo">LOGO</string>
+
+    <!-- New Ance Area -->
+    <string name="cause_muncam_banhon" ><b><i>KOMEDON</i></b>\n\n
+<b>1. Peningkatan Produksi Sebum:</b> Produksi sebum yang berlebihan dari kelenjar minyak adalah penyebab utama komedon. Minyak berlebih ini dapat bergabung dengan sel kulit mati untuk membentuk komedon.\n\n
+<b>2. Nutrisi Tidak Seimbang:</b> Nutrisi sangat mempengaruhi kondisi kulit. Kekurangan vitamin A, E, dan mineral seperti seng dapat berkontribusi pada pembentukan komedon.\n\n
+<b>3. Perubahan Hormonal:</b> Fluktuasi hormon, terutama selama pubertas dan siklus menstruasi, dapat meningkatkan produksi sebum, yang menyebabkan komedon.\n\n
+<b>4. Pembersihan Kulit yang Tidak Tepat:</b> Ketidakteraturan dalam pembersihan kulit dapat meningkatkan kemungkinan pembentukan komedon. Pembersihan yang tepat sangat penting untuk menghilangkan minyak, sebum, dan sel kulit mati.\n\n
+<b><i>JERAWAT MINYAK</i></b>\n\n
+<b>1. Faktor Genetik:</b> Faktor genetik dapat mempengaruhi jenis kulit Anda. Jika ada riwayat keluarga masalah jerawat minyak, Anda mungkin juga lebih rentan terhadapnya.\n\n
+<b>2. Perubahan Hormonal:</b> Fluktuasi hormonal, seperti selama pubertas, siklus menstruasi, atau bahkan stres, dapat meningkatkan produksi sebum dan meningkatkan risiko jerawat minyak.\n\n
+<b>3. Penggunaan Produk Perawatan Kulit yang Tidak Tepat:</b> Menggunakan produk yang salah atau yang mengandung bahan yang dapat merangsang peningkatan produksi sebum juga merupakan penyebab jerawat minyak.</string>
+    <string name="solution_muncam_banhon" ><b>1. Perawatan Kulit yang Tepat:</b>\n\n
+- Gunakan pembersih wajah yang sesuai dengan jenis kulit Anda.\n\n
+- Gunakan tabir surya setiap hari untuk melindungi kulit Anda dari efek berbahaya sinar UV.\n\n
+<b>2. Nutrisi Seimbang:</b>\n\n
+- Masukkan diet kaya vitamin dan mineral.\n\n
+- Minum air yang cukup setiap hari untuk menjaga kelembapan kulit.\n\n
+<b>3. Gunakan Produk Perawatan Kulit yang Sesuai:</b>\n\n
+- Pilih produk perawatan kulit yang bebas minyak dan tidak menyebabkan iritasi.\n\n
+- Hindari penggunaan produk yang dapat mengeringkan kulit secara berlebihan.\n\n
+<b>4. Bersihkan Kulit Secara Teratur:</b>\n\n
+- Cuci wajah Anda setiap hari untuk menghilangkan minyak berlebih dan sel kulit mati.\n\n
+- Gunakan toner untuk menyeimbangkan minyak pada kulit.\n\n
+<b>5. Hindari Menyentuh Kulit Terlalu Banyak:</b>\n\n
+- Batasi menyentuh wajah Anda untuk mencegah kontaminasi bakteri.\n\n
+- Hindari memencet jerawat, karena dapat merusak kulit dan menyebabkan infeksi.\n\n
+<b>6. Berolahraga Secara Teratur:</b>\n\n
+- Aktivitas fisik secara teratur membantu meningkatkan sirkulasi darah dan merangsang detoksifikasi racun dari tubuh.\n\n
+<b>7. Kurangi Stres:</b>\n\n
+- Stres dapat meningkatkan produksi sebum. Praktikkan metode pengurangan stres seperti meditasi, yoga, atau terlibat dalam aktivitas rekreasi.\n\n
+<b>8. Konsultasikan dengan Dokter atau Dermatolog:</b>\n\n
+- Jika kondisi komedon atau jerawat minyak tidak membaik, cari saran dari dokter atau dermatolog untuk konsultasi dan pengobatan khusus.</string>
+    <string name="cause_mundauden" ><b>1. Peningkatan Produksi Sebum:</b> Ketika kelenjar minyak meningkatkan produksi sebum, hal itu dapat menciptakan kondisi yang menguntungkan untuk pembentukan komedo hitam. Pertumbuhan kelenjar minyak sering meningkat selama pubertas tetapi juga dapat dipengaruhi oleh faktor genetik dan hormonal.\n\n
+<b>2. Peningkatan Sel Kulit Mati:</b> Sel kulit mati sering mengelupas dan jatuh, terutama di area wajah. Ketika sel kulit mati ini bergabung dengan minyak, mereka dapat membentuk zat tebal dan lengket, menyumbat pori-pori dan menciptakan komedo hitam.\n\n
+<b>3. Penyumbatan Pori oleh Sebum dan Sel Kulit Mati:</b> Ketika pori-pori tersumbat, minyak dan sel kulit mati tidak dapat keluar dari kulit. Hal ini menciptakan lingkungan ideal untuk pertumbuhan bakteri dan pembentukan komedo hitam.\n\n
+<b>4. Polusi Lingkungan:</b> Paparan polusi lingkungan, kotoran, dan dampak partikel bakteri dapat merangsang peningkatan produksi sebum dan meningkatkan pembentukan komedo hitam.\n\n
+<b>5. Penggunaan Kosmetik yang Tidak Tepat:</b> Beberapa jenis kosmetik, terutama yang mengandung minyak atau aditif, dapat meningkatkan produksi sebum dan menyumbat pori-pori.</string>
+    <string name="solution_mundauden" ><b>1. Pembersihan Wajah yang Tepat:</b>\n\n
+Gunakan pembersih wajah yang mengandung asam salisilat atau asam glikolat untuk membantu menghilangkan minyak dan sel kulit mati.\n\n
+Cuci wajah Anda setiap hari untuk menghilangkan sebum dan sel kulit mati yang menumpuk di kulit.\n\n
+<b>2. Gunakan Produk Perawatan Kulit yang Sesuai:</b>\n\n
+Gunakan tabir surya setiap hari untuk melindungi kulit dari efek sinar UV, penyebab umum kerusakan kulit dan peningkatan produksi sebum.\n\n
+Pilih produk yang bebas minyak dan tidak menyebabkan iritasi pada kulit.\n\n
+<b>3. Eksfoliasi Teratur:</b> Gunakan krim eksfoliasi untuk menghilangkan sel kulit mati dan mencegah penyumbatan pori. Namun, hindari penggunaan berlebihan untuk mencegah kerusakan kulit.\n\n
+<b>4. Jaga Kelembapan Kulit:</b>\n\n
+Gunakan pelembap ringan untuk mencegah kulit mengering, terutama setelah pembersihan.\n\n
+<b>5. Hindari Menyentuh Wajah:</b> Hindari menyentuh wajah tanpa mencuci tangan terlebih dahulu untuk mencegah bakteri dari tangan masuk ke pori-pori.\n\n
+<b>6. Perawatan Kulit Internal:</b>\n\n
+Pertahankan diet seimbang dan minum cukup air untuk mendukung kesehatan kulit.\n\n
+Hindari stres, karena dapat mempengaruhi hormon dan meningkatkan produksi sebum.\n\n
+<b>7. Perawatan Khusus:</b>\n\n
+Gunakan produk atau perawatan yang direkomendasikan oleh dermatolog, seperti tretinoin atau terapi kecantikan khusus, untuk membantu mengontrol minyak dan mencerahkan kulit.\n\n
+<b>8. Hindari Memencet Komedo Hitam:</b> Memencet komedo hitam dapat menyebabkan kerusakan kulit dan meningkatkan risiko peradangan.</string>
+    <string name="cause_mundautrang" ><b>1. Peningkatan Produksi Sebum:</b>\n
+Ketika produksi sebum meningkat, kelenjar minyak di kulit meningkatkan produksi minyak, menyebabkan penumpukan minyak dan sel kulit mati di pori-pori, menciptakan kondisi yang menguntungkan untuk pertumbuhan bakteri.\n\n
+
+<b>2. Bakteri:</b>\n
+Bakteri Propionibacterium acnes sering hidup di kulit dan dapat berkontribusi secara signifikan pada pembentukan komedo putih.\n\n
+
+<b>3. Penyumbatan Pori:</b>\n
+Akumulasi sel kulit mati, minyak, dan sebum dapat menyumbat pori, menciptakan kondisi untuk perkembangan komedo putih.\n\n
+
+<b>4. Perubahan Hormonal:</b>\n
+Perubahan hormonal dalam tubuh, terutama selama pubertas, dapat menyebabkan peningkatan produksi sebum dan dapat berkontribusi pada pembentukan komedo putih.\n\n
+
+<b>5. Kebiasaan Diet:</b>\n
+Diet juga dapat mempengaruhi kesehatan kulit. Beberapa makanan dapat merangsang produksi minyak dan munculnya komedo putih.\n\n
+
+<b>6. Tekanan dan Stres:</b>\n
+Stres dan tekanan psikologis dapat mempengaruhi keseimbangan hormon, berkontribusi pada munculnya komedo putih.\n\n
+
+<b>7. Penggunaan Produk Perawatan Kulit yang Tidak Tepat:</b>\n
+Menggunakan produk perawatan kulit yang tidak sesuai atau keras dapat mengiritasi kulit dan menyebabkan penyumbatan pori-pori.\n\n
+
+<b>8. Faktor Genetik:</b>\n
+Faktor genetik memainkan peran penting dalam kondisi kulit, dan jika seseorang dalam keluarga memiliki masalah komedo putih, ada kemungkinan besar anggota keluarga lain juga mengalaminya.</string>
+
+    <string name="solution_mundautrang" ><b>1. Perawatan Kulit Harian:</b>\n\n
+Gunakan pembersih wajah yang lembut untuk membersihkan wajah Anda setiap hari, terutama setelah terpapar lingkungan berdebu.\n\n
+Gunakan tabir surya untuk melindungi kulit dari efek sinar UV.\n\n
+
+<b>2. Gunakan Produk Perawatan Kulit yang Sesuai:</b>\n\n
+Pilih produk perawatan kulit yang tidak mengandung bahan pengiritasi. Gunakan pelembap untuk menjaga kelembapan kulit dengan cukup, tetapi hindari produk dengan minyak yang dapat menyumbat pori-pori.\n\n
+
+<b>3. Hindari Menyentuh Wajah:</b>\n\n
+Hindari menyentuh wajah tanpa perlu, karena bakteri dapat menyebar dari tangan ke kulit.\n\n
+
+<b>4. Nutrisi Seimbang:</b>\n\n
+Pertahankan diet seimbang dengan banyak sayuran, buah-buahan, dan air untuk meningkatkan kesehatan kulit dari dalam.\n\n
+
+<b>5. Kurangi Stres:</b>\n\n
+Terlibat dalam aktivitas pengurangan stres seperti meditasi, yoga, atau olahraga ringan untuk mengurangi tekanan dan memperbaiki suasana hati.\n\n
+
+<b>6. Gunakan Produk Perawatan Kulit yang Mengandung Asam Salisilat atau Benzoyl Peroxide:</b>\n\n
+Bahan-bahan ini dapat membantu membersihkan pori-pori dan mengurangi bakteri penyebab jerawat. Namun, uji produk pada area kecil kulit sebelum menggunakannya sepenuhnya untuk memastikan tidak menyebabkan iritasi.\n\n
+
+<b>7. Hindari Memencet Jerawat:</b>\n\n
+Memencet jerawat dapat merusak kulit dan meningkatkan risiko infeksi, menyebabkan peradangan dan rasa sakit.\n\n
+
+<b>8. Konsultasikan dengan Dokter atau Dermatolog:</b>\n\n
+Jika komedo putih tidak membaik atau menjadi parah, konsultasikan dengan dokter atau dermatolog untuk penilaian akurat dan pengobatan yang tepat.</string>
+
+    <string name="cause_mundaudinh" ><b>1. Penyumbatan Folikel Rambut:</b>\n\n
+Ketika folikel rambut tersumbat, minyak yang dihasilkan oleh kelenjar folikel rambut tidak dapat dikeluarkan ke permukaan kulit, menciptakan kondisi bagi bakteri untuk tumbuh dan menyebabkan rambut tumbuh ke dalam.\n\n
+
+<b>2. Minyak Berlebih:</b>\n\n
+Peningkatan produksi minyak dapat menciptakan kondisi untuk perkembangan rambut tumbuh ke dalam. Hal ini sering terjadi selama pubertas atau karena perubahan hormonal lainnya.\n\n
+
+<b>3. Bakteri:</b>\n\n
+Bakteri secara alami hidup di kulit, tetapi dalam kondisi yang menguntungkan, mereka dapat merangsang pertumbuhan kelenjar minyak dan menyebabkan rambut tumbuh ke dalam.\n\n
+
+<b>4. Pencukuran yang Tidak Tepat:</b>\n\n
+Mencukur dengan tidak tepat atau menggunakan pisau cukur tumpul dapat merusak kulit dan meningkatkan kemungkinan folikel rambut tersumbat.\n\n
+
+<b>5. Penggunaan Produk Perawatan Kulit yang Tidak Tepat:</b>\n\n
+Menggunakan produk perawatan kulit yang mengandung bahan kimia yang dapat menyebabkan iritasi dapat meningkatkan risiko rambut tumbuh ke dalam.\n\n
+
+<b>6. Pewarisan Genetik:</b>\n\n
+Beberapa individu mungkin memiliki predisposisi genetik untuk mengembangkan rambut tumbuh ke dalam.</string>
+
+    <string name="solution_mundaudinh" ><b>1. Jaga Kebersihan Kulit:</b>\n\n
+Cuci wajah Anda setiap hari untuk menghilangkan minyak berlebih, sebum, dan sel kulit mati. Gunakan pembersih wajah yang lembut yang tidak mengandung bahan kimia pengiritasi.\n\n
+
+<b>2. Gunakan Produk Perawatan Kulit yang Sesuai:</b>\n\n
+Pilih produk perawatan kulit yang bebas minyak dan tidak mengiritasi untuk membantu mengontrol minyak dan mencegah perkembangan rambut tumbuh ke dalam.\n\n
+
+<b>3. Gunakan Produk Cukur yang Berkualitas:</b>\n\n
+Gunakan krim atau gel cukur berkualitas untuk mengurangi iritasi dan kerusakan kulit. Cukur searah pertumbuhan rambut untuk menghindari merusak folikel rambut.\n\n
+
+<b>4. Diet Seimbang dan Gaya Hidup Sehat:</b>\n\n
+Pertahankan diet seimbang, tetap terhidrasi, dan adopsi gaya hidup sehat untuk meningkatkan kesehatan kulit.\n\n
+
+<b>5. Hindari Mengorek Rambut Tumbuh ke Dalam:</b>\n\n
+Mengorek rambut tumbuh ke dalam dapat merusak kulit dan meningkatkan risiko infeksi. Biarkan rambut tumbuh ke dalam terselesaikan secara alami.\n\n
+
+<b>6. Gunakan Krim Antiseptik:</b>\n\n
+Jika Anda memiliki rambut tumbuh ke dalam yang bengkak dan sakit, gunakan krim antiseptik ringan untuk mengurangi risiko infeksi.\n\n
+
+<b>7. Perawatan Kulit Teratur:</b>\n\n
+Masukkan praktik perawatan kulit seperti eksfoliasi, masker pembersih, dan pelembap untuk menjaga keseimbangan kulit.</string>
+
+    <string name="cause_munmu" ><b>1. Peningkatan Produksi Minyak:</b>\n\n
+Ketika kelenjar sebaceous meningkatkan produksi minyak, hal ini dapat menyebabkan penyumbatan folikel rambut. Penyumbatan ini menciptakan kondisi yang menguntungkan bagi pertumbuhan bakteri Propionibacterium acnes (P. acnes), menyebabkan peradangan dan jerawat berisi nanah.\n\n
+
+<b>2. Sebum dan Sel Kulit Mati:</b>\n\n
+Akumulasi sebum dan sel kulit mati dapat menyumbat pori-pori, menciptakan kondisi untuk pertumbuhan bakteri.\n\n
+
+<b>3. Perubahan Hormonal:</b>\n\n
+Fluktuasi hormonal, terutama selama pubertas, kehamilan, dan bahkan selama siklus menstruasi bulanan pada wanita, dapat mempengaruhi kondisi kulit dan meningkatkan risiko jerawat berisi nanah.\n\n
+
+<b>4. Stres:</b>\n\n
+Stres dapat meningkatkan produksi hormon kortisol, yang dapat merangsang peningkatan produksi minyak pada kulit dan mempengaruhi sistem kekebalan tubuh.\n\n
+
+<b>5. Penggunaan Produk Perawatan Kulit yang Tidak Tepat:</b>\n\n
+Menggunakan produk perawatan kulit yang dapat menyebabkan iritasi atau meningkatkan minyak pada kulit dapat menciptakan kondisi untuk perkembangan jerawat berisi nanah.\n\n
+
+<b>6. Faktor Genetik:</b>\n\n
+Faktor genetik juga dapat berperan dalam menentukan apakah Anda rentan mengembangkan jerawat berisi nanah atau tidak.\n\n
+</string>
+
+    <string name="solution_munmu" ><b>1. Bersihkan Wajah dengan Baik:</b>\n\n
+- Gunakan pembersih wajah yang dirancang untuk kulit rentan jerawat.\n\n
+- Cuci wajah Anda setiap hari untuk menghilangkan minyak berlebih, sel kulit mati, dan kotoran.\n\n
+- Hindari mencuci wajah terlalu sering, karena ini dapat merangsang peningkatan produksi minyak.\n\n
+
+<b>2. Gunakan Produk Perawatan Kulit yang Sesuai:</b>\n\n
+- Pilih produk perawatan kulit yang non-komedogenik untuk menghindari penyumbatan pori-pori.\n\n
+- Gunakan tabir surya setiap hari untuk melindungi kulit Anda dari radiasi UV.\n\n
+- Hindari menyentuh wajah Anda:\n\n
+  - Jangan menyentuh wajah Anda dengan tangan yang kotor.\n\n
+  - Hindari memencet jerawat berisi nanah, karena ini dapat menyebabkan peradangan dan meninggalkan bekas.\n\n
+
+<b>3. Jaga Alat Makeup Bersih:</b>\n\n
+- Bersihkan spons makeup, sikat, dan alat lainnya secara teratur.\n\n
+
+<b>4. Pertahankan Diet Sehat:</b>\n\n
+- Konsumsi diet seimbang yang kaya vitamin dan mineral.\n\n
+- Pertahankan berat badan yang stabil untuk menghindari fluktuasi hormonal yang dapat menyebabkan jerawat.\n\n
+
+<b>5. Kelola Stres:</b>\n\n
+- Praktikkan teknik pengurangan stres seperti meditasi, yoga, atau olahraga fisik.\n\n
+
+<b>6. Gunakan Produk yang Mengandung Asam Salisilat atau Benzoyl Peroxide:</b>\n\n
+- Produk-produk ini dapat membantu mengurangi peradangan dan membunuh bakteri di kulit.\n\n
+
+<b>7. Konsultasikan dengan Dermatolog:</b>\n\n
+- Jika jerawat berisi nanah terus berlanjut atau menjadi parah, cari saran dari dermatolog atau profesional kesehatan.\n\n
+</string>
+
+    <string name="cause_munnotnang_munboc" ><b><i>JERAWAT FOLIKULAR</i></b>\n\n
+<b>1. Peningkatan Produksi Minyak:</b>\n\n
+Peningkatan produksi minyak pada kulit dapat menyumbat folikel rambut, menciptakan kondisi yang menguntungkan untuk perkembangan jerawat folikular.\n\n
+
+<b>2. Diet:</b>\n\n
+Diet dapat mempengaruhi kondisi kulit. Makanan dengan indeks glikemik tinggi atau yang mengandung gula dan minyak berlebih dapat merangsang produksi minyak dan meningkatkan risiko jerawat folikular.\n\n
+
+<b>3. Perubahan Hormonal:</b>\n\n
+Fluktuasi hormonal, terutama selama pubertas, kehamilan, atau siklus menstruasi, dapat menyebabkan peningkatan produksi minyak dan pembesaran folikel rambut.\n\n
+
+<b>4. Stres:</b>\n\n
+Stres dapat merangsang produksi kortisol, hormon yang dapat merangsang peningkatan produksi minyak.\n\n
+<b><i>JERAWAT BISUL</i></b>\n\n
+
+<b>1. Folikel Rambut yang Terinfeksi:</b>\n\n
+Jerawat bisul sering terjadi ketika folikel rambut menjadi terinfeksi. Minyak berlebih dan sel kulit mati dapat menciptakan lingkungan yang kondusif bagi pertumbuhan bakteri, menyebabkan peradangan.\n\n
+
+<b>2. Pori-pori yang Tersumbat:</b>\n\n
+Pori-pori yang tersumbat akibat minyak berlebih dan sel kulit mati dapat menciptakan kondisi untuk perkembangan jerawat bisul.\n\n
+
+<b>3. Tekanan dan Gesekan:</b>\n\n
+Tekanan dan gesekan dari pakaian, sikat, atau penggunaan masker dapat merangsang kulit dan menyebabkan jerawat bisul.\n\n
+
+<b>4. Perawatan Kulit yang Tidak Tepat:</b>\n\n
+Menggunakan produk perawatan kulit yang tidak tepat atau berlebihan dapat mengeringkan kulit, merangsang peningkatan produksi minyak, dan menyebabkan jerawat bisul.\n\n
+</string>
+
+    <string name="solution_munnotnang_munboc" ><b><i>Perawatan Kulit Harian</i></b>\n\n
+
+<b>1. Pembersihan Wajah yang Tepat:</b>\n\n
+- Gunakan pembersih wajah yang lembut dan tidak mengeringkan.\n\n
+- Cuci wajah Anda setiap hari dan setelah berolahraga untuk menghilangkan minyak dan sebum.\n\n
+<b>2. Gunakan Tabir Surya:</b>\n\n
+- Tabir surya membantu melindungi kulit dari efek sinar UV, mencegah kulit rentan jerawat menjadi lebih parah.\n\n
+
+<b><i>Perawatan Kulit Khusus</i></b>\n\n
+
+<b>1. Gunakan Produk Perawatan Kulit yang Mengandung Asam Salisilat atau Asam Glikolat:</b>\n\n
+Asam salisilat dan asam glikolat dapat membantu membersihkan pori-pori, menghilangkan sel kulit mati, dan mengontrol minyak.\n\n
+<b>2. Krim Jerawat:</b>\n\n
+Gunakan krim jerawat yang mengandung bahan seperti benzoyl peroxide atau retinoid untuk mengontrol peradangan dan mencegah pembentukan jerawat.\n\n
+
+<b><i>Gaya Hidup Sehat</i></b>\n\n
+
+<b>1. Diet Sehat:</b>\n\n
+- Kurangi konsumsi makanan yang dapat merangsang produksi minyak dan pilih makanan yang melawan polusi.\n\n
+<b>2. Pertahankan Jadwal Tidur yang Teratur:</b>\n\n
+- Kurang tidur dapat meningkatkan stres dan merangsang produksi minyak.\n\n
+<b>3. Jaga Tubuh Tetap Terhidrasi:</b>\n\n
+- Minum cukup air setiap hari untuk menjaga kulit tetap terhidrasi dari dalam.\n\n
+
+<b><i>Hindari Faktor yang Merangsang</i></b>\n\n
+
+<b>1. Hindari Menyentuh Wajah:</b>\n\n
+- Hindari menyentuh wajah dengan tangan yang kotor, karena dapat menyebabkan infeksi dan merangsang pembentukan jerawat.\n\n
+
+<b>2. Hindari Stres:</b>\n\n
+- Terlibat dalam aktivitas pengurangan stres seperti meditasi, yoga, atau aktivitas fisik ringan.\n\n
+
+<b><i>Konsultasikan dengan Dokter atau Dermatolog:</i></b>\n\n
+Jika kondisi kulit Anda tidak membaik atau memburuk, konsultasikan dengan dokter atau dermatolog untuk saran dan perawatan yang lebih khusus. Dokter dapat meresepkan obat atau merekomendasikan terapi perawatan kulit mendalam yang sesuai dengan kondisi kulit Anda.
+</string>
+    <string name="cause_munthit" ><b>1. Peningkatan Produksi Sebum:</b>\n\n
+Peningkatan produksi minyak dari kelenjar sebaceous adalah salah satu penyebab utama komedo putih. Minyak berlebih dapat menciptakan kondisi yang menguntungkan untuk pertumbuhan bakteri, menyebabkan pembentukan komedo putih.\n\n
+
+<b>2. Diet Tidak Sehat:</b>\n\n
+Diet dapat mempengaruhi penampilan komedo putih. Beberapa makanan dapat merangsang peningkatan produksi minyak atau menyebabkan iritasi pada kulit.\n\n
+
+<b>3. Perubahan Hormonal:</b>\n\n
+Perubahan hormonal, terutama selama pubertas, membawa berbagai fluktuasi pada kulit. Perubahan hormonal juga dapat berkontribusi pada peningkatan produksi minyak pada kulit.\n\n
+
+<b>4. Stres:</b>\n\n
+Stres dapat menyebabkan berbagai masalah kulit, termasuk komedo putih. Stres dapat merangsang kelenjar sebaceous untuk memproduksi lebih banyak minyak.\n\n
+
+<b>5. Penggunaan Kosmetik yang Tidak Tepat:</b>\n\n
+Beberapa produk kosmetik mengandung zat iritasi atau dapat meningkatkan produksi minyak, terutama jika digunakan berlebihan.\n\n
+
+<b>6. Faktor Genetik:</b>\n\n
+Faktor genetik dapat memainkan peran dalam perkembangan komedo putih. Jika ada anggota keluarga yang memiliki masalah komedo putih, risiko mengembangkan kondisi ini dapat meningkat.\n\n
+
+<b>7. Polusi Lingkungan:</b>\n\n
+Polusi lingkungan dapat menciptakan kondisi untuk pertumbuhan bakteri dan kotoran pada kulit, meningkatkan produksi minyak.\n\n
+
+<b>8. Bakteri Propionibacterium acnes:</b>\n\n
+Ini adalah jenis bakteri yang secara alami berada di kulit dan dapat merangsang kelenjar sebaceous ketika berkembang biak dengan cepat, menyebabkan pembentukan komedo putih.\n\n
+</string>
+
+    <string name="solution_munthit" ><b>1. Perawatan Kulit Harian:</b>\n\n
+Gunakan pembersih wajah yang mengandung asam salisilat atau asam glikolat untuk membersihkan sisa-sisa dan minyak berlebih.\n\n
+Gunakan tabir surya setiap hari untuk melindungi kulit dari sinar UV yang berbahaya.\n\n
+Hindari menggunakan produk perawatan kulit yang mengandung minyak dan bahan yang meningkatkan kilap.\n\n
+
+<b>2. Diet dan Gaya Hidup:</b>\n\n
+Pertahankan diet seimbang dengan banyak buah, sayuran, dan air.\n\n
+Batasi konsumsi makanan manis dan berlemak.\n\n
+Masukkan aktivitas fisik untuk meningkatkan kesehatan secara keseluruhan dan mengurangi stres.\n\n
+
+<b>3. Manajemen Stres:</b>\n\n
+Pelajari teknik pengurangan stres seperti meditasi, yoga, atau olahraga ringan untuk membantu meredakan ketegangan.\n\n
+Pastikan tidur yang cukup dan berkualitas untuk mendukung regenerasi kulit.\n\n
+
+<b>4. Gunakan Produk Perawatan Kulit:</b>\n\n
+Pilih produk perawatan kulit yang bebas minyak dan tidak mengiritasi.\n\n
+Gunakan krim anti jerawat yang mengandung bahan seperti benzoyl peroxide atau asam salisilat.\n\n
+
+<b>5. Hindari Memencet Jerawat:</b>\n\n
+Memencet jerawat dapat merusak kulit dan meningkatkan risiko infeksi.\n\n
+
+<b>6. Konsultasikan dengan Dokter atau Dermatolog:</b>\n\n
+Jika kondisi komedo putih tidak membaik atau memburuk, konsultasikan dengan dokter atau dermatolog. Mereka mungkin merekomendasikan perawatan lanjutan seperti obat topikal, obat oral, atau terapi laser.\n\n
+</string>
+
+    <string name="cause_muntrungca" ><b>1. Produksi Sebum Berlebih:</b>\n\n
+Ketika kelenjar sebaceous memproduksi lebih banyak minyak daripada yang diperlukan, minyak berlebih dapat menyumbat pori-pori. Ketika pori-pori tersumbat, hal itu menciptakan kondisi yang menguntungkan untuk pertumbuhan bakteri Propionibacterium acnes, menyebabkan peradangan dan jerawat.\n\n
+
+<b>2. Perubahan Hormonal:</b>\n\n
+Fluktuasi hormonal, terutama selama pubertas, adalah faktor signifikan. Perubahan ini dapat merangsang peningkatan produksi minyak dan membesar kelenjar sebaceous.\n\n
+
+<b>3. Akumulasi Sel Kulit Mati:</b>\n\n
+Sel kulit mati dapat menumpuk di permukaan kulit, bergabung dengan minyak untuk menciptakan zat lengket. Ketika zat ini menyumbat pori-pori, hal itu menciptakan kondisi yang menguntungkan bagi bakteri penyebab jerawat.\n\n
+
+<b>4. Faktor Genetik:</b>\n\n
+Jika seseorang dalam keluarga Anda memiliki masalah jerawat, Anda mungkin memiliki risiko yang lebih tinggi.\n\n
+
+<b>5. Penggunaan Kosmetik yang Tidak Tepat:</b>\n\n
+Beberapa kosmetik mungkin mengandung bahan yang dapat merangsang peningkatan produksi minyak atau menyumbat pori-pori, berkontribusi pada pembentukan jerawat.\n\n
+
+<b>6. Tekanan dan Stres:</b>\n\n
+Studi telah menunjukkan bahwa tekanan dan stres dapat meningkatkan produksi minyak, meningkatkan kemungkinan perkembangan jerawat.\n\n
+</string>
+
+    <string name="solution_muntrungca" ><b>1. Pembersihan Wajah yang Tepat:</b>\n\n
+Cuci wajah Anda setiap hari untuk menghilangkan minyak, sebum, dan sel kulit mati.\n\n
+Gunakan pembersih wajah yang mengandung asam salisilat atau benzoyl peroxide, bahan yang membantu mengontrol minyak dan mengurangi peradangan.\n\n
+
+<b>2. Gunakan Produk Perawatan Kulit yang Sesuai:</b>\n\n
+Pilih tabir surya bebas minyak untuk menghindari peningkatan produksi minyak.\n\n
+Gunakan tabir surya setiap hari untuk melindungi kulit Anda dari efek berbahaya sinar UV dan mencegah kerusakan kulit.\n\n
+
+<b>3. Jaga Kebersihan Kulit:</b>\n\n
+Hindari menyentuh wajah Anda dengan tangan yang kotor.\n\n
+Hindari memencet jerawat, karena ini dapat merusak kulit dan menyebabkan bekas.\n\n
+
+<b>4. Sesuaikan Diet Anda:</b>\n\n
+Pertahankan diet yang kaya vitamin dan mineral.\n\n
+Batasi konsumsi makanan manis dan makanan yang dapat meningkatkan perkembangan jerawat.\n\n
+
+<b>5. Pertahankan Gaya Hidup Sehat:</b>\n\n
+Pastikan jumlah tidur yang cukup dan kurangi stres.\n\n
+Berolahraga secara teratur untuk meningkatkan kesehatan secara keseluruhan.\n\n
+
+<b>6. Gunakan Produk Perawatan Kulit yang Mengandung Retinoid:</b>\n\n
+Retinoid dapat membantu mengontrol produksi minyak dan merangsang regenerasi sel kulit.\n\n
+
+<b>7. Konsultasikan dengan Dokter atau Dermatolog:</b>\n\n
+Jika kondisi jerawat Anda tidak membaik atau menjadi parah, konsultasikan dengan dokter atau dermatolog.\n\n
+Dokter dapat meresepkan obat atau merekomendasikan perawatan lanjutan seperti terapi laser atau pengelupasan kimia.\n\n
+</string>
+
+
+    <!--Layout - view_common_ance -->
+    <string name="noteTitle">CATATAN</string>
+    <string name="noteContent">Hasil diagnostik hanya untuk referensi dan tidak menggantikan konsultasi dengan profesional kesehatan. Kunjungi dermatolog untuk diagnosis yang akurat.</string>
+    <string name="imageTitle">GAMBAR DIAGNOSTIK</string>
+    <string name="diaTitleCard">HASIL DIAGNOSTIK</string>
+    <string name="commonTitle">RINGKASAN</string>
+    <string name="extendTitle">DETAIL</string>
+    <string name="anceButtonListTitle">INFORMASI TENTANG JENIS-JENIS JERAWAT</string>
+    <string name="title_view_common">Hasil diagnostik</string>
+
+
+    <!--Layout - view_details_ance -->
+    <string name="anceTitle">INFORMASI JENIS-JENIS JERAWAT</string>
+    <string name="causeTitle">SEBAB</string>
+    <string name="solutionTitle">SOLUSI</string>
+
+
+
+    <!--Layout - view_home -->
+    <string name="areaFirstTitle">AREA DIAGNOSTIK</string>
+    <string name="captureButton">Ambil Foto Baru</string>
+    <string name="galleryButton">Pilih Foto dari Galeri</string>
+    <string name="areaSecondTitle">INFORMASI LAINNYA</string>
+    <string name="findNearSpaButton">Temukan spa terdekat</string>
+    <string name="rateAppButton">Nilai Aplikasi</string>
+    <string name="infoAppButton">Informasi Aplikasi</string>
+
+    <!--Layout - view_information -->
+    <string name="toolbarTextView">Informasi Aplikasi</string>
+    <string name="txtIntro">Pengenalan</string>
+    <string name="txtDescIntro">FaceDia adalah aplikasi yang membantu mendiagnosis, menganalisis, dan mengidentifikasi berbagai jenis jerawat wajah, serta memberikan solusi untuk pengguna.</string>
+    <string name="txtAuthor">Penulis</string>
+    <string name="txtDescAuthor">Nguyễn Trung Nhẫn</string>
+    <string name="txtPrivate">Keamanan - Privasi</string>
+    <string name="txtDescPrivate">Kami memprioritaskan privasi pengguna. Foto Anda akan dienkripsi dan dikirim secara anonim ke server untuk dianalisis, dengan data disimpan untuk meningkatkan kualitas produk.\n\nInformasi Anda aman dan hanya digunakan untuk tujuan peningkatan data diagnostik.\n\nAkhirnya, SUN Studio mengucapkan terima kasih dengan tulus karena telah menginstal dan menggunakan aplikasi FaceDia!</string>
+
+    <!--Layout - view_permission -->
+    <string name="btn_allow">Izinkan dan Lanjutkan</string>
+
+    <!--AppHome-->
+    <string name="selectImageNotAllow">Aplikasi mungkin tidak memiliki izin untuk mengakses gambar ini. Harap berikan izin dan coba lagi nanti!</string>
+    <string name="shareLinkText">Bagikan tautan melalui</string>
+
+    <!--AppViewCommon -->
+    <string name="firstCommon">Hasil menunjukkan bahwa kulit Anda cocok dengan</string>
+    <string name="lastCommon">wajah yang memiliki jerawat.</string>
+    <string name="noAnce">Selamat, Anda tidak memiliki jerawat untuk didiagnosis!</string>
+    <string name="more70">Ada kemungkinan besar bahwa Anda mungkin memiliki</string>
+    <string name="range">sekitar</string>
+    <string name="rangePercent">dengan rasio perkiraan</string>
+    <string name="less40">Anda tidak memiliki banyak jerawat, hanya sedikit</string>
+    <string name="both50">Anda memiliki jumlah jerawat sedang</string>
+    <string name="scrollMore">Gulir ke bawah untuk melihat hasil terperinci.</string>
+    <string name="moreCanCommon">Ada kemungkinan besar Anda mungkin memiliki</string>
+    <string name="and">dan</string>
+    <string name="moreCan">Ada kemungkinan besar memiliki</string>
+    <string name="moreCanExtra">Mungkin ada tambahan</string>
+    <string name="lessCan">Dan sangat sedikit</string>
+
+    <string name="nav_open">Buka</string>
+    <string name="nav_close">Tutup</string>
+    <string name="clearAll"><u>Bersihkan Riwayat</u></string>
+    <string name="titleRecentHistory">DIAGNOSIS TERBARU</string>
+    <string name="noRecentHistory">Tidak ada diagnosis terbaru!\nMulai diagnosis baru sekarang!</string>
+    <string name="confirmDeleteContent">Apakah Anda yakin ingin menghapus semuanya?</string>
+    <string name="confirmDeleteTitle">Konfirmasi Hapus</string>
+    <string name="confirmButton">Konfirmasi</string>
+    <string name="cancelButton">Batal</string>
+    <string name="newDiagnoseButton">Diagnosis Baru</string>
+    <string name="titleGuideDiagnose">Panduan Diagnostik</string>
+    <string name="noAncePreview"><b>Tidak ada jerawat!</b></string>
+
+    <string name="text_guilde_diagnose"><b>1. Persiapan:</b>\n
+- Pastikan lingkungan terang untuk gambar yang jelas.\n
+- Gunakan ponsel atau kamera berkualitas untuk gambar yang tajam.\n
+<b>2. Sudut Pengambilan:</b>\n
+- Pertahankan perangkat pada sudut tegak, tidak miring.\n
+- Ambil gambar dari jarak yang sesuai sehingga wajah masuk dalam bingkai.\n
+<b>3. Posisi Wajah:</b>\n
+- Pastikan wajah terpusat dalam bingkai.\n
+- Hindari menutupi wajah dengan rambut, kacamata, atau objek lainnya.\n
+<b>4. Pencahayaan:</b>\n
+- Hindari cahaya langsung yang kuat untuk mencegah bayangan tajam.\n
+- Lebih baik cahaya alami jika memungkinkan.\n
+<b>5. Mulai Diagnostik</b></string>
+
+    <string name="connect_service">Menghubungkan ke layanan…</string>
+    <string name="shorting_result">Merangkum hasil…</string>
+    <string name="diagnosing_ance">Mendiagnosis jenis jerawat…</string>
+    <string name="scanning_position_ance">Memindai posisi jerawat…</string>
+    <string name="no_face_near_camera">Wajah tidak jelas atau tidak cukup dekat dengan kamera.</string>
+
+</resources>

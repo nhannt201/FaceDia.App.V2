@@ -1,7 +1,6 @@
 package vn.sun.studio.face.diagnose;
 
 import static android.content.ContentValues.TAG;
-import static vn.sun.studio.face.diagnose.library.ViewHelper.rotateBitmap;
 
 import android.content.Intent;
 import android.content.pm.ActivityInfo;
@@ -146,13 +145,7 @@ public class AppViewCommon extends AppCompatActivity {
 
 
             Bitmap imgFaceBitmap = BitmapFactory.decodeFile(selectImagePath);
-            if (source == 1 && source_path != null) {
-                imgFaceView.setImageBitmap(imgFaceBitmap);
-            } else {
-                Bitmap rotatedBitmap = rotateBitmap(imgFaceBitmap, camera_now == 0 ? 90 : -90);
-                imgFaceView.setImageBitmap(rotatedBitmap);
-            }
-
+             imgFaceView.setImageBitmap(imgFaceBitmap);
 
 
 

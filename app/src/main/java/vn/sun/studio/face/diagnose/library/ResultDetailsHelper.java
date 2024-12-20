@@ -1,6 +1,5 @@
 package vn.sun.studio.face.diagnose.library;
 
-import static vn.sun.studio.face.diagnose.library.ViewHelper.changeNumtoName;
 import static vn.sun.studio.face.diagnose.library.ViewHelper.roundNumber;
 
 import android.content.Context;
@@ -43,12 +42,12 @@ public class ResultDetailsHelper {
         try {
             JSONArray probabilityArray = resultDetails.getJSONArray("probability");
             if (index >= 0 && index < probabilityArray.length()) {
-                String probString = probabilityArray.getString(index)
-                        .replace("[", "")
-                        .replace("]", "")
-                        .replace("\"", "")
-                        .trim();
-                return probString.isEmpty() ? new String[0] : probString.split(",");
+                JSONObject probObject = probabilityArray.getJSONObject(index);
+                String key = probObject.optString("key", "");
+                double value = probObject.optDouble("value", 0.0);
+                if (!key.isEmpty()) {
+                    return new String[]{key, String.valueOf(value)};
+                }
             } else {
                 Log.w(TAG, "Index " + index + " out of bounds for probability array.");
             }
@@ -74,53 +73,32 @@ public class ResultDetailsHelper {
 
             for (int i = 0; i < probabilityArray.length(); i++) {
                 try {
-                    Object element = probabilityArray.get(i);
-                    int num;
-                    double probValue;
+                    JSONObject probObject = probabilityArray.getJSONObject(i);
+                    String key = probObject.optString("key", "");
+                    double probValue = probObject.optDouble("value", 0.0);
 
-                    if (element instanceof JSONArray) {
-                        JSONArray arrProb = (JSONArray) element;
-                        if (arrProb.length() >= 2) {
-                            num = arrProb.getInt(0);
-                            probValue = arrProb.getDouble(1);
-                        } else {
-                            Log.w(TAG, "JSONArray at index " + i + " does not have enough elements.");
-                            continue;
-                        }
-                    } else if (element instanceof String) {
-                        String[] arrProb = ((String) element)
-                                .replace("[", "")
-                                .replace("]", "")
-                                .replace("\"", "")
-                                .split(",");
-                        if (arrProb.length >= 2) {
-                            num = Integer.parseInt(arrProb[0].trim());
-                            probValue = Double.parseDouble(arrProb[1].trim());
-                        } else {
-                            Log.w(TAG, "String at index " + i + " does not have enough elements.");
-                            continue;
-                        }
-                    } else {
-                        Log.w(TAG, "Unsupported element type at index " + i + ": " + element.getClass().getSimpleName());
+                    if (key.isEmpty()) {
+                        Log.w(TAG, "JSONObject at index " + i + " does not have a valid \"key\".");
                         continue;
                     }
 
-                    String anceDiaName = changeNumtoName(context, num);
+                    String anceDiaName = ViewHelper.changeKeyToName(context, key);
                     String anceDiaPercent = String.valueOf(roundNumber(String.valueOf(probValue)));
 
                     JSONObject objMap = new JSONObject();
                     objMap.put("name", anceDiaName);
                     objMap.put("percent", anceDiaPercent);
 
-                    if (probValue > 10) {
+
+                    if (probValue > 0.29) {
                         expResultMore.add(objMap);
-                    } else if (probValue > 5) {
+                    } else if (probValue > 0.19) {
                         expResultMoreCan.add(objMap);
                     } else {
                         expResultMoreCanLittle.add(objMap);
                     }
 
-                } catch (JSONException | NumberFormatException e) {
+                } catch (JSONException e) {
                     Log.e(TAG, "Error processing element at index " + i, e);
                     // Tiếp tục với phần tử tiếp theo
                 }
@@ -231,15 +209,15 @@ public class ResultDetailsHelper {
                 return "";
             }
 
-            double percentHeadResult = roundNumber(String.valueOf(Double.parseDouble(headResult[1])));
-            String anceDiaName = changeNumtoName(context, Integer.parseInt(headResult[0]));
+            double percentHeadResult = roundNumber(headResult[1]);
+            String anceDiaName = ViewHelper.changeKeyToName(context, headResult[0]);
 
-            if (percentHeadResult > 70) {
+            if (percentHeadResult > 29) {
                 resultDiaBuilder.append(context.getString(R.string.more70))
                         .append(" <b>").append(anceDiaName).append("</b> ")
                         .append(context.getString(R.string.range))
                         .append(" <b>").append(percentHeadResult).append("%</b>. ");
-            } else if (percentHeadResult < 40) {
+            } else if (percentHeadResult > 19) {
                 resultDiaBuilder.append(context.getString(R.string.less40))
                         .append(" <b>").append(anceDiaName).append("</b>, ")
                         .append(context.getString(R.string.rangePercent))
@@ -264,13 +242,13 @@ public class ResultDetailsHelper {
             String[] headResult = getResultByIndex(0);
             String[] secondResult = getResultByIndex(1);
 
-            if (headResult.length < 1 || secondResult.length < 1) {
+            if (headResult.length < 2 || secondResult.length < 2) {
                 Log.w(TAG, "Head or second result does not have enough elements.");
                 return "";
             }
 
-            String headName = changeNumtoName(context, Integer.parseInt(headResult[0]));
-            String secondName = changeNumtoName(context, Integer.parseInt(secondResult[0]));
+            String headName = ViewHelper.changeKeyToName(context, headResult[0]);
+            String secondName = ViewHelper.changeKeyToName(context, secondResult[0]);
 
             commonDiaBuilder.append(context.getString(R.string.moreCanCommon))
                     .append(" <b>").append(headName).append("</b> ")
@@ -288,13 +266,13 @@ public class ResultDetailsHelper {
             String[] headResult = getResultByIndex(0);
             String[] secondResult = getResultByIndex(1);
 
-            if (headResult.length < 1 || secondResult.length < 1) {
+            if (headResult.length < 2 || secondResult.length < 2) {
                 Log.w(TAG, "Head or second result does not have enough elements.");
                 return "";
             }
 
-            String headName = changeNumtoName(context, Integer.parseInt(headResult[0]));
-            String secondName = changeNumtoName(context, Integer.parseInt(secondResult[0]));
+            String headName = ViewHelper.changeKeyToName(context, headResult[0]);
+            String secondName = ViewHelper.changeKeyToName(context, secondResult[0]);
 
             topAnceBuilder.append("<b>").append(headName).append("</b> ")
                     .append(context.getString(R.string.and))
@@ -304,4 +282,6 @@ public class ResultDetailsHelper {
         }
         return topAnceBuilder.toString();
     }
+
 }
+

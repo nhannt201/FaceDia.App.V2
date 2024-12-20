@@ -1,6 +1,5 @@
 package vn.sun.studio.face.diagnose.component;
 
-import static vn.sun.studio.face.diagnose.library.ViewHelper.rotateBitmap;
 
 import android.content.Context;
 import android.graphics.Bitmap;
@@ -84,12 +83,8 @@ public class CardAdapter extends RecyclerView.Adapter<CardAdapter.ViewHolder> {
         if(!imgFile.exists()) return;
 
         Bitmap imgFaceBitmap = BitmapFactory.decodeFile(currentItem.getImagePath());
-        if(currentItem.getSource() == 1 && currentItem.getCameraRotated() == -1) {
-            holder.imageView.setImageBitmap(imgFaceBitmap);
-        } else {
-            Bitmap rotatedBitmap = rotateBitmap(imgFaceBitmap, currentItem.getCameraRotated() == 0 ? 90 : -90);
-            holder.imageView.setImageBitmap(rotatedBitmap);
-        }
+        holder.imageView.setImageBitmap(imgFaceBitmap);
+
         try {
             holder.titleTextView.setText(Html.fromHtml(getPreviewAnce(currentItem)));
         } catch (JSONException e) {

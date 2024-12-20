@@ -1,9 +1,9 @@
 <component name="libraryTable">
   <library name="Gradle: androidx.annotation:annotation-experimental:1.4.0@aar" external-system-id="GRADLE">
     <CLASSES>
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-3/536d6133641d72481bf1eab2a851bfc2/transformed/jetified-annotation-experimental-1.4.0/AndroidManifest.xml" />
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-3/536d6133641d72481bf1eab2a851bfc2/transformed/jetified-annotation-experimental-1.4.0/jars/classes.jar!/" />
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-3/536d6133641d72481bf1eab2a851bfc2/transformed/jetified-annotation-experimental-1.4.0/res" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-3/0d2d716ac49890e8ef620592c0a27ec4/transformed/jetified-annotation-experimental-1.4.0/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-3/0d2d716ac49890e8ef620592c0a27ec4/transformed/jetified-annotation-experimental-1.4.0/AndroidManifest.xml" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-3/0d2d716ac49890e8ef620592c0a27ec4/transformed/jetified-annotation-experimental-1.4.0/res" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>

@@ -11,7 +11,7 @@
         \n<b>Privacy and data policy:</b>\nWe prioritize user privacy. Your photos will be encrypted and sent anonymously to the server for analysis. The data is retained to improve product quality. If you want to help us improve analysis results, send skin photo data to the email address: sunstudio.dev@gmail.com\nYour information is secure and used only for diagnostic data improvement purposes. \nFinally, SUN Studio sincerely thanks you for installing and using the FaceDia app!
     </string>
     <string name="guide_take">Adjust your face within the frame</string>
-    <string name="copyright">Copyright ©2024 SUN Studio</string>
+    <string name="copyright">Copyright ©2025 SUN Studio</string>
     <string name="devby">Developed by Team DevGo\nBTEC FPT HCM</string>
     <string name="no_face">Unable to detect a face!\nPlease try again!</string>
     <string name="wait_dia">Diagnosing… Please wait!</string>
@@ -498,5 +498,6 @@ A doctor may prescribe medications or recommend advanced treatments such as lase
     <string name="shorting_result">Summarizing the results…</string>
     <string name="diagnosing_ance">Diagnosing types of acne…</string>
     <string name="scanning_position_ance">Scanning acne positions…</string>
+    <string name="no_face_near_camera">Face is unclear or not close enough to the camera.</string>
 
 </resources>

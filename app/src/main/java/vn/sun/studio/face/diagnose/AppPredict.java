@@ -71,9 +71,7 @@ public class AppPredict extends AppCompatActivity {
             imgFaceBitmap = PredictHelper.rotateBitmapIfNeeded(imgFaceBitmap, uploadFilePath);
             imagePredict.setImageBitmap(imgFaceBitmap);
         }
-//        if(camera_now > -1) {
-//            PredictHelper.rotateImageView(imagePredict, camera_now);
-//        }
+
         startUploadAndPredict(imagePredict);
 
         // Start Google Admob
@@ -228,6 +226,14 @@ public class AppPredict extends AppCompatActivity {
 
         calledAd = false;
 
+        try {
+            Thread.sleep(1000);
+            processingTextView.setText(getString(R.string.diagnosing_ance));
+        } catch (InterruptedException e) {
+            throw new RuntimeException(e);
+        }
+
+
         Runnable callBackError = () -> {
             startCheckAnce();
 
@@ -251,6 +257,8 @@ public class AppPredict extends AppCompatActivity {
 
 
             };
+
+
             new Thread(() -> uploader.uploadSeverCheck(uploadFilePath, callBackError, callBackSuccess, callStopDialog )).start();
     }
 

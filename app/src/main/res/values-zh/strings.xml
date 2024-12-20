@@ -1,0 +1,500 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FaceDia</string>
+    <string name="detail_name">痤疮诊断扫描</string>
+    <string name="toolbar_title">FaceDia - 痤疮诊断扫描</string>
+    <string name="btn_capquyen">允许</string>
+    <string name="lb_need_Intenet">无网络连接，FaceDia 需要互联网才能运行！</string>
+    <string name="txt_chitiet">FaceDia 需要以下权限才能运行：互联网连接、存储访问和相机访问。\n点击下方的 <b>"允许"</b> 以授予 FaceDia 权限！
+        \n<b>FaceDia 的工作原理：</b>\n- <b>步骤 1：</b> 拍摄您的面部图像。\n- <b>步骤 2：</b> 在服务器上分析图像。\n- <b>步骤 3：</b> 处理并返回诊断结果。
+        \n在痤疮易发肌肤、光线充足的环境以及清晰的面部捕捉中，可以获得最准确的结果。此外，确保您的相机质量良好。一个缺点是有时头发可能会被误认为是黑头。
+        \n<b>隐私和数据政策：</b>\n我们优先考虑用户隐私。您的照片将被加密并匿名发送到服务器进行分析。数据将被保留以提升产品质量。如果您想帮助我们改进分析结果，请将皮肤照片数据发送至电子邮件地址：sunstudio.dev@gmail.com\n您的信息是安全的，仅用于诊断数据改进目的。\n最后，SUN Studio 真诚感谢您安装和使用 FaceDia 应用程序！
+    </string>
+    <string name="guide_take">将您的脸部调整到框架内</string>
+    <string name="copyright">版权所有 ©2025 SUN Studio</string>
+    <string name="devby">由 DevGo 团队开发\nFPT HCM BTEC</string>
+    <string name="no_face">无法检测到人脸！\n请再试一次！</string>
+    <string name="wait_dia">诊断中… 请稍候！</string>
+    <string name="wait_res">加载结果中… 请稍候！</string>
+    <string name="diagnose">诊断</string>
+    <!--各种痘痘类型-->
+    <string name="muncam_banhon">粉刺，油性痤疮</string>
+    <string name="mundauden">黑头</string>
+    <string name="mundautrang">白头</string>
+    <string name="mundinhrau">内生毛发，毛囊炎</string>
+    <string name="munmu">脓疱</string>
+    <string name="munnotnang">囊肿性痤疮，结节</string>
+    <string name="munthit">丘疹</string>
+    <string name="muntrungca">米粒肿</string>
+    <string name="khongxacdinh">不确定</string>
+
+    <string name="newchandoan">正在创建新的诊断…</string>
+    <string name="nocamera">您的设备没有相机；某些功能将无法使用！</string>
+    <string name="failloadcamera">无法打开您设备上的相机！</string>
+
+    <string name="empty_cs_img">您尚未选择任何图像！</string>
+    <string name="loithuvien">从图库选择图像时发生错误！</string>
+    <string name="lb_err_rq">服务器可能忙碌或正在维护中。请稍后再试！</string>
+    <string name="lb_err_xoaycamera">发生错误；无法旋转您的相机！</string>
+    <!--新功能 - 检查痤疮-->
+    <string name="lb_wait_checkacne">正在诊断痤疮…</string>
+    <string name="lb_back_exit">再次按“返回”以退出应用程序</string>
+    <!--新字符串-->
+    <string name="lb_rate_app">评价应用程序</string>
+    <!--检查值-->
+    <string name="cannotcheckface">继续诊断，跳过人脸识别</string>
+    <string name="minversiontopaht">您需要使用 Android 8.0 Oreo 或更高版本才能使用此功能！</string>
+    <string name="lb_image_not_brightness">捕捉的图像亮度不足！</string>
+    <string name="lb_image_brightness">捕捉的图像过于明亮！</string>
+    <string name="msg_image_not_brightness">捕捉的图像亮度不足。请选择光线充足的地点并重试！</string>
+    <string name="msg_image_brightness">捕捉的图像过于明亮。请选择光线适中的地点并重试！</string>
+    <string name="msg_deny_permission">权限被拒绝。</string>
+    <string name="msg_must_have_camera">您的设备必须有相机才能使用此应用程序！</string>
+    <string name="title_get_permission_app">请授予应用权限</string>
+    <string name="title_get_permission_msg_app">相机和图库访问是应用程序正常运行所必需的权限。</string>
+    <string name="select_image_from_library">从图库选择图像</string>
+    <string name="this_is_your_face">这是您的面部</string>
+    <string name="click_to_change_camera">点击切换相机</string>
+    <string name="click_to_select_image_from_library">点击从图库选择图像</string>
+    <string name="cannot_open_img">无法打开所选图像。请再试一次！</string>
+    <string name="upload_backup_server">正在转移到备份服务器。请稍候！</string>
+    <string name="logo">LOGO</string>
+
+    <!-- 新痤疮区域 -->
+    <string name="cause_muncam_banhon"><b><i>粉刺</i></b>\n\n
+    <b>1. 皮脂分泌增加：</b>油脂腺过度分泌皮脂是粉刺的主要原因。这些多余的油脂可以与死皮细胞结合形成粉刺。\n\n
+    <b>2. 营养失衡：</b>营养显著影响皮肤状况。维生素 A、E 和锌等矿物质的缺乏会促成粉刺的形成。\n\n
+    <b>3. 激素变化：</b>激素波动，尤其是在青春期和月经周期期间，会增加皮脂分泌，导致粉刺。\n\n
+    <b>4. 不当的皮肤清洁：</b>不规律的皮肤清洁会增加粉刺形成的可能性。适当的清洁对于去除油脂、皮脂和死皮细胞至关重要。\n\n
+    <b><i>油性痤疮</i></b>\n\n
+    <b>1. 遗传因素：</b>遗传因素会影响您的皮肤类型。如果家族中有油性痤疮问题，您可能也更容易患上这种痤疮。\n\n
+    <b>2. 激素变化：</b>激素波动，如在青春期、月经周期或甚至压力期间，会增加皮脂分泌并提高油性痤疮的风险。\n\n
+    <b>3. 使用不适当的护肤品：</b>使用不正确的护肤品或含有能刺激皮脂分泌的成分的产品也是油性痤疮的原因。</string>
+    <string name="solution_muncam_banhon"><b>1. 适当的护肤：</b>\n\n
+    - 使用适合您肤质的洁面产品。\n\n
+    - 每天涂抹防晒霜以保护皮肤免受紫外线的有害影响。\n\n
+    <b>2. 均衡的营养：</b>\n\n
+    - 摄入富含维生素和矿物质的饮食。\n\n
+    - 每天饮用足够的水以保持皮肤湿润。\n\n
+    <b>3. 使用合适的护肤品：</b>\n\n
+    - 选择无油和不刺激的护肤品。\n\n
+    - 避免使用可能过度干燥皮肤的产品。\n\n
+    <b>4. 定期清洁皮肤：</b>\n\n
+    - 每天洗脸以去除多余的油脂和死皮细胞。\n\n
+    - 使用爽肤水平衡皮肤上的油脂。\n\n
+    <b>5. 避免过多触碰皮肤：</b>\n\n
+    - 限制触摸面部以防止细菌污染。\n\n
+    - 避免挤压痘痘，因为这会损伤皮肤并引起感染。\n\n
+    <b>6. 定期锻炼：</b>\n\n
+    - 定期进行体育活动有助于改善血液循环并促进体内毒素的排出。\n\n
+    <b>7. 减少压力：</b>\n\n
+    - 压力会增加皮脂分泌。练习减压方法，如冥想、瑜伽或参与娱乐活动。\n\n
+    <b>8. 咨询医生或皮肤科医生：</b>\n\n
+    - 如果粉刺或油性痤疮状况没有改善，请寻求医生或皮肤科医生的建议以获得专业的咨询和治疗。</string>
+    <string name="cause_mundauden"><b>1. 皮脂分泌增加：</b>当油脂腺加强皮脂分泌时，会为黑头的形成创造有利条件。油脂腺的生长通常在青春期增加，但也可能受到遗传和激素因素的影响。\n\n
+    <b>2. 死皮细胞增加：</b>死皮细胞经常脱落，尤其是在面部区域。当这些死皮细胞与油脂结合时，会形成厚而粘稠的物质，堵塞毛孔并形成黑头。\n\n
+    <b>3. 皮脂和死皮细胞堵塞毛孔：</b>当毛孔堵塞时，油脂和死皮细胞无法从皮肤中排出。这为细菌生长和黑头形成创造了理想的环境。\n\n
+    <b>4. 环境污染：</b>暴露在环境污染、污垢和细菌颗粒的影响下，会刺激皮脂分泌增加并增强黑头的形成。\n\n
+    <b>5. 使用不适当的化妆品：</b>某些类型的化妆品，尤其是含有油脂或添加剂的化妆品，会增强皮脂分泌并导致毛孔堵塞。</string>
+    <string name="solution_mundauden"><b>1. 适当的面部清洁：</b>\n\n
+    使用含有水杨酸或乙醇酸的洁面产品有助于去除油脂和死皮细胞。\n\n
+    每天清洁面部以消除皮肤上的积累皮脂和死皮细胞。\n\n
+    <b>2. 使用合适的护肤品：</b>\n\n
+    每天涂抹防晒霜以保护皮肤免受紫外线的影响，这是皮肤损伤和皮脂分泌增加的常见原因。\n\n
+    选择无油和不刺激皮肤的产品。\n\n
+    <b>3. 定期去角质：</b>使用去角质霜去除死皮细胞并防止毛孔堵塞。但要避免过度使用以防止皮肤损伤。\n\n
+    <b>4. 保持皮肤水分：</b>\n\n
+    使用轻质保湿霜以防止皮肤干燥，特别是在清洁后。\n\n
+    <b>5. 避免过多触碰面部：</b>\n\n
+    避免在未洗手的情况下触摸面部，以防止手上的细菌进入毛孔。\n\n
+    <b>6. 内部护肤：</b>\n\n
+    保持均衡饮食并饮用足够的水以支持皮肤健康。\n\n
+    避免压力，因为压力会影响激素并增加皮脂分泌。\n\n
+    <b>7. 专业治疗：</b>\n\n
+    使用皮肤科医生推荐的产品或治疗方法，如维A酸或专业美容疗法，有助于控制油脂并提亮皮肤。\n\n
+    <b>8. 避免挤压黑头：</b>挤压黑头会导致皮肤损伤并增加炎症的风险。</string>
+    <string name="cause_mundautrang"><b>1. 皮脂分泌增加：</b>\n
+    当皮脂分泌增加时，皮肤上的油脂腺会加强油脂分泌，导致油脂和死皮细胞在毛孔中积累，为细菌生长创造有利条件。\n\n
+
+    <b>2. 细菌：</b>\n
+    丙酸杆菌（Propionibacterium acnes）常驻于皮肤上，并能显著促成白头的形成。\n\n
+
+    <b>3. 毛孔堵塞：</b>\n
+    死皮细胞、油脂和皮脂的积累会堵塞毛孔，为白头的发展创造条件。\n\n
+
+    <b>4. 激素变化：</b>\n
+    身体内的激素变化，尤其是在青春期，会导致皮脂分泌增加并可能促成白头的形成。\n\n
+
+    <b>5. 饮食习惯：</b>\n
+    饮食也会影响皮肤健康。某些食物可能会刺激油脂分泌和白头的出现。\n\n
+
+    <b>6. 压力和紧张：</b>\n
+    压力和心理压力会影响激素平衡，促成白头的发生。\n\n
+
+    <b>7. 不当使用护肤品：</b>\n
+    使用不适当或刺激性的护肤品会刺激皮肤并导致毛孔堵塞。\n\n
+
+    <b>8. 遗传因素：</b>\n
+    遗传因素在皮肤状况中扮演重要角色，如果家族中有人有白头问题，其他家庭成员可能也会面临同样的情况。</string>
+
+    <string name="solution_mundautrang"><b>1. 日常护肤：</b>\n\n
+    使用温和的洁面产品每天清洁面部，特别是在暴露于尘土环境后。\n\n
+    涂抹防晒霜以保护皮肤免受紫外线的影响。\n\n
+
+    <b>2. 使用合适的护肤品：</b>\n\n
+    选择不含刺激性成分的护肤品。使用保湿霜保持皮肤适当湿润，但避免使用可能堵塞毛孔的含油产品。\n\n
+
+    <b>3. 避免触碰面部：</b>\n\n
+    避免不必要地触碰面部，因为细菌可以从手上传播到皮肤上。\n\n
+
+    <b>4. 均衡的营养：</b>\n\n
+    保持均衡饮食，摄入大量蔬菜、水果和水分，从内部改善皮肤健康。\n\n
+
+    <b>5. 减少压力：</b>\n\n
+    参与减压活动，如冥想、瑜伽或体育锻炼，以减少压力和改善情绪。\n\n
+
+    <b>6. 使用含有水杨酸或过氧化苯甲酰的护肤品：</b>\n\n
+    这些成分有助于清洁毛孔并减少致痤疮细菌。然而，在全面使用前，请在皮肤小块区域进行测试，以确保不会引起刺激。\n\n
+
+    <b>7. 避免挤压痘痘：</b>\n\n
+    挤压痘痘会损伤皮肤并增加细菌感染的风险，导致炎症和疼痛。\n\n
+
+    <b>8. 咨询医生或皮肤科医生：</b>\n\n
+    如果白头没有改善或变得严重，请咨询医生或皮肤科医生，以获得准确的评估和适当的治疗。</string>
+
+    <string name="cause_mundaudinh"><b>1. 毛囊堵塞：</b>\n\n
+    当毛囊被堵塞时，毛囊腺分泌的油脂无法排出到皮肤表面，从而为细菌生长创造条件，导致内生毛发。\n\n
+
+    <b>2. 过量油脂：</b>\n\n
+    油脂分泌增加会为内生毛发的发展创造条件。这通常发生在青春期或由于其他激素变化。\n\n
+
+    <b>3. 细菌：</b>\n\n
+    细菌自然存在于皮肤上，但在有利条件下，它们可以刺激油脂腺的生长并导致内生毛发。\n\n
+
+    <b>4. 不当刮胡子：</b>\n\n
+    不当刮胡子或使用钝刀片会损伤皮肤，增加毛囊被堵塞的可能性。\n\n
+
+    <b>5. 使用不适当的护肤品：</b>\n\n
+    使用含有可能引起刺激的化学物质的护肤品会增加内生毛发的风险。\n\n
+
+    <b>6. 遗传遗传：</b>\n\n
+    一些个体可能天生易于发展内生毛发。</string>
+
+    <string name="solution_mundaudinh"><b>1. 保持皮肤卫生：</b>\n\n
+    每天清洁面部以去除多余的油脂、皮脂和死皮细胞。使用不含刺激性化学物质的温和洁面产品。\n\n
+
+    <b>2. 使用合适的护肤品：</b>\n\n
+    选择无油和不刺激的护肤品，以帮助控制油脂并防止内生毛发的发展。\n\n
+
+    <b>3. 使用优质的剃须产品：</b>\n\n
+    使用优质的剃须霜或凝胶以减少刺激和皮肤损伤。顺着毛发生长的方向剃须，以避免损伤毛囊。\n\n
+
+    <b>4. 均衡饮食和健康的生活方式：</b>\n\n
+    保持均衡饮食，保持水分，并采用健康的生活方式以改善皮肤健康。\n\n
+
+    <b>5. 避免拔内生毛发：</b>\n\n
+    拔内生毛发会损伤皮肤并增加感染的风险。让内生毛发自然解决。\n\n
+
+    <b>6. 使用防腐乳膏：</b>\n\n
+    如果内生毛发肿胀且疼痛，使用温和的防腐乳膏以减少感染的风险。\n\n
+
+    <b>7. 定期护肤：</b>\n\n
+    结合去角质、清洁面膜和保湿等护肤习惯以维持皮肤平衡。</string>
+
+    <string name="cause_munmu"><b>1. 油脂分泌增加：</b>\n\n
+    当皮脂腺增强油脂分泌时，会导致毛囊堵塞。这种堵塞为丙酸杆菌（P. acnes）的生长创造了有利条件，导致炎症和脓疱痘痘。\n\n
+
+    <b>2. 皮脂和死皮细胞：</b>\n\n
+    皮脂和死皮细胞的积累会堵塞毛孔，为细菌生长创造条件。\n\n
+
+    <b>3. 激素变化：</b>\n\n
+    激素波动，尤其是在青春期、怀孕期间，甚至在女性的月经周期中，会影响皮肤状况并增加脓疱痘痘的风险。\n\n
+
+    <b>4. 压力：</b>\n\n
+    压力会增加皮质醇激素的分泌，可能刺激皮脂分泌增加并影响身体的免疫系统。\n\n
+
+    <b>5. 不当使用护肤品：</b>\n\n
+    使用可能引起刺激或增加皮脂分泌的护肤品会为脓疱痘痘的发展创造条件。\n\n
+
+    <b>6. 遗传因素：</b>\n\n
+    遗传因素也会在决定您是否易于发展脓疱痘痘方面发挥作用。\n\n
+    </string>
+
+    <string name="solution_munmu"><b>1. 正确清洁面部：</b>\n\n
+    - 使用专为痤疮肌肤设计的洁面产品。\n\n
+    - 每天洗脸以去除多余的油脂、死皮细胞和污垢。\n\n
+    - 避免过度洗脸，因为这会刺激油脂分泌增加。\n\n
+
+    <b>2. 使用合适的护肤品：</b>\n\n
+    - 选择不致粉刺的护肤品以避免堵塞毛孔。\n\n
+    - 每天涂抹防晒霜以保护皮肤免受紫外线辐射。\n\n
+    - 避免触碰面部：\n\n
+      - 不要用脏手触摸面部。\n\n
+      - 避免挤压脓疱痘痘，因为这会导致炎症和留下疤痕。\n\n
+
+    <b>3. 保持化妆工具清洁：</b>\n\n
+    - 定期清洁化妆海绵、刷子和其他工具。\n\n
+
+    <b>4. 维持健康饮食：</b>\n\n
+    - 吃富含维生素和矿物质的均衡饮食。\n\n
+    - 维持稳定的体重以避免可能引起痤疮的激素波动。\n\n
+
+    <b>5. 管理压力：</b>\n\n
+    - 练习减压技巧，如冥想、瑜伽或体育锻炼。\n\n
+
+    <b>6. 使用含有水杨酸或过氧化苯甲酰的产品：</b>\n\n
+    - 这些产品可以帮助减少炎症并杀死皮肤上的细菌。\n\n
+
+    <b>7. 咨询皮肤科医生：</b>\n\n
+    - 如果脓疱痘痘持续存在或变得严重，请寻求皮肤科医生或医疗专业人员的建议。\n\n
+    </string>
+
+    <string name="cause_munnotnang_munboc"><b><i>毛囊痤疮</i></b>\n\n
+    <b>1. 油脂分泌增加：</b>\n\n
+    皮肤上的油脂分泌增加会堵塞毛囊，为毛囊痤疮的发展创造有利条件。\n\n
+
+    <b>2. 饮食：</b>\n\n
+    饮食会影响皮肤状况。高血糖指数或含有过多糖分和油脂的食物会刺激油脂分泌并增加毛囊痤疮的风险。\n\n
+
+    <b>3. 激素变化：</b>\n\n
+    激素波动，尤其是在青春期、怀孕或月经周期期间，会导致油脂分泌增加和毛囊扩大。\n\n
+
+    <b>4. 压力：</b>\n\n
+    压力会刺激皮质醇的产生，这是一种能刺激油脂分泌增加的激素。\n\n
+    <b><i>脓疱痤疮</i></b>\n\n
+
+    <b>1. 毛囊感染：</b>\n\n
+    脓疱痤疮通常发生在毛囊感染时。多余的油脂和死皮细胞可以为细菌生长创造有利环境，导致炎症。\n\n
+
+    <b>2. 毛孔堵塞：</b>\n\n
+    由于多余的油脂和死皮细胞，毛孔堵塞会创造脓疱痤疮发展的条件。\n\n
+
+    <b>3. 压力和摩擦：</b>\n\n
+    来自衣物、刷子或口罩佩戴的压力和摩擦会刺激皮肤并导致脓疱痤疮。\n\n
+
+    <b>4. 不当护肤：</b>\n\n
+    使用不适当或过量的护肤品会使皮肤干燥，刺激油脂分泌增加，并导致脓疱痤疮。\n\n
+    </string>
+
+    <string name="solution_munnotnang_munboc"><b><i>日常护肤</i></b>\n\n
+
+    <b>1. 适当的面部清洁：</b>\n\n
+    - 使用温和且不干燥的洁面产品。\n\n
+    - 每天和锻炼后清洁面部以去除油脂和皮脂。\n\n
+    <b>2. 使用防晒霜：</b>\n\n
+    - 防晒霜有助于保护皮肤免受紫外线的影响，防止易长痤疮的皮肤恶化。\n\n
+
+    <b><i>专业护肤</i></b>\n\n
+
+    <b>1. 使用含有水杨酸或乙醇酸的护肤品：</b>\n\n
+    水杨酸和乙醇酸可以帮助清洁毛孔、去除死皮细胞并控制油脂。\n\n
+    <b>2. 痤疮霜：</b>\n\n
+    使用含有过氧化苯甲酰或维甲酸类成分的痤疮霜以控制炎症并防止痤疮形成。\n\n
+
+    <b><i>健康的生活方式</i></b>\n\n
+
+    <b>1. 健康饮食：</b>\n\n
+    - 减少可能刺激油脂分泌的食物摄入，选择抗污染食物。\n\n
+    <b>2. 维持规律的睡眠时间表：</b>\n\n
+    - 缺乏睡眠会增加压力并刺激油脂分泌。\n\n
+    <b>3. 保持身体水分：</b>\n\n
+    - 每天喝足够的水以从内部保持皮肤水分。\n\n
+
+    <b><i>避免刺激因素</i></b>\n\n
+
+    <b>1. 避免触碰面部：</b>\n\n
+    - 避免用脏手触摸面部，因为这会引起感染并刺激痤疮形成。\n\n
+
+    <b>2. 避免压力：</b>\n\n
+    - 参与减压活动，如冥想、瑜伽或轻度体育活动。\n\n
+
+    <b><i>咨询医生或皮肤科医生：</i></b>\n\n
+    如果您的皮肤状况没有改善或恶化，请咨询医生或皮肤科医生以获取建议和更专业的治疗。医生可能会根据您的皮肤状况开具药物或推荐适当的深层护肤疗法。
+    </string>
+    <string name="cause_munthit"><b>1. 皮脂分泌增加：</b>\n\n
+    皮脂腺皮脂分泌增加是白头的主要原因之一。多余的油脂可以为细菌生长创造有利条件，导致白头的形成。\n\n
+
+    <b>2. 不健康的饮食：</b>\n\n
+    饮食会影响白头的出现。某些食物可能会刺激油脂分泌增加或导致皮肤刺激。\n\n
+
+    <b>3. 激素变化：</b>\n\n
+    激素变化，尤其是在青春期，会给皮肤带来各种波动。激素变化也会促使皮脂分泌增加。\n\n
+
+    <b>4. 压力：</b>\n\n
+    压力会导致各种皮肤问题，包括白头。压力会刺激皮脂腺产生更多油脂。\n\n
+
+    <b>5. 使用不适当的化妆品：</b>\n\n
+    一些化妆品含有刺激物或可能增加油脂分泌，尤其是过度使用时。\n\n
+
+    <b>6. 遗传因素：</b>\n\n
+    遗传因素在白头的发展中起着重要作用。如果家族中有人有白头问题，患此症的风险可能会增加。\n\n
+
+    <b>7. 环境污染：</b>\n\n
+    环境污染会为皮肤上的细菌和杂质的生长创造条件，增强油脂分泌。\n\n
+
+    <b>8. 丙酸杆菌：</b>\n\n
+    这是一种自然存在于皮肤上的细菌，当其快速繁殖时，会刺激皮脂腺，导致白头的形成。\n\n
+    </string>
+
+    <string name="solution_munthit"><b>1. 日常护肤：</b>\n\n
+    使用含有水杨酸或乙醇酸的洁面产品清除多余的残留物和油脂。\n\n
+    每天涂抹防晒霜以保护皮肤免受有害紫外线的影响。\n\n
+    避免使用含有油脂和增加光泽的护肤产品。\n\n
+
+    <b>2. 饮食和生活方式：</b>\n\n
+    保持均衡饮食，摄入大量水果、蔬菜和水分。\n\n
+    限制含糖和高脂肪食物的摄入。\n\n
+    通过体育活动改善整体健康并减少压力。\n\n
+
+    <b>3. 压力管理：</b>\n\n
+    学习减压技巧，如冥想、瑜伽或轻度运动，以帮助缓解紧张。\n\n
+    确保充足且优质的睡眠以支持皮肤再生。\n\n
+
+    <b>4. 使用护肤产品：</b>\n\n
+    选择无油和不刺激的护肤产品。\n\n
+    使用含有过氧化苯甲酰或水杨酸的抗痤疮霜。\n\n
+
+    <b>5. 避免挤压痘痘：</b>\n\n
+    挤压痘痘会损伤皮肤并增加感染的风险。\n\n
+
+    <b>6. 咨询医生或皮肤科医生：</b>\n\n
+    如果白头状况没有改善或恶化，请咨询医生或皮肤科医生。他们可能会推荐先进的治疗方法，如外用药物、口服药物或激光疗法。\n\n
+    </string>
+
+    <string name="cause_muntrungca"><b>1. 过量皮脂分泌：</b>\n\n
+    当皮脂腺产生的油脂超过所需时，过多的油脂会堵塞毛孔。当毛孔被堵塞时，会为丙酸杆菌的生长创造有利条件，导致炎症和痤疮。\n\n
+
+    <b>2. 激素变化：</b>\n\n
+    激素波动，尤其是在青春期，是一个重要因素。这些变化可以刺激油脂分泌增加并使皮脂腺扩大。\n\n
+
+    <b>3. 死皮细胞积累：</b>\n\n
+    死皮细胞会在皮肤表面积累，与油脂结合形成粘稠物质。当这种物质堵塞毛孔时，会为导致痤疮的细菌创造有利条件。\n\n
+
+    <b>4. 遗传因素：</b>\n\n
+    如果您的家人中有人有痤疮问题，您可能面临更高的风险。\n\n
+
+    <b>5. 使用不适当的化妆品：</b>\n\n
+    某些化妆品可能含有能刺激油脂分泌增加或堵塞毛孔的成分，促成痤疮的形成。\n\n
+
+    <b>6. 压力和紧张：</b>\n\n
+    研究表明，压力和紧张会增强油脂分泌，增加痤疮发展的可能性。\n\n
+    </string>
+
+    <string name="solution_muntrungca"><b>1. 适当的面部清洁：</b>\n\n
+    每天清洁面部以去除油脂、皮脂和死皮细胞。\n\n
+    使用含有水杨酸或苯甲酰过氧化物的洁面产品，这些成分有助于控制油脂并减少炎症。\n\n
+
+    <b>2. 使用合适的护肤品：</b>\n\n
+    选择无油防晒霜以避免增加油脂分泌。\n\n
+    每天涂抹防晒霜以保护皮肤免受紫外线的有害影响并防止皮肤损伤。\n\n
+
+    <b>3. 保持皮肤清洁：</b>\n\n
+    避免用脏手触摸面部。\n\n
+    避免挤压痘痘，因为这会损伤皮肤并留下疤痕。\n\n
+
+    <b>4. 调整饮食：</b>\n\n
+    保持富含维生素和矿物质的饮食。\n\n
+    限制含糖食物和可能促进痤疮发展的食物的摄入。\n\n
+
+    <b>5. 维持健康的生活方式：</b>\n\n
+    确保充足的睡眠并减少压力。\n\n
+    定期锻炼以改善整体健康。\n\n
+
+    <b>6. 使用含有维甲酸的护肤品：</b>\n\n
+    维甲酸可以帮助控制油脂分泌并刺激皮肤细胞再生。\n\n
+
+    <b>7. 咨询医生或皮肤科医生：</b>\n\n
+    如果您的痤疮状况没有改善或变得严重，请咨询医生或皮肤科医生。\n\n
+    医生可能会开具药物或推荐先进的治疗方法，如激光疗法或化学剥脱。\n\n
+    </string>
+
+    <!--Layout - view_common_ance -->
+    <string name="noteTitle">注意</string>
+    <string name="noteContent">诊断结果仅供参考，并不能替代与医疗专业人员的咨询。请访问皮肤科医生以获得准确的诊断。</string>
+    <string name="imageTitle">诊断图像</string>
+    <string name="diaTitleCard">诊断结果</string>
+    <string name="commonTitle">总结</string>
+    <string name="extendTitle">详情</string>
+    <string name="anceButtonListTitle">痤疮类型信息</string>
+    <string name="title_view_common">诊断结果</string>
+
+    <!--Layout - view_details_ance -->
+    <string name="anceTitle">痤疮类型信息</string>
+    <string name="causeTitle">原因</string>
+    <string name="solutionTitle">解决方案</string>
+
+    <!--Layout - view_home -->
+    <string name="areaFirstTitle">诊断区域</string>
+    <string name="captureButton">拍摄新照片</string>
+    <string name="galleryButton">从图库选择照片</string>
+    <string name="areaSecondTitle">其他信息</string>
+    <string name="findNearSpaButton">查找附近的水疗中心</string>
+    <string name="rateAppButton">评价应用程序</string>
+    <string name="infoAppButton">应用信息</string>
+
+    <!--Layout - view_information -->
+    <string name="toolbarTextView">应用信息</string>
+    <string name="txtIntro">介绍</string>
+    <string name="txtDescIntro">FaceDia 是一款帮助诊断、分析和识别各种面部痤疮类型并为用户提供解决方案的应用程序。</string>
+    <string name="txtAuthor">作者</string>
+    <string name="txtDescAuthor">阮中念</string>
+    <string name="txtPrivate">安全 - 隐私</string>
+    <string name="txtDescPrivate">我们优先考虑用户隐私。您的照片将被加密并匿名发送到服务器进行分析，数据将被保留以提升产品质量。\n\n您的信息是安全的，仅用于诊断数据改进目的。\n\n最后，SUN Studio 真诚感谢您安装和使用 FaceDia 应用程序！</string>
+
+    <!--Layout - view_permission -->
+    <string name="btn_allow">允许并继续</string>
+
+    <!--AppHome-->
+    <string name="selectImageNotAllow">应用程序可能没有权限访问此图像。请授予权限并稍后再试！</string>
+    <string name="shareLinkText">通过以下方式分享链接</string>
+
+    <!--AppViewCommon -->
+    <string name="firstCommon">结果表明您的皮肤与</string>
+    <string name="lastCommon">有痤疮的面孔相匹配。</string>
+    <string name="noAnce">恭喜，您没有任何痤疮需要诊断！</string>
+    <string name="more70">您有很大可能</string>
+    <string name="range">大约</string>
+    <string name="rangePercent">，比例约为</string>
+    <string name="less40">您没有太多痤疮，只有少量</string>
+    <string name="both50">您有适量的痤疮</string>
+    <string name="scrollMore">向下滚动查看详细结果。</string>
+    <string name="moreCanCommon">您有很大可能</string>
+    <string name="and">和</string>
+    <string name="moreCan">有很大可能</string>
+    <string name="moreCanExtra">可能还有额外的</string>
+    <string name="lessCan">并且几乎没有</string>
+
+    <string name="nav_open">打开</string>
+    <string name="nav_close">关闭</string>
+    <string name="clearAll"><u>清除历史记录</u></string>
+    <string name="titleRecentHistory">最近诊断</string>
+    <string name="noRecentHistory">没有最近的诊断记录！\n立即开始新的诊断！</string>
+    <string name="confirmDeleteContent">您确定要删除所有内容吗？</string>
+    <string name="confirmDeleteTitle">确认删除</string>
+    <string name="confirmButton">确认</string>
+    <string name="cancelButton">取消</string>
+    <string name="newDiagnoseButton">新诊断</string>
+    <string name="titleGuideDiagnose">诊断指南</string>
+    <string name="noAncePreview"><b>没有痘痘！</b></string>
+
+    <string name="text_guilde_diagnose"><b>1. 准备：</b>\n
+    - 确保光线充足的环境以获得清晰的图像。\n
+    - 使用高质量的手机或相机以获得清晰的图像。\n
+    <b>2. 拍摄角度：</b>\n
+    - 保持设备在直角位置，不要倾斜。\n
+    - 从适当的距离拍摄，使脸部位于框架内。\n
+    <b>3. 面部位置：</b>\n
+    - 确保面部位于框架中央。\n
+    - 避免用头发、眼镜或其他物体遮挡面部。\n
+    <b>4. 照明：</b>\n
+    - 避免直接强光以防止产生强烈阴影。\n
+    - 尽量使用自然光。\n
+    <b>5. 开始诊断</b></string>
+
+    <string name="connect_service">正在连接服务…</string>
+    <string name="shorting_result">正在总结结果…</string>
+    <string name="diagnosing_ance">正在诊断痤疮类型…</string>
+    <string name="scanning_position_ance">正在扫描痤疮位置…</string>
+    <string name="no_face_near_camera">人脸不清晰或未靠近相机。</string>
+
+</resources>

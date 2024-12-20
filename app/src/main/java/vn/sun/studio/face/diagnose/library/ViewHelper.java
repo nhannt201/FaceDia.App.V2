@@ -3,8 +3,6 @@ package vn.sun.studio.face.diagnose.library;
 import android.content.ActivityNotFoundException;
 import android.content.Context;
 import android.content.Intent;
-import android.graphics.Bitmap;
-import android.graphics.Matrix;
 import android.net.Uri;
 
 import androidx.core.app.ActivityOptionsCompat;
@@ -19,28 +17,31 @@ public class ViewHelper {
         return (double) Math.round(Double.parseDouble(number) * 100 * 10) / 10;
     }
 
-    public static String changeNumtoName(Context context, int num) {
-        switch (num) {
-            case 0:
-                return context.getString(R.string.muncam_banhon);
-            case 1:
-                return context.getString(R.string.mundauden);
-            case 2:
-                return context.getString(R.string.mundautrang);
-            case 3:
-                return context.getString(R.string.mundinhrau);
-            case 4:
+    /**
+     * Phương thức mới để chuyển đổi giá trị "key" từ JSON sang tên hiển thị tương ứng.
+     */
+    public static String changeKeyToName(Context context, String key) {
+        switch (key) {
+            case "MunMu":
                 return context.getString(R.string.munmu);
-            case 5:
-                return context.getString(R.string.munnotnang);
-            case 6:
-                return context.getString(R.string.munthit);
-            case 7:
+            case "MunDauDen":
+                return context.getString(R.string.mundauden);
+            case "MunDauTrang":
+                return context.getString(R.string.mundautrang);
+            case "MunTrungCa":
                 return context.getString(R.string.muntrungca);
+            case "MunDinhRau_DauDinh":
+                return context.getString(R.string.mundinhrau);
+            case "MunThit":
+                return context.getString(R.string.munthit);
+            case "MunNotNang_MunBoc":
+                return context.getString(R.string.munnotnang);
+            case "MunCam_MunBaNhon":
+                return context.getString(R.string.muncam_banhon);
+            default:
+                return context.getString(R.string.khongxacdinh);
         }
-        return "";
     }
-
     public static void shareLink(Context context) {
         Intent shareIntent = new Intent(Intent.ACTION_SEND);
         shareIntent.setType("text/plain");
@@ -105,10 +106,6 @@ public class ViewHelper {
         context.startActivity(intent, options.toBundle());
     }
 
-    public static Bitmap rotateBitmap(Bitmap source, float angle) {
-        Matrix matrix = new Matrix();
-        matrix.postRotate(angle);
-        return Bitmap.createBitmap(source, 0, 0, source.getWidth(), source.getHeight(), matrix, true);
-    }
+
 
 }

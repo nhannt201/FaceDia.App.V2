@@ -1,12 +1,12 @@
 <component name="libraryTable">
   <library name="Gradle: androidx.webkit:webkit:1.11.0-alpha02@aar" external-system-id="GRADLE">
     <ANNOTATIONS>
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-3/0c5b51860d31b6f39b7303b7d59ce747/transformed/webkit-1.11.0-alpha02/annotations.zip!/" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-3/cfc724337a309ab5d9452c7f70a927a7/transformed/webkit-1.11.0-alpha02/annotations.zip!/" />
     </ANNOTATIONS>
     <CLASSES>
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-3/0c5b51860d31b6f39b7303b7d59ce747/transformed/webkit-1.11.0-alpha02/res" />
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-3/0c5b51860d31b6f39b7303b7d59ce747/transformed/webkit-1.11.0-alpha02/AndroidManifest.xml" />
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-3/0c5b51860d31b6f39b7303b7d59ce747/transformed/webkit-1.11.0-alpha02/jars/classes.jar!/" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-3/cfc724337a309ab5d9452c7f70a927a7/transformed/webkit-1.11.0-alpha02/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-3/cfc724337a309ab5d9452c7f70a927a7/transformed/webkit-1.11.0-alpha02/res" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-3/cfc724337a309ab5d9452c7f70a927a7/transformed/webkit-1.11.0-alpha02/AndroidManifest.xml" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>
