@@ -68,12 +68,13 @@ public class AppPredict extends AppCompatActivity {
         File imgFaceFile = new File(uploadFilePath);
         if(imgFaceFile.exists()) {
             Bitmap imgFaceBitmap = BitmapFactory.decodeFile(imgFaceFile.getAbsolutePath());
+            imgFaceBitmap = PredictHelper.rotateBitmapIfNeeded(imgFaceBitmap, uploadFilePath);
             imagePredict.setImageBitmap(imgFaceBitmap);
         }
-        if(camera_now > -1) {
-            PredictHelper.rotateImageView(imagePredict, camera_now);
-        }
-        startUploadAndCheck();
+//        if(camera_now > -1) {
+//            PredictHelper.rotateImageView(imagePredict, camera_now);
+//        }
+        startUploadAndPredict(imagePredict);
 
         // Start Google Admob
         MobileAds.initialize(this, initializationStatus -> {});
@@ -150,6 +151,7 @@ public class AppPredict extends AppCompatActivity {
                 @Override
                 public void onAdDismissedFullScreenContent() {
                     moveResultActivity(json_result, json_result_acne);
+                    calledAd = true;
                     Log.d(TAG, "Ad dismissed fullscreen content.");
                     mInterstitialAd = null;
                 }
@@ -176,8 +178,9 @@ public class AppPredict extends AppCompatActivity {
         } else {
             Log.d("TAG", "The interstitial ad wasn't ready yet.");
             moveResultActivity(json_result, json_result_acne);
+            calledAd = true;
+
         }
-        calledAd = true;
     }
 
     private void showToastOnUIThread(final String message) {
@@ -207,57 +210,49 @@ public class AppPredict extends AppCompatActivity {
             startActivity(intent, options.toBundle());
         };
 
-        Runnable callBackNext = () -> {
-                runOnUiThread(() -> processingTextView.setText(getString(R.string.shorting_result)));
-        };
 
         Uploader uploader = new Uploader();
 
-        Runnable callBackSuccess = () -> runOnUiThread(() -> callAdMob(uploader.json_result, uploader.json_result_acne));
+        Runnable callBackSuccess = () -> runOnUiThread(() -> {
+            processingTextView.setText(getString(R.string.shorting_result));
+            callAdMob(uploader.json_result, uploader.json_result_acne);
+        });
 
-        new Thread(() -> uploader.uploadFileAzure(selectPath, callBackError, callBackSuccess, callStopDialog, callBackNext)).start();
+        new Thread(() -> uploader.uploadSeverCheck(selectPath, callBackError, callBackSuccess, callStopDialog)).start();
     }
 
-    private void startUploadAndCheck() {
-        processingTextView.setText(getString(R.string.connect_service));
+    private void startUploadAndPredict(ImageView imagePredict) {
+            processingTextView.setText(getString(R.string.connect_service));
 
-        hasAnce = true;
+            Runnable callStopDialog = () -> {};
 
-        startCheckAnce();
+        calledAd = false;
 
-        String selectPath = source  == 0 ? staticUploadPath : uploadFilePath;
-        Bitmap originalBitmap = BitmapFactory.decodeFile(selectPath);
-        PredictHelper.saveBitmapToFile(this, originalBitmap);
+        Runnable callBackError = () -> {
+            startCheckAnce();
+
+            String selectPath = source  == 0 ? staticUploadPath : uploadFilePath;
+            Bitmap originalBitmap = BitmapFactory.decodeFile(selectPath);
+            PredictHelper.saveBitmapToFile(this, originalBitmap);
+        };
+
+
+            Uploader uploader = new Uploader();
+            Runnable callBackSuccess = () -> {
+
+                    Runnable callNextAction = () -> {
+                        processingTextView.setText(getString(R.string.shorting_result));
+                        callAdMob(uploader.json_result, uploader.json_result_acne);
+                    };
+                    runOnUiThread(() -> {
+                        PredictHelper.setImageAndDraw(this, imagePredict, uploader.json_predict, uploadFilePath, processingTextView, callNextAction);
+                        hasAnce = PredictHelper.hasAnce(uploader.json_predict);
+                    });
+
+
+            };
+            new Thread(() -> uploader.uploadSeverCheck(uploadFilePath, callBackError, callBackSuccess, callStopDialog )).start();
     }
-
-//    private void startUploadAndPredict(ImageView imagePredict) {
-//            processingTextView.setText(getString(R.string.connect_service));
-//
-//            Runnable callStopDialog = () -> {};
-//
-//
-//        Runnable callBackError = () -> {
-//            startCheckAnce();
-//
-//            String selectPath = source  == 0 ? staticUploadPath : uploadFilePath;
-//            Bitmap originalBitmap = BitmapFactory.decodeFile(selectPath);
-//            PredictHelper.saveBitmapToFile(this, originalBitmap);
-//        };
-//
-//
-//            Uploader uploader = new Uploader();
-//            Runnable callBackSuccess = () -> {
-//
-//                    Runnable callNextAction = this::startCheckAnce;
-//                    runOnUiThread(() -> {
-//                        PredictHelper.setImageAndDraw(this, imagePredict, uploader.json_predict, uploadFilePath, processingTextView, callNextAction);
-//                        hasAnce = PredictHelper.hasAnce(uploader.json_predict);
-//                    });
-//
-//
-//            };
-//            new Thread(() -> uploader.uploadPredictAnce(uploadFilePath, callBackError, callBackSuccess, callStopDialog )).start();
-//    }
 
     @Override
     public void onBackPressed() {

@@ -159,7 +159,6 @@ public class AppViewCommon extends AppCompatActivity {
 
         try {
             ResultCheckHelper resultCheckHelper = new ResultCheckHelper(this, json_result_acne);
-            //  if (!resultCheckHelper.hasAnce() && !hasAnce) { // api cũ check 2 nguồn no ance.
             if (!resultCheckHelper.hasAnce()) {
                 diaContent.setText(getString(R.string.noAnce));
                 anceButonList.setVisibility(View.INVISIBLE);

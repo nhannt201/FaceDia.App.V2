@@ -5,10 +5,13 @@ import android.graphics.Bitmap;
 import android.graphics.BitmapFactory;
 import android.graphics.Canvas;
 import android.graphics.Color;
+import android.graphics.Matrix;
 import android.graphics.Paint;
 import android.os.Handler;
 import android.widget.ImageView;
 import android.widget.TextView;
+
+import androidx.exifinterface.media.ExifInterface;
 
 import org.json.JSONArray;
 import org.json.JSONException;
@@ -69,17 +72,33 @@ public class PredictHelper {
 
     public static boolean hasAnce(String json_predict) {
         List<double[]> boundingBoxes = getBoundingBoxes(json_predict);
-        return boundingBoxes.size() > 0;
+        return !boundingBoxes.isEmpty();
     }
 
     public static void setImageAndDraw(Context context, ImageView imageView, String json_predict, String uploadFilePath, TextView processingTextView, Runnable callNextAction) {
         List<double[]> boundingBoxes = getBoundingBoxes(json_predict);
 
         Bitmap originalBitmap = BitmapFactory.decodeFile(uploadFilePath);
+
+        // Đoạn mã mới thêm vào: Đọc EXIF và xoay bitmap cho đúng hướng.
+        try {
+            ExifInterface exif = new ExifInterface(uploadFilePath);
+            int orientation = exif.getAttributeInt(ExifInterface.TAG_ORIENTATION, ExifInterface.ORIENTATION_NORMAL);
+            int rotationInDegrees = exifToDegrees(orientation);
+
+            if (rotationInDegrees != 0) {
+                Matrix matrix = new Matrix();
+                matrix.preRotate(rotationInDegrees);
+                originalBitmap = Bitmap.createBitmap(originalBitmap, 0, 0, originalBitmap.getWidth(), originalBitmap.getHeight(), matrix, true);
+            }
+        } catch (IOException e) {
+            e.printStackTrace();
+        }
+
         Bitmap newBitmap = Bitmap.createBitmap(originalBitmap.getWidth(), originalBitmap.getHeight(), originalBitmap.getConfig());
 
-        if(boundingBoxes.size() == 0) {
-            saveBitmapToFile(context, newBitmap);
+        if(boundingBoxes.isEmpty()) {
+            saveBitmapToFile(context, originalBitmap);
             callNextAction.run();
             return;
         }
@@ -104,6 +123,7 @@ public class PredictHelper {
 
             final int index = i;
 
+            Bitmap finalOriginalBitmap = originalBitmap;
             handler.postDelayed(() -> {
                 completedIterations.getAndIncrement();
                 processingTextView.setText(context.getString(R.string.scanning_position_ance));
@@ -115,8 +135,8 @@ public class PredictHelper {
                 float predictionRight = (float) box[2];
                 float predictionBottom = (float) box[3];
 
-                float viewWidth = originalBitmap.getWidth();
-                float viewHeight = originalBitmap.getHeight();
+                float viewWidth = finalOriginalBitmap.getWidth();
+                float viewHeight = finalOriginalBitmap.getHeight();
 
                 int normalizedBoxHeight = 600;
                 int normalizedBoxWidth = 800;
@@ -139,15 +159,32 @@ public class PredictHelper {
 
     }
 
+    public static int exifToDegrees(int exifOrientation) {
+        if (exifOrientation == ExifInterface.ORIENTATION_ROTATE_90) {
+            return 90;
+        } else if (exifOrientation == ExifInterface.ORIENTATION_ROTATE_180) {
+            return 180;
+        } else if (exifOrientation == ExifInterface.ORIENTATION_ROTATE_270) {
+            return 270;
+        }
+        return 0;
+    }
 
-    public static void rotateImageView(ImageView imageView, int camera_now) {
-        float currentRotation = imageView.getRotation();
 
-        boolean isHorizontal = currentRotation != 0;
-
-        float targetAngle = isHorizontal ? 0 : camera_now == 0 ? 90 : -90;
-
-        imageView.setRotation(targetAngle);
+    public static Bitmap rotateBitmapIfNeeded(Bitmap bitmap, String imagePath) {
+        try {
+            ExifInterface exif = new ExifInterface(imagePath);
+            int orientation = exif.getAttributeInt(ExifInterface.TAG_ORIENTATION, ExifInterface.ORIENTATION_NORMAL);
+            int rotationInDegrees = exifToDegrees(orientation);
+            if (rotationInDegrees != 0) {
+                Matrix matrix = new Matrix();
+                matrix.preRotate(rotationInDegrees);
+                bitmap = Bitmap.createBitmap(bitmap, 0, 0, bitmap.getWidth(), bitmap.getHeight(), matrix, true);
+            }
+        } catch (IOException e) {
+            e.printStackTrace();
+        }
+        return bitmap;
     }
 
     public static void saveBitmapToFile(Context context, Bitmap bitmap) {

@@ -1,9 +1,7 @@
 package vn.sun.studio.face.diagnose.library;
 
-import android.annotation.SuppressLint;
 import android.app.ProgressDialog;
 import android.content.Context;
-import android.graphics.Bitmap;
 import android.util.Log;
 import android.view.View;
 import android.widget.ImageView;
@@ -43,65 +41,67 @@ public class MLKit extends AppCompatActivity {
     }
 
     public void runActionCheckFace(InputImage image, Runnable callStopDialog, Runnable callPassCheck) {
-       boolean isValidateBrightness = checkBrightness(image, callStopDialog);
-       if(isValidateBrightness) {
-           detectFaces(image, callStopDialog, callPassCheck);
-       }
+//       boolean isValidateBrightness = checkBrightness(image, callStopDialog);
+//       if(isValidateBrightness) {
+//           detectFaces(image, callStopDialog, callPassCheck);
+//       }
+        detectFaces(image, callStopDialog, callPassCheck);
     };
 
     public void runActionCheckFace(InputImage image, Runnable callPassCheck) {
-        boolean isValidateBrightness = checkBrightness(image);
-        if(isValidateBrightness) {
-            detectFaces(image, callPassCheck);
-        }
+//        boolean isValidateBrightness = checkBrightness(image);
+//        if(isValidateBrightness) {
+//            detectFaces(image, callPassCheck);
+//        }
+        detectFaces(image, callPassCheck);
     };
 
 
-    @SuppressLint("ResourceType")
-    private boolean checkBrightness(InputImage image, Runnable callStopDialog) {
-        Bitmap getBitmap = image.getBitmapInternal();
-        int rgbBrightness = Feature.calculateBrightness(getBitmap);
-        Log.i("Brightness Image:", String.valueOf(rgbBrightness));
-        // Khong du sang.
-        if (rgbBrightness < 45) {
-            Toast.makeText(currentContext, R.string.msg_image_not_brightness,
-                    Toast.LENGTH_SHORT).show();
-            callStopDialog.run();
-            if(notify != null) notify.setText(R.string.lb_image_not_brightness);
-            if(imageView != null)  imageView.setVisibility(View.VISIBLE);
-            callBackCamera.run();
-            return false;
-
-        } else if (rgbBrightness > 180) {
-            Toast.makeText(currentContext, R.string.msg_image_brightness,
-                    Toast.LENGTH_SHORT).show();
-            callStopDialog.run();
-            if(notify != null)  notify.setText(R.string.lb_image_brightness);
-            if(imageView != null)   imageView.setVisibility(View.VISIBLE);
-            callBackCamera.run();
-            return false;
-        }
-        return  true;
-    }
-
-    @SuppressLint("ResourceType")
-    private boolean checkBrightness(InputImage image) {
-        Bitmap getBitmap = image.getBitmapInternal();
-        int rgbBrightness = Feature.calculateBrightness(getBitmap);
-        Log.i("Brightness Image:", String.valueOf(rgbBrightness));
-        // Khong du sang.
-        if (rgbBrightness < 45) {
-            Toast.makeText(currentContext, R.string.msg_image_not_brightness,
-                    Toast.LENGTH_SHORT).show();
-            return false;
-
-        } else if (rgbBrightness > 180) {
-            Toast.makeText(currentContext, R.string.msg_image_brightness,
-                    Toast.LENGTH_SHORT).show();
-            return false;
-        }
-        return  true;
-    }
+//    @SuppressLint("ResourceType")
+//    private boolean checkBrightness(InputImage image, Runnable callStopDialog) {
+//        Bitmap getBitmap = image.getBitmapInternal();
+//        int rgbBrightness = Feature.calculateBrightness(getBitmap);
+//        Log.i("Brightness Image:", String.valueOf(rgbBrightness));
+//        // Khong du sang.
+//        if (rgbBrightness < 20) {
+//            Toast.makeText(currentContext, R.string.msg_image_not_brightness,
+//                    Toast.LENGTH_SHORT).show();
+//            callStopDialog.run();
+//            if(notify != null) notify.setText(R.string.lb_image_not_brightness);
+//            if(imageView != null)  imageView.setVisibility(View.VISIBLE);
+//            callBackCamera.run();
+//            return false;
+//
+//        } else if (rgbBrightness > 230) {
+//            Toast.makeText(currentContext, R.string.msg_image_brightness,
+//                    Toast.LENGTH_SHORT).show();
+//            callStopDialog.run();
+//            if(notify != null)  notify.setText(R.string.lb_image_brightness);
+//            if(imageView != null)   imageView.setVisibility(View.VISIBLE);
+//            callBackCamera.run();
+//            return false;
+//        }
+//        return  true;
+//    }
+//
+//    @SuppressLint("ResourceType")
+//    private boolean checkBrightness(InputImage image) {
+//        Bitmap getBitmap = image.getBitmapInternal();
+//        int rgbBrightness = Feature.calculateBrightness(getBitmap);
+//        Log.i("Brightness Image:", String.valueOf(rgbBrightness));
+//        // Khong du sang.
+//        if (rgbBrightness < 20) {
+//            Toast.makeText(currentContext, R.string.msg_image_not_brightness,
+//                    Toast.LENGTH_SHORT).show();
+//            return false;
+//
+//        } else if (rgbBrightness > 230) {
+//            Toast.makeText(currentContext, R.string.msg_image_brightness,
+//                    Toast.LENGTH_SHORT).show();
+//            return false;
+//        }
+//        return  true;
+//    }
 
 
     private void detectFaces(InputImage image, Runnable callStopDialog, Runnable callPassCheck) {
