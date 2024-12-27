@@ -15,10 +15,10 @@
 <b>سياسة الخصوصية والبيانات:</b>
 نحن نولي أهمية لخصوصية المستخدم. سيتم تشفير صورك وإرسالها بشكل مجهول إلى الخادم للتحليل. تُحتفظ البيانات لتحسين جودة المنتج. إذا كنت ترغب في مساعدتنا في تحسين نتائج التحليل، أرسل بيانات صور البشرة إلى عنوان البريد الإلكتروني: sunstudio.dev@gmail.com
 معلوماتك آمنة وتُستخدم فقط لأغراض تحسين بيانات التشخيص.
-أخيرًا، تشكر SUN Studio بإخلاص لتثبيت واستخدام تطبيق FaceDia!
+أخيرًا، تشكر SUN Studio Develops بإخلاص لتثبيت واستخدام تطبيق FaceDia!
 </string>
     <string name="guide_take">اضبط وجهك داخل الإطار</string>
-    <string name="copyright">حقوق الطبع والنشر ©2025 SUN Studio</string>
+    <string name="copyright">حقوق الطبع والنشر ©2025 SUN Studio Develops</string>
     <string name="devby">تم التطوير بواسطة فريق DevGo
 BTEC FPT HCM</string>
     <string name="no_face">غير قادر على اكتشاف وجه!
@@ -482,7 +482,7 @@ BTEC FPT HCM</string>
 
 معلوماتك آمنة وتُستخدم فقط لأغراض تحسين بيانات التشخيص.
 
-أخيرًا، تشكر SUN Studio بإخلاص لتثبيت واستخدام تطبيق FaceDia!</string>
+أخيرًا، تشكر SUN Studio Develops بإخلاص لتثبيت واستخدام تطبيق FaceDia!</string>
 
     <!--Layout - view_permission -->
     <string name="btn_allow">السماح والاستمرار</string>

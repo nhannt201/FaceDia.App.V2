@@ -8,10 +8,10 @@
     <string name="txt_chitiet">FaceDia 需要以下权限才能运行：互联网连接、存储访问和相机访问。\n点击下方的 <b>"允许"</b> 以授予 FaceDia 权限！
         \n<b>FaceDia 的工作原理：</b>\n- <b>步骤 1：</b> 拍摄您的面部图像。\n- <b>步骤 2：</b> 在服务器上分析图像。\n- <b>步骤 3：</b> 处理并返回诊断结果。
         \n在痤疮易发肌肤、光线充足的环境以及清晰的面部捕捉中，可以获得最准确的结果。此外，确保您的相机质量良好。一个缺点是有时头发可能会被误认为是黑头。
-        \n<b>隐私和数据政策：</b>\n我们优先考虑用户隐私。您的照片将被加密并匿名发送到服务器进行分析。数据将被保留以提升产品质量。如果您想帮助我们改进分析结果，请将皮肤照片数据发送至电子邮件地址：sunstudio.dev@gmail.com\n您的信息是安全的，仅用于诊断数据改进目的。\n最后，SUN Studio 真诚感谢您安装和使用 FaceDia 应用程序！
+        \n<b>隐私和数据政策：</b>\n我们优先考虑用户隐私。您的照片将被加密并匿名发送到服务器进行分析。数据将被保留以提升产品质量。如果您想帮助我们改进分析结果，请将皮肤照片数据发送至电子邮件地址：sunstudio.dev@gmail.com\n您的信息是安全的，仅用于诊断数据改进目的。\n最后，SUN Studio Develops 真诚感谢您安装和使用 FaceDia 应用程序！
     </string>
     <string name="guide_take">将您的脸部调整到框架内</string>
-    <string name="copyright">版权所有 ©2025 SUN Studio</string>
+    <string name="copyright">版权所有 ©2025 SUN Studio Develops</string>
     <string name="devby">由 DevGo 团队开发\nFPT HCM BTEC</string>
     <string name="no_face">无法检测到人脸！\n请再试一次！</string>
     <string name="wait_dia">诊断中… 请稍候！</string>
@@ -439,7 +439,7 @@
     <string name="txtAuthor">作者</string>
     <string name="txtDescAuthor">阮中念</string>
     <string name="txtPrivate">安全 - 隐私</string>
-    <string name="txtDescPrivate">我们优先考虑用户隐私。您的照片将被加密并匿名发送到服务器进行分析，数据将被保留以提升产品质量。\n\n您的信息是安全的，仅用于诊断数据改进目的。\n\n最后，SUN Studio 真诚感谢您安装和使用 FaceDia 应用程序！</string>
+    <string name="txtDescPrivate">我们优先考虑用户隐私。您的照片将被加密并匿名发送到服务器进行分析，数据将被保留以提升产品质量。\n\n您的信息是安全的，仅用于诊断数据改进目的。\n\n最后，SUN Studio Develops 真诚感谢您安装和使用 FaceDia 应用程序！</string>
 
     <!--Layout - view_permission -->
     <string name="btn_allow">允许并继续</string>

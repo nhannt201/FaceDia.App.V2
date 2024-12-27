@@ -8,10 +8,10 @@
     <string name="txt_chitiet">FaceDia memerlukan izin berikut untuk beroperasi: Koneksi Internet, akses ke penyimpanan, dan akses ke kamera.\nKetuk <b>"Izinkan"</b> di bawah untuk memberikan izin kepada FaceDia!
         \n<b>Cara kerja FaceDia:</b>\n- <b>Langkah 1:</b> Ambil gambar wajah Anda.\n- <b>Langkah 2:</b> Analisis gambar di server.\n- <b>Langkah 3:</b> Proses dan kembalikan hasil diagnostik.
         \nHasil yang paling akurat diperoleh dengan kulit yang rentan terhadap jerawat, di lingkungan yang terang, dan pengambilan wajah yang jelas. Selain itu, pastikan kamera Anda memiliki kualitas yang baik. Kekurangannya adalah terkadang rambut dapat disalahartikan sebagai komedo.
-        \n<b>Kebijakan Privasi dan Data:</b>\nKami memprioritaskan privasi pengguna. Foto Anda akan dienkripsi dan dikirim secara anonim ke server untuk dianalisis. Data disimpan untuk meningkatkan kualitas produk. Jika Anda ingin membantu kami meningkatkan hasil analisis, kirim data foto kulit ke alamat email: sunstudio.dev@gmail.com\nInformasi Anda aman dan hanya digunakan untuk tujuan peningkatan data diagnostik.\nAkhirnya, SUN Studio mengucapkan terima kasih dengan tulus karena telah menginstal dan menggunakan aplikasi FaceDia!
+        \n<b>Kebijakan Privasi dan Data:</b>\nKami memprioritaskan privasi pengguna. Foto Anda akan dienkripsi dan dikirim secara anonim ke server untuk dianalisis. Data disimpan untuk meningkatkan kualitas produk. Jika Anda ingin membantu kami meningkatkan hasil analisis, kirim data foto kulit ke alamat email: sunstudio.dev@gmail.com\nInformasi Anda aman dan hanya digunakan untuk tujuan peningkatan data diagnostik.\nAkhirnya, SUN Studio Develops mengucapkan terima kasih dengan tulus karena telah menginstal dan menggunakan aplikasi FaceDia!
     </string>
     <string name="guide_take">Sesuaikan wajah Anda dalam bingkai</string>
-    <string name="copyright">Hak Cipta ©2025 SUN Studio</string>
+    <string name="copyright">Hak Cipta ©2025 SUN Studio Develops</string>
     <string name="devby">Dikembangkan oleh Team DevGo\nBTEC FPT HCM</string>
     <string name="no_face">Tidak dapat mendeteksi wajah!\nSilakan coba lagi!</string>
     <string name="wait_dia">Mendiagnosis… Harap tunggu!</string>
@@ -442,7 +442,7 @@ Dokter dapat meresepkan obat atau merekomendasikan perawatan lanjutan seperti te
     <string name="txtAuthor">Penulis</string>
     <string name="txtDescAuthor">Nguyễn Trung Nhẫn</string>
     <string name="txtPrivate">Keamanan - Privasi</string>
-    <string name="txtDescPrivate">Kami memprioritaskan privasi pengguna. Foto Anda akan dienkripsi dan dikirim secara anonim ke server untuk dianalisis, dengan data disimpan untuk meningkatkan kualitas produk.\n\nInformasi Anda aman dan hanya digunakan untuk tujuan peningkatan data diagnostik.\n\nAkhirnya, SUN Studio mengucapkan terima kasih dengan tulus karena telah menginstal dan menggunakan aplikasi FaceDia!</string>
+    <string name="txtDescPrivate">Kami memprioritaskan privasi pengguna. Foto Anda akan dienkripsi dan dikirim secara anonim ke server untuk dianalisis, dengan data disimpan untuk meningkatkan kualitas produk.\n\nInformasi Anda aman dan hanya digunakan untuk tujuan peningkatan data diagnostik.\n\nAkhirnya, SUN Studio Develops mengucapkan terima kasih dengan tulus karena telah menginstal dan menggunakan aplikasi FaceDia!</string>
 
     <!--Layout - view_permission -->
     <string name="btn_allow">Izinkan dan Lanjutkan</string>

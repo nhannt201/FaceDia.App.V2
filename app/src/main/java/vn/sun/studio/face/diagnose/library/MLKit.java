@@ -91,7 +91,7 @@ public class MLKit extends AppCompatActivity {
                             float imageCenterY = image.getHeight() / 2f;
 
                             // Định nghĩa ngưỡng cho tỷ lệ diện tích và vị trí
-                            float MIN_FACE_AREA_RATIO = 0.15f; // ít nhất 15% diện tích ảnh
+                            float MIN_FACE_AREA_RATIO = 0.5f; // ít nhất 50% diện tích ảnh
                             float MAX_CENTER_OFFSET = 0.2f; // không quá 20% độ lệch từ trung tâm
 
                             // Kiểm tra tỷ lệ diện tích
@@ -177,8 +177,8 @@ public class MLKit extends AppCompatActivity {
                             float imageCenterY = image.getHeight() / 2f;
 
                             // Định nghĩa ngưỡng cho tỷ lệ diện tích và vị trí
-                            float MIN_FACE_AREA_RATIO = 0.15f; // ít nhất 15% diện tích ảnh
-                            float MAX_CENTER_OFFSET = 0.2f; // không quá 20% độ lệch từ trung tâm
+                            float MIN_FACE_AREA_RATIO = 0.45f; // ít nhất 45% diện tích ảnh
+                            float MAX_CENTER_OFFSET = 0.5f; // không quá 20% độ lệch từ trung tâm
 
                             // Kiểm tra tỷ lệ diện tích
                             boolean isLargeEnough = faceAreaRatio >= MIN_FACE_AREA_RATIO;

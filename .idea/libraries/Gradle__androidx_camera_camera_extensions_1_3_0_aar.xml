@@ -1,12 +1,12 @@
 <component name="libraryTable">
   <library name="Gradle: androidx.camera:camera-extensions:1.3.0@aar" external-system-id="GRADLE">
     <ANNOTATIONS>
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-3/aeab8ea38e5ec03a4d46ade18883df57/transformed/jetified-camera-extensions-1.3.0/annotations.zip!/" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-4/cd2f0e0f580513ed79b1cfbe1f44b759/transformed/jetified-camera-extensions-1.3.0/annotations.zip!/" />
     </ANNOTATIONS>
     <CLASSES>
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-3/aeab8ea38e5ec03a4d46ade18883df57/transformed/jetified-camera-extensions-1.3.0/jars/classes.jar!/" />
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-3/aeab8ea38e5ec03a4d46ade18883df57/transformed/jetified-camera-extensions-1.3.0/AndroidManifest.xml" />
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-3/aeab8ea38e5ec03a4d46ade18883df57/transformed/jetified-camera-extensions-1.3.0/res" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-4/cd2f0e0f580513ed79b1cfbe1f44b759/transformed/jetified-camera-extensions-1.3.0/res" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-4/cd2f0e0f580513ed79b1cfbe1f44b759/transformed/jetified-camera-extensions-1.3.0/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-4/cd2f0e0f580513ed79b1cfbe1f44b759/transformed/jetified-camera-extensions-1.3.0/AndroidManifest.xml" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>

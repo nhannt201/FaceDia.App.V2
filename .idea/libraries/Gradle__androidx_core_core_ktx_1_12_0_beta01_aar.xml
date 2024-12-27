@@ -1,9 +1,9 @@
 <component name="libraryTable">
   <library name="Gradle: androidx.core:core-ktx:1.12.0-beta01@aar" external-system-id="GRADLE">
     <CLASSES>
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-3/fce1a1021a186fe8a4b1163a9e5e5e04/transformed/jetified-core-ktx-1.12.0-beta01/jars/classes.jar!/" />
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-3/fce1a1021a186fe8a4b1163a9e5e5e04/transformed/jetified-core-ktx-1.12.0-beta01/res" />
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-3/fce1a1021a186fe8a4b1163a9e5e5e04/transformed/jetified-core-ktx-1.12.0-beta01/AndroidManifest.xml" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-4/ceac08e7e88ea18a6da82460408ad038/transformed/jetified-core-ktx-1.12.0-beta01/res" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-4/ceac08e7e88ea18a6da82460408ad038/transformed/jetified-core-ktx-1.12.0-beta01/AndroidManifest.xml" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-4/ceac08e7e88ea18a6da82460408ad038/transformed/jetified-core-ktx-1.12.0-beta01/jars/classes.jar!/" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>

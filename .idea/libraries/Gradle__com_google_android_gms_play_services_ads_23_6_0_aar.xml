@@ -1,9 +1,9 @@
 <component name="libraryTable">
   <library name="Gradle: com.google.android.gms:play-services-ads:23.6.0@aar" external-system-id="GRADLE">
     <CLASSES>
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-3/5b841a4dc9ee02f48df8e7da0e9e0f7c/transformed/jetified-play-services-ads-23.6.0/AndroidManifest.xml" />
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-3/5b841a4dc9ee02f48df8e7da0e9e0f7c/transformed/jetified-play-services-ads-23.6.0/jars/classes.jar!/" />
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-3/5b841a4dc9ee02f48df8e7da0e9e0f7c/transformed/jetified-play-services-ads-23.6.0/res" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-4/f557168d878ddf4c5debde72b9e2badd/transformed/jetified-play-services-ads-23.6.0/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-4/f557168d878ddf4c5debde72b9e2badd/transformed/jetified-play-services-ads-23.6.0/res" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-4/f557168d878ddf4c5debde72b9e2badd/transformed/jetified-play-services-ads-23.6.0/AndroidManifest.xml" />
     </CLASSES>
     <JAVADOC>
       <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/com.google.android.gms/play-services-ads/23.6.0/5c1956c43ff9aff81c532fd5587fae7ccbe378f3/play-services-ads-23.6.0-javadoc.jar!/" />
