@@ -8,10 +8,10 @@
     <string name="txt_chitiet">FaceDia needs the following permissions to operate: Internet connection, access to storage, and access to the camera.\nTap <b>"Allow"</b> below to grant permissions to FaceDia!
         \n<b>How FaceDia works:</b>\n- <b>Step 1:</b> Capture an image of your face.\n- <b>Step 2:</b> Analyze the image on the server.\n- <b>Step 3:</b> Process and return the diagnostic result.
         \nThe most accurate results are obtained with acne-prone skin, in well-lit environments, and clear face captures. Additionally, ensure that your camera has good quality. A drawback is that sometimes hair may be mistaken for blackheads.
-        \n<b>Privacy and data policy:</b>\nWe prioritize user privacy. Your photos will be encrypted and sent anonymously to the server for analysis. The data is retained to improve product quality. If you want to help us improve analysis results, send skin photo data to the email address: sunstudio.dev@gmail.com\nYour information is secure and used only for diagnostic data improvement purposes. \nFinally, SUN Studio Develops sincerely thanks you for installing and using the FaceDia app!
+        \n<b>Privacy and data policy:</b>\nWe prioritize user privacy. Your photos will be encrypted and sent anonymously to the server for analysis. The data is retained to improve product quality. If you want to help us improve analysis results, send skin photo data to the email address: contact@facedia.com\nYour information is secure and used only for diagnostic data improvement purposes. \nFinally, FaceDia Labs sincerely thanks you for installing and using the FaceDia app!
     </string>
     <string name="guide_take">Adjust your face within the frame</string>
-    <string name="copyright">Copyright ©2025 SUN Studio Develops</string>
+    <string name="copyright">Copyright ©2025 FaceDia Labs</string>
     <string name="devby">Developed by Team DevGo\nBTEC FPT HCM</string>
     <string name="no_face">Unable to detect a face!\nPlease try again!</string>
     <string name="wait_dia">Diagnosing… Please wait!</string>
@@ -442,7 +442,7 @@ A doctor may prescribe medications or recommend advanced treatments such as lase
     <string name="txtAuthor">Author</string>
     <string name="txtDescAuthor">Nguyễn Trung Nhẫn</string>
     <string name="txtPrivate">Security - Privacy</string>
-    <string name="txtDescPrivate">We prioritize user privacy. Your photos will be encrypted and sent anonymously to the server for analysis, with data retained to enhance product quality.\n\nYour information is secure and only used for diagnostic data improvement purposes.\n\nFinally, SUN Studio Develops sincerely thanks you for installing and using the FaceDia app!</string>
+    <string name="txtDescPrivate">We prioritize user privacy. Your photos will be encrypted and sent anonymously to the server for analysis, with data retained to enhance product quality.\n\nYour information is secure and only used for diagnostic data improvement purposes.\n\nFinally, FaceDia Labs sincerely thanks you for installing and using the FaceDia app!</string>
 
     <!--Layout - view_permission -->
     <string name="btn_allow">Allow and Continue</string>

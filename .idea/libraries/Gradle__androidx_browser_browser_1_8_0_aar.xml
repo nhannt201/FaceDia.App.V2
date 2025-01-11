@@ -1,12 +1,12 @@
 <component name="libraryTable">
   <library name="Gradle: androidx.browser:browser:1.8.0@aar" external-system-id="GRADLE">
     <ANNOTATIONS>
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-4/be61d637549d2c185cb46bdf657f908e/transformed/browser-1.8.0/annotations.zip!/" />
+      <root url="jar://$USER_HOME$/.gradle/caches/8.9/transforms/fa706e3963371dd812d32a5ff48af7bb/transformed/browser-1.8.0/annotations.zip!/" />
     </ANNOTATIONS>
     <CLASSES>
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-4/be61d637549d2c185cb46bdf657f908e/transformed/browser-1.8.0/AndroidManifest.xml" />
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-4/be61d637549d2c185cb46bdf657f908e/transformed/browser-1.8.0/jars/classes.jar!/" />
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-4/be61d637549d2c185cb46bdf657f908e/transformed/browser-1.8.0/res" />
+      <root url="jar://$USER_HOME$/.gradle/caches/8.9/transforms/fa706e3963371dd812d32a5ff48af7bb/transformed/browser-1.8.0/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/8.9/transforms/fa706e3963371dd812d32a5ff48af7bb/transformed/browser-1.8.0/res" />
+      <root url="file://$USER_HOME$/.gradle/caches/8.9/transforms/fa706e3963371dd812d32a5ff48af7bb/transformed/browser-1.8.0/AndroidManifest.xml" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>
